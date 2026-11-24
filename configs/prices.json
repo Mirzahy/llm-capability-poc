@@ -1,0 +1,62 @@
+{
+  "deepseek-v3-0324": {
+    "input_usd_per_million": 0.25,
+    "output_usd_per_million": 1.0,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "deepseek/deepseek-chat-v3-0324"
+  },
+  "deepseek-v3.1-terminus": {
+    "input_usd_per_million": 0.27,
+    "output_usd_per_million": 1.0,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "deepseek/deepseek-v3.1-terminus"
+  },
+  "deepseek-r1-0528": {
+    "input_usd_per_million": 0.5710000000000001,
+    "output_usd_per_million": 2.2859999999999996,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "deepseek/deepseek-r1-0528"
+  },
+  "gemini-2.5-flash": {
+    "input_usd_per_million": 0.3,
+    "output_usd_per_million": 2.5,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "google/gemini-2.5-flash"
+  },
+  "gemini-2.5-pro": {
+    "input_usd_per_million": 1.25,
+    "output_usd_per_million": 10.0,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "google/gemini-2.5-pro"
+  },
+  "gpt-5": {
+    "input_usd_per_million": 1.25,
+    "output_usd_per_million": 10.0,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "openai/gpt-5"
+  },
+  "qwen3-235b-a22b-2507": {
+    "input_usd_per_million": 0.14,
+    "output_usd_per_million": 0.7999999999999999,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "qwen/qwen3-235b-a22b-2507"
+  },
+  "qwen3-235b-a22b-thinking-2507": {
+    "input_usd_per_million": 0.44999999999999996,
+    "output_usd_per_million": 3.5,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "qwen/qwen3-235b-a22b-thinking-2507"
+  },
+  "glm-4.6": {
+    "input_usd_per_million": 0.5,
+    "output_usd_per_million": 2.0,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "z-ai/glm-4.6"
+  },
+  "kimi-k2-0905": {
+    "input_usd_per_million": 0.6,
+    "output_usd_per_million": 2.5,
+    "source": "https://openrouter.ai/api/v1/models",
+    "catalog_id": "moonshotai/kimi-k2-0905"
+  }
+}

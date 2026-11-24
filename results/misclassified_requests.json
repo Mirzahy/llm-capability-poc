@@ -1,0 +1,682 @@
+[
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "8c77857d3db76e7046c1e44f5c1159dfa6bd9c282067e9aec71e4c89211c975b",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who was the first President of the Supreme Court of Bolivia?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "0dfcd6e61a9d70ac4c51ff94dc1f69bbe6c4c589c1b22e9a25d886f8cc4b8a14",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "At what school, founded in 1956 by the Dominicans in Cali, was the Colombian mathematician José Fernando Escobar educated?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "ab4d577803a26eb58e8ed18b46f6161089134da96e52abd844b2aebcf3b4b89d",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "In what month and year did Ronnie Milsap first move to Nashville?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "1801f5ca2e84c19bf0799c1bc462cbc852286f90072186357d2e106a8e44d46c",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "Between which stations was the first section of Line B of the Buenos Aires subway?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "ac94b7a0b4f3a8277dd5b3204c34eed01b3f62ddfd88d7b7df3acd9de65ef6a6",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What is Kinoko Teikoku's first EP?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "majority",
+    "qid": "ca82582c18d0fdc7d42284f9d2da66e4e929f0bc66c2b229e1b9ac40c5c76765",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What name was given to the boardroom at Staffordshire University Students' Union in honor of Dulcie September in October 2011?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "8c77857d3db76e7046c1e44f5c1159dfa6bd9c282067e9aec71e4c89211c975b",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who was the first President of the Supreme Court of Bolivia?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "0c7fbdf96c416d4ce8af236672766f995c36e3c5c87e06430ab893b1a1404633",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "What year was the municipality of El Santuario, Antioquia, Colombia, founded?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "ab3c36a67a7267d8ed27d29c3c378538726f7021cd4c43c3cba75a166b21d1ff",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "In the British series Happy Valley, Season 2, who jumps off a bridge to their death?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "164b44c3693dc77003947fc33061b02f042e09586c3bdce4380178a0448b3ac0",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What was the 2018 Word of the Year according to the American Dialect Society?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "ac94b7a0b4f3a8277dd5b3204c34eed01b3f62ddfd88d7b7df3acd9de65ef6a6",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What is Kinoko Teikoku's first EP?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "caf1af8765f189c8b4daf2b042e3facb34e7610dc3f9a42fabb56125f0e58b44",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "As of 2022, by how many meters did Neeraj Chopra break his record at the Stockholm Diamond League?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "349af67f15e88fd2a6c0f7a1492f7b8b116bf35152ab468beb89a8b0e58e476e",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "According to the 14th report of the state entomologist on injurious and other insects of New York in 1898, Miss Ormerod, in her 15th report in 1893, recorded the serious and widespread injuries to raspberries from what insect in England? Use the scientific name."
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "7213cb1c3b24a05ab9f1579036ec58c7bc5244510492f190165bc5196f7ac23a",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "In which year did President Donald Trump promise to return humans to the Moon and eventually Mars, and increase the NASA budget by $1.1 billion?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "length",
+    "qid": "d3e8c01a71e37e5b5785aa7105887b554953e687d01b77efc5a8665a66ef010c",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "Give the abbreviated name of the launch vehicle, along with its mission or flight number, used for carrying the EOS-02 satellite launched from the Satish Dhawan Space Centre in India in 2022."
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "9303a45595e924faaf5d6c01e76e487b93b1f457a06fb8dac846baae4dba6360",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Which Bard subclass was included in the 2022 Expert Classes Unearthed Arcana for Dungeons & Dragons?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "0b6c07fc4c05ecf689e9cd2b355ce62a95b7e1f247fc40404863ef7b50528592",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who did Mike Bickle endorse in the 2016 presidential race?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "bc7821f5205adbb14e6ef8575414989c4c4c7453e4d082003455659ab5813a4c",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who composed the music for the song \"We Rollin\" by Punjabi singer Shubh?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "0dfcd6e61a9d70ac4c51ff94dc1f69bbe6c4c589c1b22e9a25d886f8cc4b8a14",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "At what school, founded in 1956 by the Dominicans in Cali, was the Colombian mathematician José Fernando Escobar educated?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "cdd17330ecaf53f101e064b9345adf5723691393e90e104fc8a9d2d3087f60df",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "How much money did Benny Hinn Ministries donate to the tsunami relief effort in 2007?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "66053bf66818fc00d139c32a49aac0ca3ee63eaebc187f20ccf206671a5d633e",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "What is Daryl Dixon's blood type on The Walking Dead (TV series)?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "6f6acea99c34616fb5cdecac38ce13df1b84f5ba418a2d316ac65b1775a7f46a",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "In which year did Rubén Salazar start serving as Archbishop of Barranquilla?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "fc98e738016f5a6247068d6301a1a27b76d3b5f842fb4a1f7c8bcddf89e5a10f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What year was the municipality of Belmira, Antioquia, Colombia, founded?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "b56d3889f992ed99c66a11572fff64e64898eb0a451b69a50ede3693a7932146",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What position was Everton in when Rafael Benítez was sacked in the 2021-22 Premier League season?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "81d210ed3c61ca46391697d1e661279ab48bf2c05c5bcea6f2faed1796ab337b",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "In the Boyd family crest, the dexter hand erect in pale has how many fingers bowed inward?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "bad212eddcf1962ff7f96e822ea1779c37c7a664f60d4e11c610341cc33c0ac1",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "What is Harees, a famous dish of Armenia and the Arabian Peninsula, called in Zanzibar?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "logistic",
+    "qid": "1b1bedc1ed8265b6ce7c171c150ea2f6172d1e51179431719a49387389a0d8a9",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "In the 2020s, Kanye West made a song heavily referencing Junya Watanabe. What album is this song from?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "9303a45595e924faaf5d6c01e76e487b93b1f457a06fb8dac846baae4dba6360",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Which Bard subclass was included in the 2022 Expert Classes Unearthed Arcana for Dungeons & Dragons?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "0b6c07fc4c05ecf689e9cd2b355ce62a95b7e1f247fc40404863ef7b50528592",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who did Mike Bickle endorse in the 2016 presidential race?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "ab4d577803a26eb58e8ed18b46f6161089134da96e52abd844b2aebcf3b4b89d",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "In what month and year did Ronnie Milsap first move to Nashville?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "17cc133c8ac4be729ebcb6c661c644a3a185d44e372ba15a871b6b6f8dfb8b6b",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "How much money in dollars did Steven Furtick's church give to its members in 2007?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "7fabd60b376e616fe26c907e80438cdef89205b25b66add2529ab3211b60d036",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "Who is the municipality of Donmatías, Antioquia, Colombia, named after?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "879890d7e9c66a17f5936e2067427588e87a67f9dedfd1d75441738ba86f3bb0",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "In what year was the beetle species Paraconalia brasiliensis described by Ermisch?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "6f6acea99c34616fb5cdecac38ce13df1b84f5ba418a2d316ac65b1775a7f46a",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "In which year did Rubén Salazar start serving as Archbishop of Barranquilla?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "fc98e738016f5a6247068d6301a1a27b76d3b5f842fb4a1f7c8bcddf89e5a10f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What year was the municipality of Belmira, Antioquia, Colombia, founded?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "b56d3889f992ed99c66a11572fff64e64898eb0a451b69a50ede3693a7932146",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "What position was Everton in when Rafael Benítez was sacked in the 2021-22 Premier League season?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "7f52b89776faa49a1ef8a3b6e8457a18da2c332079f948e3d91695e13b1c0e09",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "From her father, which instrument did Empress Elizabeth of Austria acquire perfect mastery of, according to Karl Küchler?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "bad212eddcf1962ff7f96e822ea1779c37c7a664f60d4e11c610341cc33c0ac1",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "What is Harees, a famous dish of Armenia and the Arabian Peninsula, called in Zanzibar?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "svm",
+    "qid": "1b1bedc1ed8265b6ce7c171c150ea2f6172d1e51179431719a49387389a0d8a9",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "In the 2020s, Kanye West made a song heavily referencing Junya Watanabe. What album is this song from?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "879890d7e9c66a17f5936e2067427588e87a67f9dedfd1d75441738ba86f3bb0",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "In what year was the beetle species Paraconalia brasiliensis described by Ermisch?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "0f0ded53e9e24d2cfbd88f659cbcc317372324ecd3902e0a1fc179401bb5bba8",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "What childhood city does Kobe Bryant love the most?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "981d1c5c9d459a7929707c6d02a8145da9bb6e2f0510e04da6d08b7c8e9c5c7b",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "Who set the Guinness World Record by building the largest Nerf gun, measuring 3.81 meters (12 feet 6 inches), on October 15, 2021?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "1954acb620b812f8ddca578b7dafffb1e0820cc8afef618fb9c0c71a70d1b4f2",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "In which year was Jamini Roy (an Indian painter) awarded the Padma Bhushan by the Government of India?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "ae2c31e9ee0e04b8da5d02b6a1a6c98181a72099a27fd4805809456dc4d65bc3",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "How many losses did Adolf Anderssen have in his 1864 chess match against Berthold Suhle?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "caf1af8765f189c8b4daf2b042e3facb34e7610dc3f9a42fabb56125f0e58b44",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "As of 2022, by how many meters did Neeraj Chopra break his record at the Stockholm Diamond League?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "8ea0dcf628f3a22f2d3191e9bd2296e9d3c310d154725b3a423086331d534729",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "From which school did Gloria Hemingway obtain a medical degree?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "fad608abe8ec062f3c0f03ff2adf94dae1cd801d78309b86c4d231a68e9491e6",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "What line does Isshin the Sword Saint say after defeating Sekiro in the 2019 video game \"Sekiro: Shadows Die Twice\"?"
+  },
+  {
+    "dataset": "simpleqa",
+    "method": "distilbert",
+    "qid": "bc8cc4da2711d5bce3a2c81bc20d3a0a265af05bbc7e683caa30a654e595bf06",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "From what year to what year was Mary Ann Willson, an American folk artist, active?"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "ecfeee8ea522e2b174096885006ec9a87fb226adb9056ce617d560973c10ea36",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an undirected tree rooted at node 0 with n nodes numbered from 0 to n - 1, represented by a 2D array edges of length n - 1, where edges[i] = [u_i, v_i, length_i] indicates an edge between nodes u_i and v_i with length length_i. You are also given an integer array nums, where nums[i] represents the value at node i.\nA special path is defined as a downward path from an ancestor node to a descendant node such that all the values of the nodes in that path are unique.\nNote that a path may start and end at the same node.\nReturn an array result of size 2, where result[0] is the length of the longest special path, and result[1] is the minimum number of nodes in all possible longest special paths.\n \nExample 1:\n\nInput: edges = [[0,1,2],[1,2,3],[1,3,5],[1,4,4],[2,5,6]], nums = [2,1,2,1,3,1]\nOutput: [6,2]\nExplanation:\nIn the image below, nodes are colored by their corresponding values in nums\n\nThe longest special paths are 2 -> 5 and 0 -> 1 -> 4, both having a length of 6. The minimum number of nodes across all longest special paths is 2.\n\nExample 2:\n\nInput: edges = [[1,0,8]], nums = [2,2]\nOutput: [0,1]\nExplanation:\n\nThe longest special paths are 0 and 1, both having a length of 0. The minimum number of nodes across all longest special paths is 1.\n\n \nConstraints:\n\n2 <= n <= 5 * 10^4\nedges.length == n - 1\nedges[i].length == 3\n0 <= u_i, v_i < n\n1 <= length_i <= 10^3\nnums.length == n\n0 <= nums[i] <= 5 * 10^4\nThe input is generated such that edges represents a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def longestSpecialPath(self, edges: List[List[int]], nums: List[int]) -> List[int]:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "06695067fb244345839a10ef5eac2c86539a36aa36e88e285ff5d06371da0192",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an array nums consisting of positive integers.\nA special subsequence is defined as a subsequence of length 4, represented by indices (p, q, r, s), where p < q < r < s. This subsequence must satisfy the following conditions:\n\nnums[p] * nums[r] == nums[q] * nums[s]\nThere must be at least one element between each pair of indices. In other words, q - p > 1, r - q > 1 and s - r > 1.\n\nReturn the number of different special subsequences in nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4,3,6,1]\nOutput: 1\nExplanation:\nThere is one special subsequence in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (1, 3, 3, 1).\nnums[p] * nums[r] = nums[0] * nums[4] = 1 * 3 = 3\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 1 = 3\n\n\n\n\nExample 2:\n\nInput: nums = [3,4,3,4,3,4,3,4]\nOutput: 3\nExplanation:\nThere are three special subsequences in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (3, 3, 3, 3).\nnums[p] * nums[r] = nums[0] * nums[4] = 3 * 3 = 9\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 3 = 9\n\n\n(p, q, r, s) = (1, 3, 5, 7):\n\t\nThis corresponds to elements (4, 4, 4, 4).\nnums[p] * nums[r] = nums[1] * nums[5] = 4 * 4 = 16\nnums[q] * nums[s] = nums[3] * nums[7] = 4 * 4 = 16\n\n\n(p, q, r, s) = (0, 2, 5, 7):\n\t\nThis corresponds to elements (3, 3, 4, 4).\nnums[p] * nums[r] = nums[0] * nums[5] = 3 * 4 = 12\nnums[q] * nums[s] = nums[2] * nums[7] = 3 * 4 = 12\n\n\n\n\n \nConstraints:\n\n7 <= nums.length <= 1000\n1 <= nums[i] <= 1000\n\nStarter code:\n```python\nclass Solution:\n    def numberOfSubsequences(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "af9670f6dc5b0a5da8763eb4d65cc3874ee716b9b93952698dcf986b21911c39",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "There exists an undirected tree with n nodes numbered 0 to n - 1. You are given a 2D integer array edges of length n - 1, where edges[i] = [u_i, v_i, w_i] indicates that there is an edge between nodes u_i and v_i with weight w_i in the tree.\nYour task is to remove zero or more edges such that:\n\nEach node has an edge with at most k other nodes, where k is given.\nThe sum of the weights of the remaining edges is maximized.\n\nReturn the maximum possible sum of weights for the remaining edges after making the necessary removals.\n \nExample 1:\n\nInput: edges = [[0,1,4],[0,2,2],[2,3,12],[2,4,6]], k = 2\nOutput: 22\nExplanation:\n\n\nNode 2 has edges with 3 other nodes. We remove the edge [0, 2, 2], ensuring that no node has edges with more than k = 2 nodes.\nThe sum of weights is 22, and we can't achieve a greater sum. Thus, the answer is 22.\n\n\nExample 2:\n\nInput: edges = [[0,1,5],[1,2,10],[0,3,15],[3,4,20],[3,5,5],[0,6,10]], k = 3\nOutput: 65\nExplanation:\n\nSince no node has edges connecting it to more than k = 3 nodes, we don't remove any edges.\nThe sum of weights is 65. Thus, the answer is 65.\n\n\n \nConstraints:\n\n2 <= n <= 10^5\n1 <= k <= n - 1\nedges.length == n - 1\nedges[i].length == 3\n0 <= edges[i][0] <= n - 1\n0 <= edges[i][1] <= n - 1\n1 <= edges[i][2] <= 10^6\nThe input is generated such that edges form a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def maximizeSumOfWeights(self, edges: List[List[int]], k: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "0d454d02b53e48716ebe8598924876051f30f5cff328f24d6f20862d1756455f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer x is called a 321-like Number when it satisfies the following condition. This definition is the same as the one in Problem A.\n\n- The digits of x are strictly decreasing from top to bottom.\n- In other words, if x has d digits, it satisfies the following for every integer i such that 1 \\le i < d:\n- (the i-th digit from the top of x) > (the (i+1)-th digit from the top of x).\n\n\n\nNote that all one-digit positive integers are 321-like Numbers.\nFor example, 321, 96410, and 1 are 321-like Numbers, but 123, 2109, and 86411 are not.\nFind the K-th smallest 321-like Number.\n\nInput\n\nThe input is given from Standard Input in the following format:\nK\n\nOutput\n\nPrint the K-th smallest 321-like Number as an integer.\n\nConstraints\n\n\n- All input values are integers.\n- 1 \\le K\n- At least K 321-like Numbers exist.\n\nSample Input 1\n\n15\n\nSample Output 1\n\n32\n\nThe 321-like Numbers are (1,2,3,4,5,6,7,8,9,10,20,21,30,31,32,40,\\dots) from smallest to largest.\nThe 15-th smallest of them is 32.\n\nSample Input 2\n\n321\n\nSample Output 2\n\n9610\n\nSample Input 3\n\n777\n\nSample Output 3\n\n983210"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "a5c7cb5777f01ca6baf150badb0ee72b048fc17855d38fbe18d2cc8fea3a8a79",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer not less than 10 whose top digit (the most significant digit) in decimal representation is strictly larger than every other digit in that number is called a Snake number.\nFor example, 31 and 201 are Snake numbers, but 35 and 202 are not.\nFind how many Snake numbers exist between L and R, inclusive.\n\nInput\n\nThe input is given from Standard Input in the following format:\nL R\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 10 \\leq L \\leq R \\leq 10^{18}\n- All input values are integers.\n\nSample Input 1\n\n97 210\n\nSample Output 1\n\n6\n\nThe Snake numbers between 97 and 210, inclusive, are 97, 98, 100, 200, 201, and 210: there are six.\n\nSample Input 2\n\n1000 9999\n\nSample Output 2\n\n2025\n\nSample Input 3\n\n252509054433933519 760713016476190692\n\nSample Output 3\n\n221852052834757"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "majority",
+    "qid": "c5e898d55a44c2813259b95b95ce7e28b7ccea777e48a18191d2e0444199979f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "You are given an array of positive integers nums.\nAn array arr is called product equivalent if prod(arr) == lcm(arr) * gcd(arr), where:\n\nprod(arr) is the product of all elements of arr.\ngcd(arr) is the GCD of all elements of arr.\nlcm(arr) is the LCM of all elements of arr.\n\nReturn the length of the longest product equivalent subarray of nums.\nA subarray is a contiguous non-empty sequence of elements within an array.\nThe term gcd(a, b) denotes the greatest common divisor of a and b.\nThe term lcm(a, b) denotes the least common multiple of a and b.\n \nExample 1:\n\nInput: nums = [1,2,1,2,1,1,1]\nOutput: 5\nExplanation: \nThe longest product equivalent subarray is [1, 2, 1, 1, 1], where prod([1, 2, 1, 1, 1]) = 2, gcd([1, 2, 1, 1, 1]) = 1, and lcm([1, 2, 1, 1, 1]) = 2.\n\nExample 2:\n\nInput: nums = [2,3,4,5,6]\nOutput: 3\nExplanation: \nThe longest product equivalent subarray is [3, 4, 5].\n\nExample 3:\n\nInput: nums = [1,2,3,1,4,5,1]\nOutput: 5\n\n \nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 10\n\nStarter code:\n```python\nclass Solution:\n    def maxLength(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "ecfeee8ea522e2b174096885006ec9a87fb226adb9056ce617d560973c10ea36",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an undirected tree rooted at node 0 with n nodes numbered from 0 to n - 1, represented by a 2D array edges of length n - 1, where edges[i] = [u_i, v_i, length_i] indicates an edge between nodes u_i and v_i with length length_i. You are also given an integer array nums, where nums[i] represents the value at node i.\nA special path is defined as a downward path from an ancestor node to a descendant node such that all the values of the nodes in that path are unique.\nNote that a path may start and end at the same node.\nReturn an array result of size 2, where result[0] is the length of the longest special path, and result[1] is the minimum number of nodes in all possible longest special paths.\n \nExample 1:\n\nInput: edges = [[0,1,2],[1,2,3],[1,3,5],[1,4,4],[2,5,6]], nums = [2,1,2,1,3,1]\nOutput: [6,2]\nExplanation:\nIn the image below, nodes are colored by their corresponding values in nums\n\nThe longest special paths are 2 -> 5 and 0 -> 1 -> 4, both having a length of 6. The minimum number of nodes across all longest special paths is 2.\n\nExample 2:\n\nInput: edges = [[1,0,8]], nums = [2,2]\nOutput: [0,1]\nExplanation:\n\nThe longest special paths are 0 and 1, both having a length of 0. The minimum number of nodes across all longest special paths is 1.\n\n \nConstraints:\n\n2 <= n <= 5 * 10^4\nedges.length == n - 1\nedges[i].length == 3\n0 <= u_i, v_i < n\n1 <= length_i <= 10^3\nnums.length == n\n0 <= nums[i] <= 5 * 10^4\nThe input is generated such that edges represents a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def longestSpecialPath(self, edges: List[List[int]], nums: List[int]) -> List[int]:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "06695067fb244345839a10ef5eac2c86539a36aa36e88e285ff5d06371da0192",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an array nums consisting of positive integers.\nA special subsequence is defined as a subsequence of length 4, represented by indices (p, q, r, s), where p < q < r < s. This subsequence must satisfy the following conditions:\n\nnums[p] * nums[r] == nums[q] * nums[s]\nThere must be at least one element between each pair of indices. In other words, q - p > 1, r - q > 1 and s - r > 1.\n\nReturn the number of different special subsequences in nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4,3,6,1]\nOutput: 1\nExplanation:\nThere is one special subsequence in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (1, 3, 3, 1).\nnums[p] * nums[r] = nums[0] * nums[4] = 1 * 3 = 3\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 1 = 3\n\n\n\n\nExample 2:\n\nInput: nums = [3,4,3,4,3,4,3,4]\nOutput: 3\nExplanation:\nThere are three special subsequences in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (3, 3, 3, 3).\nnums[p] * nums[r] = nums[0] * nums[4] = 3 * 3 = 9\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 3 = 9\n\n\n(p, q, r, s) = (1, 3, 5, 7):\n\t\nThis corresponds to elements (4, 4, 4, 4).\nnums[p] * nums[r] = nums[1] * nums[5] = 4 * 4 = 16\nnums[q] * nums[s] = nums[3] * nums[7] = 4 * 4 = 16\n\n\n(p, q, r, s) = (0, 2, 5, 7):\n\t\nThis corresponds to elements (3, 3, 4, 4).\nnums[p] * nums[r] = nums[0] * nums[5] = 3 * 4 = 12\nnums[q] * nums[s] = nums[2] * nums[7] = 3 * 4 = 12\n\n\n\n\n \nConstraints:\n\n7 <= nums.length <= 1000\n1 <= nums[i] <= 1000\n\nStarter code:\n```python\nclass Solution:\n    def numberOfSubsequences(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "af9670f6dc5b0a5da8763eb4d65cc3874ee716b9b93952698dcf986b21911c39",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "There exists an undirected tree with n nodes numbered 0 to n - 1. You are given a 2D integer array edges of length n - 1, where edges[i] = [u_i, v_i, w_i] indicates that there is an edge between nodes u_i and v_i with weight w_i in the tree.\nYour task is to remove zero or more edges such that:\n\nEach node has an edge with at most k other nodes, where k is given.\nThe sum of the weights of the remaining edges is maximized.\n\nReturn the maximum possible sum of weights for the remaining edges after making the necessary removals.\n \nExample 1:\n\nInput: edges = [[0,1,4],[0,2,2],[2,3,12],[2,4,6]], k = 2\nOutput: 22\nExplanation:\n\n\nNode 2 has edges with 3 other nodes. We remove the edge [0, 2, 2], ensuring that no node has edges with more than k = 2 nodes.\nThe sum of weights is 22, and we can't achieve a greater sum. Thus, the answer is 22.\n\n\nExample 2:\n\nInput: edges = [[0,1,5],[1,2,10],[0,3,15],[3,4,20],[3,5,5],[0,6,10]], k = 3\nOutput: 65\nExplanation:\n\nSince no node has edges connecting it to more than k = 3 nodes, we don't remove any edges.\nThe sum of weights is 65. Thus, the answer is 65.\n\n\n \nConstraints:\n\n2 <= n <= 10^5\n1 <= k <= n - 1\nedges.length == n - 1\nedges[i].length == 3\n0 <= edges[i][0] <= n - 1\n0 <= edges[i][1] <= n - 1\n1 <= edges[i][2] <= 10^6\nThe input is generated such that edges form a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def maximizeSumOfWeights(self, edges: List[List[int]], k: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "0d454d02b53e48716ebe8598924876051f30f5cff328f24d6f20862d1756455f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer x is called a 321-like Number when it satisfies the following condition. This definition is the same as the one in Problem A.\n\n- The digits of x are strictly decreasing from top to bottom.\n- In other words, if x has d digits, it satisfies the following for every integer i such that 1 \\le i < d:\n- (the i-th digit from the top of x) > (the (i+1)-th digit from the top of x).\n\n\n\nNote that all one-digit positive integers are 321-like Numbers.\nFor example, 321, 96410, and 1 are 321-like Numbers, but 123, 2109, and 86411 are not.\nFind the K-th smallest 321-like Number.\n\nInput\n\nThe input is given from Standard Input in the following format:\nK\n\nOutput\n\nPrint the K-th smallest 321-like Number as an integer.\n\nConstraints\n\n\n- All input values are integers.\n- 1 \\le K\n- At least K 321-like Numbers exist.\n\nSample Input 1\n\n15\n\nSample Output 1\n\n32\n\nThe 321-like Numbers are (1,2,3,4,5,6,7,8,9,10,20,21,30,31,32,40,\\dots) from smallest to largest.\nThe 15-th smallest of them is 32.\n\nSample Input 2\n\n321\n\nSample Output 2\n\n9610\n\nSample Input 3\n\n777\n\nSample Output 3\n\n983210"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "a5c7cb5777f01ca6baf150badb0ee72b048fc17855d38fbe18d2cc8fea3a8a79",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer not less than 10 whose top digit (the most significant digit) in decimal representation is strictly larger than every other digit in that number is called a Snake number.\nFor example, 31 and 201 are Snake numbers, but 35 and 202 are not.\nFind how many Snake numbers exist between L and R, inclusive.\n\nInput\n\nThe input is given from Standard Input in the following format:\nL R\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 10 \\leq L \\leq R \\leq 10^{18}\n- All input values are integers.\n\nSample Input 1\n\n97 210\n\nSample Output 1\n\n6\n\nThe Snake numbers between 97 and 210, inclusive, are 97, 98, 100, 200, 201, and 210: there are six.\n\nSample Input 2\n\n1000 9999\n\nSample Output 2\n\n2025\n\nSample Input 3\n\n252509054433933519 760713016476190692\n\nSample Output 3\n\n221852052834757"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "c5e898d55a44c2813259b95b95ce7e28b7ccea777e48a18191d2e0444199979f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "You are given an array of positive integers nums.\nAn array arr is called product equivalent if prod(arr) == lcm(arr) * gcd(arr), where:\n\nprod(arr) is the product of all elements of arr.\ngcd(arr) is the GCD of all elements of arr.\nlcm(arr) is the LCM of all elements of arr.\n\nReturn the length of the longest product equivalent subarray of nums.\nA subarray is a contiguous non-empty sequence of elements within an array.\nThe term gcd(a, b) denotes the greatest common divisor of a and b.\nThe term lcm(a, b) denotes the least common multiple of a and b.\n \nExample 1:\n\nInput: nums = [1,2,1,2,1,1,1]\nOutput: 5\nExplanation: \nThe longest product equivalent subarray is [1, 2, 1, 1, 1], where prod([1, 2, 1, 1, 1]) = 2, gcd([1, 2, 1, 1, 1]) = 1, and lcm([1, 2, 1, 1, 1]) = 2.\n\nExample 2:\n\nInput: nums = [2,3,4,5,6]\nOutput: 3\nExplanation: \nThe longest product equivalent subarray is [3, 4, 5].\n\nExample 3:\n\nInput: nums = [1,2,3,1,4,5,1]\nOutput: 5\n\n \nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 10\n\nStarter code:\n```python\nclass Solution:\n    def maxLength(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "36833ee1e95800cd522aeebf0e25027ac5634cdfdd1587f0bf3c7222929cf9ea",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "Takahashi has two sheets A and B, each composed of black squares and transparent squares, and an infinitely large sheet C composed of transparent squares.\nThere is also an ideal sheet X for Takahashi composed of black squares and transparent squares.\nThe sizes of sheets A, B, and X are H_A rows \\times W_A columns, H_B rows \\times W_B columns, and H_X rows \\times W_X columns, respectively.\nThe squares of sheet A are represented by H_A strings of length W_A, A_1, A_2, \\ldots, A_{H_A} consisting of . and #.\nIf the j-th character (1\\leq j\\leq W_A) of A_i (1\\leq i\\leq H_A) is ., the square at the i-th row from the top and j-th column from the left is transparent; if it is #, that square is black.\nSimilarly, the squares of sheets B and X are represented by H_B strings of length W_B, B_1, B_2, \\ldots, B_{H_B}, and H_X strings of length W_X, X_1, X_2, \\ldots, X_{H_X}, respectively.\nTakahashi's goal is to create sheet X using all black squares in sheets A and B by following the steps below with sheets A, B, and C.\n\n- Paste sheets A and B onto sheet C along the grid. Each sheet can be pasted anywhere by translating it, but it cannot be cut or rotated.\n- Cut out an H_X\\times W_X area from sheet C along the grid. Here, a square of the cut-out sheet will be black if a black square of sheet A or B is pasted there, and transparent otherwise.\n\nDetermine whether Takahashi can achieve his goal by appropriately choosing the positions where the sheets are pasted and the area to cut out, that is, whether he can satisfy both of the following conditions.\n\n- The cut-out sheet includes all black squares of sheets A and B. The black squares of sheets A and B may overlap on the cut-out sheet.\n- The cut-out sheet coincides sheet X without rotating or flipping.\n\nInput\n\nThe input is given from Standard Input in the following format:\nH_A W_A\nA_1\nA_2\n\\vdots\nA_{H_A}\nH_B W_B\nB_1\nB_2\n\\vdots\nB_{H_B}\nH_X W_X\nX_1\nX_2\n\\vdots\nX_{H_X}\n\nOutput\n\nIf Takahashi can achieve the goal described in the problem statement, print Yes; otherwise, print No.\n\nConstraints\n\n\n- 1\\leq H_A, W_A, H_B, W_B, H_X, W_X\\leq 10\n- H_A, W_A, H_B, W_B, H_X, W_X are integers.\n- A_i is a string of length W_A consisting of . and #.\n- B_i is a string of length W_B consisting of . and #.\n- X_i is a string of length W_X consisting of . and #.\n- Sheets A, B, and X each contain at least one black square.\n\nSample Input 1\n\n3 5\n#.#..\n.....\n.#...\n2 2\n#.\n.#\n5 3\n...\n#.#\n.#.\n.#.\n...\n\nSample Output 1\n\nYes\n\nFirst, paste sheet A onto sheet C, as shown in the figure below.\n     \\vdots\n  .......  \n  .#.#...  \n\\cdots.......\\cdots\n  ..#....  \n  .......  \n     \\vdots\n\nNext, paste sheet B so that its top-left corner aligns with that of sheet A, as shown in the figure below.\n     \\vdots\n  .......  \n  .#.#...  \n\\cdots..#....\\cdots\n  ..#....  \n  .......  \n     \\vdots\n\nNow, cut out a 5\\times 3 area with the square in the first row and second column of the range illustrated above as the top-left corner, as shown in the figure below.\n...\n#.#\n.#.\n.#.\n...\n\nThis includes all black squares of sheets A and B and matches sheet X, satisfying the conditions.\nTherefore, print Yes.\n\nSample Input 2\n\n2 2\n#.\n.#\n2 2\n#.\n.#\n2 2\n##\n##\n\nSample Output 2\n\nNo\n\nNote that sheets A and B may not be rotated or flipped when pasting them.\n\nSample Input 3\n\n1 1\n#\n1 2\n##\n1 1\n#\n\nSample Output 3\n\nNo\n\nNo matter how you paste or cut, you cannot cut out a sheet that includes all black squares of sheet B, so you cannot satisfy the first condition.\nTherefore, print No.\n\nSample Input 4\n\n3 3\n###\n...\n...\n3 3\n#..\n#..\n#..\n3 3\n..#\n..#\n###\n\nSample Output 4\n\nYes"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "length",
+    "qid": "b6c8c82d37527db4195e7ec54b2389efd6ac545ee947a3a42b678b4f955b7378",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "There is an N \\times M grid and a player standing on it.\r\nLet (i,j) denote the square at the i-th row from the top and j-th column from the left of this grid.\r\nEach square of this grid is ice or rock, which is represented by N strings S_1,S_2,\\dots,S_N of length M as follows:\n\n- if the j-th character of S_i is ., square (i,j) is ice;\n- if the j-th character of S_i is #, square (i,j) is rock.\n\nThe outer periphery of this grid (all squares in the 1-st row, N-th row, 1-st column, M-th column) is rock.\nInitially, the player rests on the square (2,2), which is ice.\r\nThe player can make the following move zero or more times.\n\n- First, specify the direction of movement: up, down, left, or right.\n- Then, keep moving in that direction until the player bumps against a rock. Formally, keep doing the following:\n- if the next square in the direction of movement is ice, go to that square and keep moving;\n- if the next square in the direction of movement is rock, stay in the current square and stop moving.\n\n\n\nFind the number of ice squares the player can touch (pass or rest on).\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M\r\nS_1\r\nS_2\r\n\\vdots\r\nS_N\n\nOutput\n\nPrint the answer as an integer.\n\nConstraints\n\n\n- 3 \\le N,M \\le 200\n- S_i is a string of length M consisting of # and ..\n- Square (i, j) is rock if i=1, i=N, j=1, or j=M.\n- Square (2,2) is ice.\n\nSample Input 1\n\n6 6\r\n######\r\n#....#\r\n#.#..#\r\n#..#.#\r\n#....#\r\n######\n\nSample Output 1\n\n12\r\n\nFor instance, the player can rest on (5,5) by moving as follows:\n\n- (2,2) \\rightarrow (5,2) \\rightarrow (5,5).\n\nThe player can pass (2,4) by moving as follows:\n\n- (2,2) \\rightarrow (2,5), passing (2,4) in the process.\n\nThe player cannot pass or rest on (3,4).\n\nSample Input 2\n\n21 25\r\n#########################\r\n#..............###...####\r\n#..............#..#...###\r\n#........###...#...#...##\r\n#........#..#..#........#\r\n#...##...#..#..#...#....#\r\n#..#..#..###...#..#.....#\r\n#..#..#..#..#..###......#\r\n#..####..#..#...........#\r\n#..#..#..###............#\r\n#..#..#.................#\r\n#........##.............#\r\n#.......#..#............#\r\n#..........#....#.......#\r\n#........###...##....#..#\r\n#..........#..#.#...##..#\r\n#.......#..#....#..#.#..#\r\n##.......##.....#....#..#\r\n###.............#....#..#\r\n####.................#..#\r\n#########################\n\nSample Output 2\n\n215"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "a4a8b0fd387ca27f42ae2bbf4811c07335af23438976d9b01a232f35f470c60b",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "There are N squares arranged in a row, labeled 1, 2, \\ldots, N from left to right.\nYou are given M pairs of integers (L_1, R_1), \\ldots, (L_M, R_M).\nA square j is defined to be bad if and only if there exists some i such that L_i \\leq j \\leq R_i.\nDetermine whether you can move from square 1 to square N by repeatedly performing the following action:\n\n- Let your current square be x. Choose an integer i that satisfies all of the following conditions, and move to square x + i.\n- A \\leq i \\leq B\n- x + i \\leq N\n- Square x + i is not bad.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M A B\r\nL_1 R_1\r\nL_2 R_2\r\n\\vdots\r\nL_M R_M\n\nOutput\n\nIf it is possible to reach square N by repeating the action described in the problem statement, print Yes. Otherwise, print No.\n\nConstraints\n\n\n- 2 \\leq N \\leq 10^{12}\n- 0 \\leq M \\leq 2 \\times 10^4\n- 1 \\leq A \\leq B \\leq 20\n- 1 < L_i \\leq R_i < N \\ (1 \\leq i \\leq M)\n- R_i < L_{i+1} \\ (1 \\leq i \\leq M - 1)\n- All input values are integers.\n\nSample Input 1\n\n24 2 3 5\r\n7 8\r\n17 20\n\nSample Output 1\n\nYes\r\n\nYou can move to square N in this way: 1 \\to 6 \\to 9 \\to 12 \\to 16 \\to 21 \\to 24.\n\nSample Input 2\n\n30 1 5 8\r\n4 24\n\nSample Output 2\n\nNo\n\nSample Input 3\n\n100 4 10 11\r\n16 18\r\n39 42\r\n50 55\r\n93 99\n\nSample Output 3\n\nYes"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "06695067fb244345839a10ef5eac2c86539a36aa36e88e285ff5d06371da0192",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an array nums consisting of positive integers.\nA special subsequence is defined as a subsequence of length 4, represented by indices (p, q, r, s), where p < q < r < s. This subsequence must satisfy the following conditions:\n\nnums[p] * nums[r] == nums[q] * nums[s]\nThere must be at least one element between each pair of indices. In other words, q - p > 1, r - q > 1 and s - r > 1.\n\nReturn the number of different special subsequences in nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4,3,6,1]\nOutput: 1\nExplanation:\nThere is one special subsequence in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (1, 3, 3, 1).\nnums[p] * nums[r] = nums[0] * nums[4] = 1 * 3 = 3\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 1 = 3\n\n\n\n\nExample 2:\n\nInput: nums = [3,4,3,4,3,4,3,4]\nOutput: 3\nExplanation:\nThere are three special subsequences in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (3, 3, 3, 3).\nnums[p] * nums[r] = nums[0] * nums[4] = 3 * 3 = 9\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 3 = 9\n\n\n(p, q, r, s) = (1, 3, 5, 7):\n\t\nThis corresponds to elements (4, 4, 4, 4).\nnums[p] * nums[r] = nums[1] * nums[5] = 4 * 4 = 16\nnums[q] * nums[s] = nums[3] * nums[7] = 4 * 4 = 16\n\n\n(p, q, r, s) = (0, 2, 5, 7):\n\t\nThis corresponds to elements (3, 3, 4, 4).\nnums[p] * nums[r] = nums[0] * nums[5] = 3 * 4 = 12\nnums[q] * nums[s] = nums[2] * nums[7] = 3 * 4 = 12\n\n\n\n\n \nConstraints:\n\n7 <= nums.length <= 1000\n1 <= nums[i] <= 1000\n\nStarter code:\n```python\nclass Solution:\n    def numberOfSubsequences(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "a71a1b4759e06cbb955c21c8c0597ec93ccd862c930db8ce46930b1da87999b5",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "An integer sequence of length between 1 and N, inclusive, where each element is between 1 and M, inclusive, is called a good sequence.\nThe score of a good sequence is defined as the number of positive divisors of X, where X is the product of the elements in the sequence.\nThere are \\displaystyle \\sum_{k=1}^{N}M^k good sequences. Find the sum of the scores of all those sequences modulo 998244353.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M\n\nOutput\n\nPrint the answer as an integer.\n\nConstraints\n\n\n- 1 \\leq N \\leq 10^{18}\n- 1 \\leq M \\leq 16\n- All input values are integers.\n\nSample Input 1\n\n1 7\n\nSample Output 1\n\n16\n\nThere are seven good sequences: (1),(2),(3),(4),(5),(6),(7). Their scores are 1,2,2,3,2,4,2, respectively, so the answer is 1+2+2+3+2+4+2=16.\n\nSample Input 2\n\n3 11\n\nSample Output 2\n\n16095\n\nFor example, (8,11) and (1,8,2) are good sequences. Here is the process of calculating their scores:\n\n- The product of the elements in (8,11) is 8 \\times 11 = 88. 88 has eight positive divisors: 1,2,4,8,11,22,44,88, so the score of (8,11) is 8.\n- The product of the elements in (1,8,2) is 1 \\times 8 \\times 2 = 16. 16 has five positive divisors: 1,2,4,8,16, so the score of (1,8,2) is 5.\n\nSample Input 3\n\n81131 14\n\nSample Output 3\n\n182955659\n\nRemember to take the result modulo 998244353."
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "ecfeee8ea522e2b174096885006ec9a87fb226adb9056ce617d560973c10ea36",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "You are given an undirected tree rooted at node 0 with n nodes numbered from 0 to n - 1, represented by a 2D array edges of length n - 1, where edges[i] = [u_i, v_i, length_i] indicates an edge between nodes u_i and v_i with length length_i. You are also given an integer array nums, where nums[i] represents the value at node i.\nA special path is defined as a downward path from an ancestor node to a descendant node such that all the values of the nodes in that path are unique.\nNote that a path may start and end at the same node.\nReturn an array result of size 2, where result[0] is the length of the longest special path, and result[1] is the minimum number of nodes in all possible longest special paths.\n \nExample 1:\n\nInput: edges = [[0,1,2],[1,2,3],[1,3,5],[1,4,4],[2,5,6]], nums = [2,1,2,1,3,1]\nOutput: [6,2]\nExplanation:\nIn the image below, nodes are colored by their corresponding values in nums\n\nThe longest special paths are 2 -> 5 and 0 -> 1 -> 4, both having a length of 6. The minimum number of nodes across all longest special paths is 2.\n\nExample 2:\n\nInput: edges = [[1,0,8]], nums = [2,2]\nOutput: [0,1]\nExplanation:\n\nThe longest special paths are 0 and 1, both having a length of 0. The minimum number of nodes across all longest special paths is 1.\n\n \nConstraints:\n\n2 <= n <= 5 * 10^4\nedges.length == n - 1\nedges[i].length == 3\n0 <= u_i, v_i < n\n1 <= length_i <= 10^3\nnums.length == n\n0 <= nums[i] <= 5 * 10^4\nThe input is generated such that edges represents a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def longestSpecialPath(self, edges: List[List[int]], nums: List[int]) -> List[int]:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "af9670f6dc5b0a5da8763eb4d65cc3874ee716b9b93952698dcf986b21911c39",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "There exists an undirected tree with n nodes numbered 0 to n - 1. You are given a 2D integer array edges of length n - 1, where edges[i] = [u_i, v_i, w_i] indicates that there is an edge between nodes u_i and v_i with weight w_i in the tree.\nYour task is to remove zero or more edges such that:\n\nEach node has an edge with at most k other nodes, where k is given.\nThe sum of the weights of the remaining edges is maximized.\n\nReturn the maximum possible sum of weights for the remaining edges after making the necessary removals.\n \nExample 1:\n\nInput: edges = [[0,1,4],[0,2,2],[2,3,12],[2,4,6]], k = 2\nOutput: 22\nExplanation:\n\n\nNode 2 has edges with 3 other nodes. We remove the edge [0, 2, 2], ensuring that no node has edges with more than k = 2 nodes.\nThe sum of weights is 22, and we can't achieve a greater sum. Thus, the answer is 22.\n\n\nExample 2:\n\nInput: edges = [[0,1,5],[1,2,10],[0,3,15],[3,4,20],[3,5,5],[0,6,10]], k = 3\nOutput: 65\nExplanation:\n\nSince no node has edges connecting it to more than k = 3 nodes, we don't remove any edges.\nThe sum of weights is 65. Thus, the answer is 65.\n\n\n \nConstraints:\n\n2 <= n <= 10^5\n1 <= k <= n - 1\nedges.length == n - 1\nedges[i].length == 3\n0 <= edges[i][0] <= n - 1\n0 <= edges[i][1] <= n - 1\n1 <= edges[i][2] <= 10^6\nThe input is generated such that edges form a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def maximizeSumOfWeights(self, edges: List[List[int]], k: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "9bef5f39cf530bdaa006d8e843b1e6e7ae8ef31efb8495f424fcec506d8007ea",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "Note: This problem has almost the same setting as Problem F. Only the parts in bold in the main text and constraints differ.\nYou are holding a ring with both hands.\nThis ring consists of N\\ (N \\geq 3) parts numbered 1,2,\\dots,N, where parts i and i+1 (1 \\leq i \\leq N-1) are adjacent, and parts 1 and N are also adjacent.\nInitially, your left hand is holding part 1, and your right hand is holding part 2.\nIn one operation, you can do the following:\n\n- Move one of your hands to an adjacent part of the part it is currently holding. However, you can do this only if the other hand is not on the destination part.\n\nThe following figure shows the initial state and examples of operations that can and cannot be made from there. The number written on each part of the ring represents the part number, and the circles labeled L and R represent your left and right hands, respectively.\n\nYou need to follow Q instructions given to you in order.\nThe i-th (1 \\leq i \\leq Q) instruction is represented by a character H_i and an integer T_i, meaning the following:\n\n- Perform some number of operations (possibly zero) so that your left hand (if H_i is L) or your right hand (if H_i is R) is holding part T_i.\n  Here, you must not move the other hand not specified by H_i.\n\nIt is guaranteed that only achievable instructions are given.\n\nDetails\nUnder the settings of this problem, it can be proved that the positions of both hands are uniquely determined just before following the i-th instruction for each i.\nAt that time, if we denote the positions of the left and right hands as parts l_i and r_i, respectively, it is guaranteed that T_i \\neq r_i when H_i is L, and T_i \\neq l_i when H_i is R.\n\n\nFind the minimum total number of operations required to follow all the instructions.\n\nInput\n\nThe Input is given from Standard Input in the following format:\nN Q\nH_1 T_1\nH_2 T_2\n\\vdots\nH_Q T_Q\n\nOutput\n\nPrint the minimum total number of operations required to follow all the instructions.\n\nConstraints\n\n\n- 3 \\leq N \\leq 100\n- 1 \\leq Q \\leq 100\n- H_i is L or R.\n- 1 \\leq T_i \\leq N\n- N, Q, and T_i are integers.\n- Only achievable instructions are given (see the problem statement for details).\n\nSample Input 1\n\n6 3\nR 4\nL 5\nR 6\n\nSample Output 1\n\n8\n\n\nBy performing the following operations, you can follow all Q instructions in order.\n\n- Move your right hand as part 2 \\rightarrow 3 \\rightarrow 4 to follow the first instruction.\n- Move your left hand as part 1 \\rightarrow 6 \\rightarrow 5 to follow the second instruction.\n- Move your right hand as part 4 \\rightarrow 3 \\rightarrow 2 \\rightarrow 1 \\rightarrow 6 to follow the third instruction.\n\nIn this case, the total number of operations is 2+2+4=8, which is the minimum.\n(Note that when following the third instruction, you cannot move your right hand as part 4 \\rightarrow 5 \\rightarrow 6.)\n\nSample Input 2\n\n100 2\nL 1\nR 2\n\nSample Output 2\n\n0\n\nThere are cases where you can follow the instructions without performing any operations.\n\nSample Input 3\n\n30 8\nR 23\nR 26\nR 29\nL 20\nR 29\nR 19\nL 7\nL 16\n\nSample Output 3\n\n92"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "2fd030d06053863b4215f5cdc29efb0423c74da2de0f53110fa2a7a8f0796189",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "You are given an integer array nums and two integers cost1 and cost2. You are allowed to perform either of the following operations any number of times:\n\nChoose an index i from nums and increase nums[i] by 1 for a cost of cost1.\nChoose two different indices i, j, from nums and increase nums[i] and nums[j] by 1 for a cost of cost2.\n\nReturn the minimum cost required to make all elements in the array equal. \nSince the answer may be very large, return it modulo 10^9 + 7.\n \nExample 1:\n\nInput: nums = [4,1], cost1 = 5, cost2 = 2\nOutput: 15\nExplanation: \nThe following operations can be performed to make the values equal:\n\nIncrease nums[1] by 1 for a cost of 5. nums becomes [4,2].\nIncrease nums[1] by 1 for a cost of 5. nums becomes [4,3].\nIncrease nums[1] by 1 for a cost of 5. nums becomes [4,4].\n\nThe total cost is 15.\n\nExample 2:\n\nInput: nums = [2,3,3,3,5], cost1 = 2, cost2 = 1\nOutput: 6\nExplanation: \nThe following operations can be performed to make the values equal:\n\nIncrease nums[0] and nums[1] by 1 for a cost of 1. nums becomes [3,4,3,3,5].\nIncrease nums[0] and nums[2] by 1 for a cost of 1. nums becomes [4,4,4,3,5].\nIncrease nums[0] and nums[3] by 1 for a cost of 1. nums becomes [5,4,4,4,5].\nIncrease nums[1] and nums[2] by 1 for a cost of 1. nums becomes [5,5,5,4,5].\nIncrease nums[3] by 1 for a cost of 2. nums becomes [5,5,5,5,5].\n\nThe total cost is 6.\n\nExample 3:\n\nInput: nums = [3,5,3], cost1 = 1, cost2 = 3\nOutput: 4\nExplanation:\nThe following operations can be performed to make the values equal:\n\nIncrease nums[0] by 1 for a cost of 1. nums becomes [4,5,3].\nIncrease nums[0] by 1 for a cost of 1. nums becomes [5,5,3].\nIncrease nums[2] by 1 for a cost of 1. nums becomes [5,5,4].\nIncrease nums[2] by 1 for a cost of 1. nums becomes [5,5,5].\n\nThe total cost is 4.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^6\n1 <= cost1 <= 10^6\n1 <= cost2 <= 10^6\n\nStarter code:\n```python\nclass Solution:\n    def minCostToEqualizeArray(self, nums: List[int], cost1: int, cost2: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "logistic",
+    "qid": "41613d7b73aa2f93ab80d110103fdf47df4d4c1e27ce1321e6386b817a53d435",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "You are given positive integers N, M, and a sequence A = (A_1, A_2, \\dots, A_N) of length N, each element being an integer between 1 and N, inclusive.\nFind the number, modulo 998244353, of sequences x = (x_1, x_2, \\dots, x_N) of length N, each element being an integer between 1 and M, inclusive, that satisfy the following condition:\n\n- x_i \\leq x_{A_i} for every i (1 \\leq i \\leq N).\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M\r\nA_1 A_2 \\dots A_N\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 1 \\leq N, M \\leq 2025\n- 1 \\leq A_i \\leq N\n- All input values are integers.\n\nSample Input 1\n\n3 3\r\n2 1 1\n\nSample Output 1\n\n6\r\n\nThe sequences x=(1,1,1),(2,2,1),(2,2,2),(3,3,1),(3,3,2),(3,3,3) satisfy the condition.\n\nSample Input 2\n\n4 9\r\n1 1 1 1\n\nSample Output 2\n\n2025\n\nSample Input 3\n\n10 5\r\n9 4 5 5 4 2 1 5 7 2\n\nSample Output 3\n\n10010"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "a4a8b0fd387ca27f42ae2bbf4811c07335af23438976d9b01a232f35f470c60b",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "There are N squares arranged in a row, labeled 1, 2, \\ldots, N from left to right.\nYou are given M pairs of integers (L_1, R_1), \\ldots, (L_M, R_M).\nA square j is defined to be bad if and only if there exists some i such that L_i \\leq j \\leq R_i.\nDetermine whether you can move from square 1 to square N by repeatedly performing the following action:\n\n- Let your current square be x. Choose an integer i that satisfies all of the following conditions, and move to square x + i.\n- A \\leq i \\leq B\n- x + i \\leq N\n- Square x + i is not bad.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M A B\r\nL_1 R_1\r\nL_2 R_2\r\n\\vdots\r\nL_M R_M\n\nOutput\n\nIf it is possible to reach square N by repeating the action described in the problem statement, print Yes. Otherwise, print No.\n\nConstraints\n\n\n- 2 \\leq N \\leq 10^{12}\n- 0 \\leq M \\leq 2 \\times 10^4\n- 1 \\leq A \\leq B \\leq 20\n- 1 < L_i \\leq R_i < N \\ (1 \\leq i \\leq M)\n- R_i < L_{i+1} \\ (1 \\leq i \\leq M - 1)\n- All input values are integers.\n\nSample Input 1\n\n24 2 3 5\r\n7 8\r\n17 20\n\nSample Output 1\n\nYes\r\n\nYou can move to square N in this way: 1 \\to 6 \\to 9 \\to 12 \\to 16 \\to 21 \\to 24.\n\nSample Input 2\n\n30 1 5 8\r\n4 24\n\nSample Output 2\n\nNo\n\nSample Input 3\n\n100 4 10 11\r\n16 18\r\n39 42\r\n50 55\r\n93 99\n\nSample Output 3\n\nYes"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "06695067fb244345839a10ef5eac2c86539a36aa36e88e285ff5d06371da0192",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an array nums consisting of positive integers.\nA special subsequence is defined as a subsequence of length 4, represented by indices (p, q, r, s), where p < q < r < s. This subsequence must satisfy the following conditions:\n\nnums[p] * nums[r] == nums[q] * nums[s]\nThere must be at least one element between each pair of indices. In other words, q - p > 1, r - q > 1 and s - r > 1.\n\nReturn the number of different special subsequences in nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4,3,6,1]\nOutput: 1\nExplanation:\nThere is one special subsequence in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (1, 3, 3, 1).\nnums[p] * nums[r] = nums[0] * nums[4] = 1 * 3 = 3\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 1 = 3\n\n\n\n\nExample 2:\n\nInput: nums = [3,4,3,4,3,4,3,4]\nOutput: 3\nExplanation:\nThere are three special subsequences in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (3, 3, 3, 3).\nnums[p] * nums[r] = nums[0] * nums[4] = 3 * 3 = 9\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 3 = 9\n\n\n(p, q, r, s) = (1, 3, 5, 7):\n\t\nThis corresponds to elements (4, 4, 4, 4).\nnums[p] * nums[r] = nums[1] * nums[5] = 4 * 4 = 16\nnums[q] * nums[s] = nums[3] * nums[7] = 4 * 4 = 16\n\n\n(p, q, r, s) = (0, 2, 5, 7):\n\t\nThis corresponds to elements (3, 3, 4, 4).\nnums[p] * nums[r] = nums[0] * nums[5] = 3 * 4 = 12\nnums[q] * nums[s] = nums[2] * nums[7] = 3 * 4 = 12\n\n\n\n\n \nConstraints:\n\n7 <= nums.length <= 1000\n1 <= nums[i] <= 1000\n\nStarter code:\n```python\nclass Solution:\n    def numberOfSubsequences(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "a71a1b4759e06cbb955c21c8c0597ec93ccd862c930db8ce46930b1da87999b5",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "An integer sequence of length between 1 and N, inclusive, where each element is between 1 and M, inclusive, is called a good sequence.\nThe score of a good sequence is defined as the number of positive divisors of X, where X is the product of the elements in the sequence.\nThere are \\displaystyle \\sum_{k=1}^{N}M^k good sequences. Find the sum of the scores of all those sequences modulo 998244353.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M\n\nOutput\n\nPrint the answer as an integer.\n\nConstraints\n\n\n- 1 \\leq N \\leq 10^{18}\n- 1 \\leq M \\leq 16\n- All input values are integers.\n\nSample Input 1\n\n1 7\n\nSample Output 1\n\n16\n\nThere are seven good sequences: (1),(2),(3),(4),(5),(6),(7). Their scores are 1,2,2,3,2,4,2, respectively, so the answer is 1+2+2+3+2+4+2=16.\n\nSample Input 2\n\n3 11\n\nSample Output 2\n\n16095\n\nFor example, (8,11) and (1,8,2) are good sequences. Here is the process of calculating their scores:\n\n- The product of the elements in (8,11) is 8 \\times 11 = 88. 88 has eight positive divisors: 1,2,4,8,11,22,44,88, so the score of (8,11) is 8.\n- The product of the elements in (1,8,2) is 1 \\times 8 \\times 2 = 16. 16 has five positive divisors: 1,2,4,8,16, so the score of (1,8,2) is 5.\n\nSample Input 3\n\n81131 14\n\nSample Output 3\n\n182955659\n\nRemember to take the result modulo 998244353."
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "ecfeee8ea522e2b174096885006ec9a87fb226adb9056ce617d560973c10ea36",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "You are given an undirected tree rooted at node 0 with n nodes numbered from 0 to n - 1, represented by a 2D array edges of length n - 1, where edges[i] = [u_i, v_i, length_i] indicates an edge between nodes u_i and v_i with length length_i. You are also given an integer array nums, where nums[i] represents the value at node i.\nA special path is defined as a downward path from an ancestor node to a descendant node such that all the values of the nodes in that path are unique.\nNote that a path may start and end at the same node.\nReturn an array result of size 2, where result[0] is the length of the longest special path, and result[1] is the minimum number of nodes in all possible longest special paths.\n \nExample 1:\n\nInput: edges = [[0,1,2],[1,2,3],[1,3,5],[1,4,4],[2,5,6]], nums = [2,1,2,1,3,1]\nOutput: [6,2]\nExplanation:\nIn the image below, nodes are colored by their corresponding values in nums\n\nThe longest special paths are 2 -> 5 and 0 -> 1 -> 4, both having a length of 6. The minimum number of nodes across all longest special paths is 2.\n\nExample 2:\n\nInput: edges = [[1,0,8]], nums = [2,2]\nOutput: [0,1]\nExplanation:\n\nThe longest special paths are 0 and 1, both having a length of 0. The minimum number of nodes across all longest special paths is 1.\n\n \nConstraints:\n\n2 <= n <= 5 * 10^4\nedges.length == n - 1\nedges[i].length == 3\n0 <= u_i, v_i < n\n1 <= length_i <= 10^3\nnums.length == n\n0 <= nums[i] <= 5 * 10^4\nThe input is generated such that edges represents a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def longestSpecialPath(self, edges: List[List[int]], nums: List[int]) -> List[int]:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "af9670f6dc5b0a5da8763eb4d65cc3874ee716b9b93952698dcf986b21911c39",
+    "true": "Hard",
+    "predicted": "Medium",
+    "text": "There exists an undirected tree with n nodes numbered 0 to n - 1. You are given a 2D integer array edges of length n - 1, where edges[i] = [u_i, v_i, w_i] indicates that there is an edge between nodes u_i and v_i with weight w_i in the tree.\nYour task is to remove zero or more edges such that:\n\nEach node has an edge with at most k other nodes, where k is given.\nThe sum of the weights of the remaining edges is maximized.\n\nReturn the maximum possible sum of weights for the remaining edges after making the necessary removals.\n \nExample 1:\n\nInput: edges = [[0,1,4],[0,2,2],[2,3,12],[2,4,6]], k = 2\nOutput: 22\nExplanation:\n\n\nNode 2 has edges with 3 other nodes. We remove the edge [0, 2, 2], ensuring that no node has edges with more than k = 2 nodes.\nThe sum of weights is 22, and we can't achieve a greater sum. Thus, the answer is 22.\n\n\nExample 2:\n\nInput: edges = [[0,1,5],[1,2,10],[0,3,15],[3,4,20],[3,5,5],[0,6,10]], k = 3\nOutput: 65\nExplanation:\n\nSince no node has edges connecting it to more than k = 3 nodes, we don't remove any edges.\nThe sum of weights is 65. Thus, the answer is 65.\n\n\n \nConstraints:\n\n2 <= n <= 10^5\n1 <= k <= n - 1\nedges.length == n - 1\nedges[i].length == 3\n0 <= edges[i][0] <= n - 1\n0 <= edges[i][1] <= n - 1\n1 <= edges[i][2] <= 10^6\nThe input is generated such that edges form a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def maximizeSumOfWeights(self, edges: List[List[int]], k: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "9bef5f39cf530bdaa006d8e843b1e6e7ae8ef31efb8495f424fcec506d8007ea",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "Note: This problem has almost the same setting as Problem F. Only the parts in bold in the main text and constraints differ.\nYou are holding a ring with both hands.\nThis ring consists of N\\ (N \\geq 3) parts numbered 1,2,\\dots,N, where parts i and i+1 (1 \\leq i \\leq N-1) are adjacent, and parts 1 and N are also adjacent.\nInitially, your left hand is holding part 1, and your right hand is holding part 2.\nIn one operation, you can do the following:\n\n- Move one of your hands to an adjacent part of the part it is currently holding. However, you can do this only if the other hand is not on the destination part.\n\nThe following figure shows the initial state and examples of operations that can and cannot be made from there. The number written on each part of the ring represents the part number, and the circles labeled L and R represent your left and right hands, respectively.\n\nYou need to follow Q instructions given to you in order.\nThe i-th (1 \\leq i \\leq Q) instruction is represented by a character H_i and an integer T_i, meaning the following:\n\n- Perform some number of operations (possibly zero) so that your left hand (if H_i is L) or your right hand (if H_i is R) is holding part T_i.\n  Here, you must not move the other hand not specified by H_i.\n\nIt is guaranteed that only achievable instructions are given.\n\nDetails\nUnder the settings of this problem, it can be proved that the positions of both hands are uniquely determined just before following the i-th instruction for each i.\nAt that time, if we denote the positions of the left and right hands as parts l_i and r_i, respectively, it is guaranteed that T_i \\neq r_i when H_i is L, and T_i \\neq l_i when H_i is R.\n\n\nFind the minimum total number of operations required to follow all the instructions.\n\nInput\n\nThe Input is given from Standard Input in the following format:\nN Q\nH_1 T_1\nH_2 T_2\n\\vdots\nH_Q T_Q\n\nOutput\n\nPrint the minimum total number of operations required to follow all the instructions.\n\nConstraints\n\n\n- 3 \\leq N \\leq 100\n- 1 \\leq Q \\leq 100\n- H_i is L or R.\n- 1 \\leq T_i \\leq N\n- N, Q, and T_i are integers.\n- Only achievable instructions are given (see the problem statement for details).\n\nSample Input 1\n\n6 3\nR 4\nL 5\nR 6\n\nSample Output 1\n\n8\n\n\nBy performing the following operations, you can follow all Q instructions in order.\n\n- Move your right hand as part 2 \\rightarrow 3 \\rightarrow 4 to follow the first instruction.\n- Move your left hand as part 1 \\rightarrow 6 \\rightarrow 5 to follow the second instruction.\n- Move your right hand as part 4 \\rightarrow 3 \\rightarrow 2 \\rightarrow 1 \\rightarrow 6 to follow the third instruction.\n\nIn this case, the total number of operations is 2+2+4=8, which is the minimum.\n(Note that when following the third instruction, you cannot move your right hand as part 4 \\rightarrow 5 \\rightarrow 6.)\n\nSample Input 2\n\n100 2\nL 1\nR 2\n\nSample Output 2\n\n0\n\nThere are cases where you can follow the instructions without performing any operations.\n\nSample Input 3\n\n30 8\nR 23\nR 26\nR 29\nL 20\nR 29\nR 19\nL 7\nL 16\n\nSample Output 3\n\n92"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "0d454d02b53e48716ebe8598924876051f30f5cff328f24d6f20862d1756455f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer x is called a 321-like Number when it satisfies the following condition. This definition is the same as the one in Problem A.\n\n- The digits of x are strictly decreasing from top to bottom.\n- In other words, if x has d digits, it satisfies the following for every integer i such that 1 \\le i < d:\n- (the i-th digit from the top of x) > (the (i+1)-th digit from the top of x).\n\n\n\nNote that all one-digit positive integers are 321-like Numbers.\nFor example, 321, 96410, and 1 are 321-like Numbers, but 123, 2109, and 86411 are not.\nFind the K-th smallest 321-like Number.\n\nInput\n\nThe input is given from Standard Input in the following format:\nK\n\nOutput\n\nPrint the K-th smallest 321-like Number as an integer.\n\nConstraints\n\n\n- All input values are integers.\n- 1 \\le K\n- At least K 321-like Numbers exist.\n\nSample Input 1\n\n15\n\nSample Output 1\n\n32\n\nThe 321-like Numbers are (1,2,3,4,5,6,7,8,9,10,20,21,30,31,32,40,\\dots) from smallest to largest.\nThe 15-th smallest of them is 32.\n\nSample Input 2\n\n321\n\nSample Output 2\n\n9610\n\nSample Input 3\n\n777\n\nSample Output 3\n\n983210"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "40f21ef3f8e2ca034e1c501ea74ff36f6ecd70a0951cf43a16bcc2ae20d3f0ec",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "Takahashi and Aoki played rock-paper-scissors N times. [Note: In this game, Rock beats Scissors, Scissors beats Paper, and Paper beats Rock.]\nAoki's moves are represented by a string S of length N consisting of the characters R, P, and S.\r\nThe i-th character of S indicates Aoki's move in the i-th game: R for Rock, P for Paper, and S for Scissors.\nTakahashi's moves satisfy the following conditions:\n\n- Takahashi never lost to Aoki.\n- For i=1,2,\\ldots,N-1, Takahashi's move in the i-th game is different from his move in the (i+1)-th game.\n\nDetermine the maximum number of games Takahashi could have won.\nIt is guaranteed that there exists a sequence of moves for Takahashi that satisfies these conditions.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nS\n\nOutput\n\nPrint the maximum number of games Takahashi could have won.\n\nConstraints\n\n\n- 1\\leq N\\leq2\\times10 ^ 5\n- S is a string of length N consisting of R, P, and S.\n- N is an integer.\n\nSample Input 1\n\n6\r\nPRSSRS\n\nSample Output 1\n\n5\r\n\nIn the six games of rock-paper-scissors, Aoki played Paper, Rock, Scissors, Scissors, Rock, and Scissors.\nTakahashi can play Scissors, Paper, Rock, Scissors, Paper, and Rock to win the 1st, 2nd, 3rd, 5th, and 6th games.\nThere is no sequence of moves for Takahashi that satisfies the conditions and wins all six games, so print 5.\n\nSample Input 2\n\n10\r\nSSSSSSSSSS\n\nSample Output 2\n\n5\n\nSample Input 3\n\n24\r\nSPRPSRRRRRPPRPRPSSRSPRSS\n\nSample Output 3\n\n18"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "svm",
+    "qid": "35531d480689801ff69377ae448e731999fd230cfc429ecda1a77db138499724",
+    "true": "Easy",
+    "predicted": "Hard",
+    "text": "There are N dishes, and the i-th dish has a sweetness of A_i and a saltiness of B_i.\nTakahashi plans to arrange these N dishes in any order he likes and eat them in that order.\nHe will eat the dishes in the arranged order, but he will stop eating as soon as the total sweetness of the dishes he has eaten exceeds X or the total saltiness exceeds Y.\nFind the minimum possible number of dishes that he will end up eating.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN X Y\r\nA_1 A_2 \\ldots A_N\r\nB_1 B_2 \\ldots B_N\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 1 \\leq N \\leq 2 \\times 10^5\n- 1 \\leq X, Y \\leq 2 \\times 10^{14}\n- 1 \\leq A_i, B_i \\leq 10^9\n- All input values are integers.\n\nSample Input 1\n\n4 7 18\r\n2 3 5 1\r\n8 8 1 4\n\nSample Output 1\n\n2\r\n\nThe i-th dish will be denoted as dish i.\nIf he arranges the four dishes in the order 2, 3, 1, 4, as soon as he eats dishes 2 and 3, their total sweetness is 8, which is greater than 7. Therefore, in this case, he will end up eating two dishes.\nThe number of dishes he will eat cannot be 1 or less, so print 2.\n\nSample Input 2\n\n5 200000000000000 200000000000000\r\n1 1 1 1 1\r\n2 2 2 2 2\n\nSample Output 2\n\n5\n\nSample Input 3\n\n8 30 30\r\n1 2 3 4 5 6 7 8\r\n8 7 6 5 4 3 2 1\n\nSample Output 3\n\n6"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "ecfeee8ea522e2b174096885006ec9a87fb226adb9056ce617d560973c10ea36",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an undirected tree rooted at node 0 with n nodes numbered from 0 to n - 1, represented by a 2D array edges of length n - 1, where edges[i] = [u_i, v_i, length_i] indicates an edge between nodes u_i and v_i with length length_i. You are also given an integer array nums, where nums[i] represents the value at node i.\nA special path is defined as a downward path from an ancestor node to a descendant node such that all the values of the nodes in that path are unique.\nNote that a path may start and end at the same node.\nReturn an array result of size 2, where result[0] is the length of the longest special path, and result[1] is the minimum number of nodes in all possible longest special paths.\n \nExample 1:\n\nInput: edges = [[0,1,2],[1,2,3],[1,3,5],[1,4,4],[2,5,6]], nums = [2,1,2,1,3,1]\nOutput: [6,2]\nExplanation:\nIn the image below, nodes are colored by their corresponding values in nums\n\nThe longest special paths are 2 -> 5 and 0 -> 1 -> 4, both having a length of 6. The minimum number of nodes across all longest special paths is 2.\n\nExample 2:\n\nInput: edges = [[1,0,8]], nums = [2,2]\nOutput: [0,1]\nExplanation:\n\nThe longest special paths are 0 and 1, both having a length of 0. The minimum number of nodes across all longest special paths is 1.\n\n \nConstraints:\n\n2 <= n <= 5 * 10^4\nedges.length == n - 1\nedges[i].length == 3\n0 <= u_i, v_i < n\n1 <= length_i <= 10^3\nnums.length == n\n0 <= nums[i] <= 5 * 10^4\nThe input is generated such that edges represents a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def longestSpecialPath(self, edges: List[List[int]], nums: List[int]) -> List[int]:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "06695067fb244345839a10ef5eac2c86539a36aa36e88e285ff5d06371da0192",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "You are given an array nums consisting of positive integers.\nA special subsequence is defined as a subsequence of length 4, represented by indices (p, q, r, s), where p < q < r < s. This subsequence must satisfy the following conditions:\n\nnums[p] * nums[r] == nums[q] * nums[s]\nThere must be at least one element between each pair of indices. In other words, q - p > 1, r - q > 1 and s - r > 1.\n\nReturn the number of different special subsequences in nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4,3,6,1]\nOutput: 1\nExplanation:\nThere is one special subsequence in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (1, 3, 3, 1).\nnums[p] * nums[r] = nums[0] * nums[4] = 1 * 3 = 3\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 1 = 3\n\n\n\n\nExample 2:\n\nInput: nums = [3,4,3,4,3,4,3,4]\nOutput: 3\nExplanation:\nThere are three special subsequences in nums.\n\n(p, q, r, s) = (0, 2, 4, 6):\n\n\t\nThis corresponds to elements (3, 3, 3, 3).\nnums[p] * nums[r] = nums[0] * nums[4] = 3 * 3 = 9\nnums[q] * nums[s] = nums[2] * nums[6] = 3 * 3 = 9\n\n\n(p, q, r, s) = (1, 3, 5, 7):\n\t\nThis corresponds to elements (4, 4, 4, 4).\nnums[p] * nums[r] = nums[1] * nums[5] = 4 * 4 = 16\nnums[q] * nums[s] = nums[3] * nums[7] = 4 * 4 = 16\n\n\n(p, q, r, s) = (0, 2, 5, 7):\n\t\nThis corresponds to elements (3, 3, 4, 4).\nnums[p] * nums[r] = nums[0] * nums[5] = 3 * 4 = 12\nnums[q] * nums[s] = nums[2] * nums[7] = 3 * 4 = 12\n\n\n\n\n \nConstraints:\n\n7 <= nums.length <= 1000\n1 <= nums[i] <= 1000\n\nStarter code:\n```python\nclass Solution:\n    def numberOfSubsequences(self, nums: List[int]) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "af9670f6dc5b0a5da8763eb4d65cc3874ee716b9b93952698dcf986b21911c39",
+    "true": "Hard",
+    "predicted": "Easy",
+    "text": "There exists an undirected tree with n nodes numbered 0 to n - 1. You are given a 2D integer array edges of length n - 1, where edges[i] = [u_i, v_i, w_i] indicates that there is an edge between nodes u_i and v_i with weight w_i in the tree.\nYour task is to remove zero or more edges such that:\n\nEach node has an edge with at most k other nodes, where k is given.\nThe sum of the weights of the remaining edges is maximized.\n\nReturn the maximum possible sum of weights for the remaining edges after making the necessary removals.\n \nExample 1:\n\nInput: edges = [[0,1,4],[0,2,2],[2,3,12],[2,4,6]], k = 2\nOutput: 22\nExplanation:\n\n\nNode 2 has edges with 3 other nodes. We remove the edge [0, 2, 2], ensuring that no node has edges with more than k = 2 nodes.\nThe sum of weights is 22, and we can't achieve a greater sum. Thus, the answer is 22.\n\n\nExample 2:\n\nInput: edges = [[0,1,5],[1,2,10],[0,3,15],[3,4,20],[3,5,5],[0,6,10]], k = 3\nOutput: 65\nExplanation:\n\nSince no node has edges connecting it to more than k = 3 nodes, we don't remove any edges.\nThe sum of weights is 65. Thus, the answer is 65.\n\n\n \nConstraints:\n\n2 <= n <= 10^5\n1 <= k <= n - 1\nedges.length == n - 1\nedges[i].length == 3\n0 <= edges[i][0] <= n - 1\n0 <= edges[i][1] <= n - 1\n1 <= edges[i][2] <= 10^6\nThe input is generated such that edges form a valid tree.\n\nStarter code:\n```python\nclass Solution:\n    def maximizeSumOfWeights(self, edges: List[List[int]], k: int) -> int:\n        \n```"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "0d454d02b53e48716ebe8598924876051f30f5cff328f24d6f20862d1756455f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer x is called a 321-like Number when it satisfies the following condition. This definition is the same as the one in Problem A.\n\n- The digits of x are strictly decreasing from top to bottom.\n- In other words, if x has d digits, it satisfies the following for every integer i such that 1 \\le i < d:\n- (the i-th digit from the top of x) > (the (i+1)-th digit from the top of x).\n\n\n\nNote that all one-digit positive integers are 321-like Numbers.\nFor example, 321, 96410, and 1 are 321-like Numbers, but 123, 2109, and 86411 are not.\nFind the K-th smallest 321-like Number.\n\nInput\n\nThe input is given from Standard Input in the following format:\nK\n\nOutput\n\nPrint the K-th smallest 321-like Number as an integer.\n\nConstraints\n\n\n- All input values are integers.\n- 1 \\le K\n- At least K 321-like Numbers exist.\n\nSample Input 1\n\n15\n\nSample Output 1\n\n32\n\nThe 321-like Numbers are (1,2,3,4,5,6,7,8,9,10,20,21,30,31,32,40,\\dots) from smallest to largest.\nThe 15-th smallest of them is 32.\n\nSample Input 2\n\n321\n\nSample Output 2\n\n9610\n\nSample Input 3\n\n777\n\nSample Output 3\n\n983210"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "a5c7cb5777f01ca6baf150badb0ee72b048fc17855d38fbe18d2cc8fea3a8a79",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "A positive integer not less than 10 whose top digit (the most significant digit) in decimal representation is strictly larger than every other digit in that number is called a Snake number.\nFor example, 31 and 201 are Snake numbers, but 35 and 202 are not.\nFind how many Snake numbers exist between L and R, inclusive.\n\nInput\n\nThe input is given from Standard Input in the following format:\nL R\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 10 \\leq L \\leq R \\leq 10^{18}\n- All input values are integers.\n\nSample Input 1\n\n97 210\n\nSample Output 1\n\n6\n\nThe Snake numbers between 97 and 210, inclusive, are 97, 98, 100, 200, 201, and 210: there are six.\n\nSample Input 2\n\n1000 9999\n\nSample Output 2\n\n2025\n\nSample Input 3\n\n252509054433933519 760713016476190692\n\nSample Output 3\n\n221852052834757"
+  },
+  {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "qid": "c5e898d55a44c2813259b95b95ce7e28b7ccea777e48a18191d2e0444199979f",
+    "true": "Medium",
+    "predicted": "Easy",
+    "text": "You are given an array of positive integers nums.\nAn array arr is called product equivalent if prod(arr) == lcm(arr) * gcd(arr), where:\n\nprod(arr) is the product of all elements of arr.\ngcd(arr) is the GCD of all elements of arr.\nlcm(arr) is the LCM of all elements of arr.\n\nReturn the length of the longest product equivalent subarray of nums.\nA subarray is a contiguous non-empty sequence of elements within an array.\nThe term gcd(a, b) denotes the greatest common divisor of a and b.\nThe term lcm(a, b) denotes the least common multiple of a and b.\n \nExample 1:\n\nInput: nums = [1,2,1,2,1,1,1]\nOutput: 5\nExplanation: \nThe longest product equivalent subarray is [1, 2, 1, 1, 1], where prod([1, 2, 1, 1, 1]) = 2, gcd([1, 2, 1, 1, 1]) = 1, and lcm([1, 2, 1, 1, 1]) = 2.\n\nExample 2:\n\nInput: nums = [2,3,4,5,6]\nOutput: 3\nExplanation: \nThe longest product equivalent subarray is [3, 4, 5].\n\nExample 3:\n\nInput: nums = [1,2,3,1,4,5,1]\nOutput: 5\n\n \nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 10\n\nStarter code:\n```python\nclass Solution:\n    def maxLength(self, nums: List[int]) -> int:\n        \n```"
+  }
+]

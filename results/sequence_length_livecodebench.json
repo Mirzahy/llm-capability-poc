@@ -1,0 +1,5 @@
+{
+  "selected_max_length": 512,
+  "selection": "Shortest of 128/256/512 with <=5% training truncation, otherwise 512. Fixed before training.",
+  "coding_limitation": "At 512, longer requests retain only the beginning. Full statements remain in the classical input. Any remaining truncation is a material neural-model limitation, not silently discarded."
+}

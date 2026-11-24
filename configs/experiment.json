@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "datasets": ["simpleqa", "livecodebench"],
+  "performance_cost_pool": ["claude-sonnet-4", "deepseek-v3-0324", "deepseek-v3.1-terminus", "deepseek-r1-0528", "gemini-2.5-flash", "gemini-2.5-pro", "gpt-5-chat", "gpt-5", "qwen3-235b-a22b-2507", "qwen3-235b-a22b-thinking-2507", "glm-4.6", "kimi-k2-0905", "intern-s1"],
+  "split_fractions": [0.70, 0.15, 0.15],
+  "selection": "Freeze question-group partitions before pool selection. Use training outcomes only. Require >=90% common coverage per dataset; ascending input AND output published prices; >=5 examples per resolved label in each training dataset; select maximum mean training correctness gain from small to strong, tie-break by lower summed mean training cost, then model IDs. Require nondecreasing training correctness on each dataset. No final-test outcomes used.",
+  "tfidf_max_features": 40000,
+  "C_values": [0.1, 1.0, 10.0],
+  "bootstrap_replicates": 1000,
+  "distilbert": {"model": "distilbert-base-uncased", "epochs": 3, "learning_rate": 0.00002, "batch_size": 4, "gradient_accumulation": 4, "max_length_candidates": [128, 256, 512]}
+}
