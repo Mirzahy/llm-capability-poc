@@ -1,0 +1,19 @@
+{
+  "dataset": "simpleqa",
+  "method": "majority",
+  "selected_C": 1,
+  "validation_macro_f1": 0.19577735124760076,
+  "selected_fit_seconds": 0.0997236000000612,
+  "training_seconds": 0.1237097000000631,
+  "training_peak_rss_mib": 173.21875,
+  "training_rss_delta_mib": 0.79296875,
+  "serialized_bytes": 985,
+  "trials": [
+    {
+      "C": 1,
+      "validation_macro_f1": 0.19577735124760076,
+      "fit_seconds": 0.0997236000000612
+    }
+  ],
+  "refit_policy": "Selected training-only fit, no validation refit"
+}

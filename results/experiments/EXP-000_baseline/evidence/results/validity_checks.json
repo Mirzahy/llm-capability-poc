@@ -1,0 +1,40 @@
+{
+  "alignment": [
+    {
+      "dataset": "simpleqa",
+      "indices_with_multiple_texts": 0,
+      "unique_requests_union": 4326,
+      "models": 13
+    },
+    {
+      "dataset": "livecodebench",
+      "indices_with_multiple_texts": 0,
+      "unique_requests_union": 1055,
+      "models": 13
+    }
+  ],
+  "labeling": [
+    {
+      "dataset": "simpleqa",
+      "union": 4326,
+      "complete": 4326,
+      "excluded_missing_or_ambiguous": 0,
+      "unresolved": 1882,
+      "unresolved_rate": 0.4350439204808137,
+      "nonmonotonic": 605,
+      "actual_cost_order_violations": 76
+    },
+    {
+      "dataset": "livecodebench",
+      "union": 1055,
+      "complete": 1055,
+      "excluded_missing_or_ambiguous": 0,
+      "unresolved": 101,
+      "unresolved_rate": 0.09573459715639811,
+      "nonmonotonic": 59,
+      "actual_cost_order_violations": 384
+    }
+  ],
+  "splitting": "Seed 42, 70/15/15 group shuffle on union requests before pool selection. Unstratified intentionally: labels do not exist until training-only pool selection. Group sizes may alter fractions. No label resampling. All methods use the same saved rows.",
+  "leakage": "Complete request hashes unique; connected near-duplicate components disjoint across partitions. Selection uses training outcomes only. Held-out metrics are reported only after model fitting."
+}

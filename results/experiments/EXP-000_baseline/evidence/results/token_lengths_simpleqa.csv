@@ -1,0 +1,5 @@
+dataset,partition,n,median,p90,p95,max,truncated_at_128,truncated_at_256,truncated_at_512
+simpleqa,all,4326,22.0,35.0,41.0,96,0.0,0.0,0.0
+simpleqa,train,3025,22.0,35.0,41.79999999999973,96,0.0,0.0,0.0
+simpleqa,validation,646,22.0,35.0,39.0,72,0.0,0.0,0.0
+simpleqa,test,655,22.0,34.0,40.0,78,0.0,0.0,0.0

@@ -1,0 +1,16 @@
+{
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.9.1+cu128",
+  "torch_cuda_build": "12.8",
+  "cuda_available": true,
+  "logical_cpus": 12,
+  "determinism": "Seed 42, deterministic algorithms warn_only; hardware/version changes can alter results.",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_total_mib": 4095.5,
+  "compute_capability": [
+    8,
+    6
+  ],
+  "nvidia_smi": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 3050 Laptop GPU, 610.88, 4096 MiB\n"
+}

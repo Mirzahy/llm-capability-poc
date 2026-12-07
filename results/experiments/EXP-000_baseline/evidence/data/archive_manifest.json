@@ -1,0 +1,7277 @@
+[
+  {
+    "path": "bench-release",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepHermes-3-Llama-3-8B-Preview/arenahard-coding-DeepHermes-3-Llama-3-8B-Preview-20251029_012339.json",
+    "bytes": 6563977,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepSeek-R1-Distill-Qwen-7B/arenahard-coding-DeepSeek-R1-Distill-Qwen-7B-20251028_184158.json",
+    "bytes": 8514197,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Qwen2.5-Coder-7B-Instruct/arenahard-coding-Qwen2.5-Coder-7B-Instruct-20251029_003751.json",
+    "bytes": 3538708,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/qwen3-235b-a22b-2507/arenahard-coding-qwen3-235b-a22b-2507-20251029_201146.json",
+    "bytes": 4926477,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-v3.1-terminus/arenahard-coding-deepseek-v3.1-terminus-20251029_190331.json",
+    "bytes": 5010291,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-8B-Instruct/arenahard-coding-Llama-3.1-8B-Instruct-20251028_153200.json",
+    "bytes": 3847541,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/MiniCPM4.1-8B/arenahard-coding-MiniCPM4.1-8B-20251029_055029.json",
+    "bytes": 17752884,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/MiMo-7B-RL-0530/arenahard-coding-MiMo-7B-RL-0530-20251029_003341.json",
+    "bytes": 6099623,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemini-2.5-flash/arenahard-coding-gemini-2.5-flash-20251028_084349.json",
+    "bytes": 9356635,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/claude-sonnet-4/arenahard-coding-claude-sonnet-4-20251029_191638.json",
+    "bytes": 5217590,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/OpenThinker3-7B/arenahard-coding-OpenThinker3-7B-20251029_021713.json",
+    "bytes": 19682615,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/internlm3-8b-instruct/arenahard-coding-internlm3-8b-instruct-20251028_180016.json",
+    "bytes": 5453261,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Fin-R1/arenahard-coding-Fin-R1-20251029_005047.json",
+    "bytes": 4060429,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/cogito-v1-preview-llama-8B/arenahard-coding-cogito-v1-preview-llama-8B-20251028_165156.json",
+    "bytes": 4611228,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/glm-4-9b-chat/arenahard-coding-glm-4-9b-chat-20251028_161621.json",
+    "bytes": 4020781,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/GLM-Z1-9B-0414/arenahard-coding-GLM-Z1-9B-0414-20251029_015203.json",
+    "bytes": 15055049,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemini-2.5-pro/arenahard-coding-gemini-2.5-pro-20251029_190213.json",
+    "bytes": 5990294,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-Nemotron-Nano-8B-v1/arenahard-coding-Llama-3.1-Nemotron-Nano-8B-v1-20251028_155651.json",
+    "bytes": 8230664,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Intern-S1-mini/arenahard-coding-Intern-S1-mini-20251029_065816.json",
+    "bytes": 13676787,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gemma-2-9b-it/arenahard-coding-gemma-2-9b-it-20251028_152437.json",
+    "bytes": 2967518,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/kimi-k2-0905/arenahard-coding-kimi-k2-0905-20251029_210356.json",
+    "bytes": 3798887,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/qwen3-235b-a22b-thinking-2507/arenahard-coding-qwen3-235b-a22b-thinking-2507-20251030_000339.json",
+    "bytes": 4616893,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Llama-3.1-8B-UltraMedical/arenahard-coding-Llama-3.1-8B-UltraMedical-20251028_152825.json",
+    "bytes": 3777099,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/Qwen3-8B/arenahard-coding-Qwen3-8B-20251028_181153.json",
+    "bytes": 12603401,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/granite-3.3-8b-instruct/arenahard-coding-granite-3.3-8b-instruct-20251029_004129.json",
+    "bytes": 2897928,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/DeepSeek-R1-0528-Qwen3-8B/arenahard-coding-DeepSeek-R1-0528-Qwen3-8B-20251028_174953.json",
+    "bytes": 13545971,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gpt-5-chat/arenahard-coding-gpt-5-chat-20251029_184248.json",
+    "bytes": 3674223,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/intern-s1/arenahard-coding-intern-s1-20251029_034530.json",
+    "bytes": 3757356,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/gpt-5/arenahard-coding-gpt-5-20251029_194015.json",
+    "bytes": 4617718,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/NVIDIA-Nemotron-Nano-9B-v2/arenahard-coding-NVIDIA-Nemotron-Nano-9B-v2-20251029_012630.json",
+    "bytes": 11088773,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-r1-0528/arenahard-coding-deepseek-r1-0528-20251030_003959.json",
+    "bytes": 13040886,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/deepseek-v3-0324/arenahard-coding-deepseek-v3-0324-20251029_205720.json",
+    "bytes": 4104606,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_coding/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_coding/glm-4.6/arenahard-coding-glm-4.6-20251029_203850.json",
+    "bytes": 6112697,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepHermes-3-Llama-3-8B-Preview/winogrande-valid-DeepHermes-3-Llama-3-8B-Preview-20251019_064322.json",
+    "bytes": 2228505,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepSeek-R1-Distill-Qwen-7B/winogrande-valid-DeepSeek-R1-Distill-Qwen-7B-20251019_064315.json",
+    "bytes": 15136717,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Qwen2.5-Coder-7B-Instruct/winogrande-valid-Qwen2.5-Coder-7B-Instruct-20251019_064331.json",
+    "bytes": 1980173,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-8B-Instruct/winogrande-valid-Llama-3.1-8B-Instruct-20251019_064311.json",
+    "bytes": 2351191,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/MiniCPM4.1-8B/winogrande-valid-MiniCPM4.1-8B-20251019_064327.json",
+    "bytes": 8641114,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/MiMo-7B-RL-0530/winogrande-valid-MiMo-7B-RL-0530-20251019_064329.json",
+    "bytes": 8512610,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/OpenThinker3-7B/winogrande-valid-OpenThinker3-7B-20251019_064330.json",
+    "bytes": 18464932,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/internlm3-8b-instruct/winogrande-valid-internlm3-8b-instruct-20251019_064325.json",
+    "bytes": 3055317,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Fin-R1/winogrande-valid-Fin-R1-20251019_064307.json",
+    "bytes": 5514171,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/cogito-v1-preview-llama-8B/winogrande-valid-cogito-v1-preview-llama-8B-20251019_064319.json",
+    "bytes": 1815542,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/glm-4-9b-chat/winogrande-valid-glm-4-9b-chat-20251019_064317.json",
+    "bytes": 1861152,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/GLM-Z1-9B-0414/winogrande-valid-GLM-Z1-9B-0414-20251019_064326.json",
+    "bytes": 8020169,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-Nemotron-Nano-8B-v1/winogrande-valid-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064316.json",
+    "bytes": 5032297,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Intern-S1-mini/winogrande-valid-Intern-S1-mini-20251019_064313.json",
+    "bytes": 33562766,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/gemma-2-9b-it/winogrande-valid-gemma-2-9b-it-20251019_064308.json",
+    "bytes": 1501679,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Llama-3.1-8B-UltraMedical/winogrande-valid-Llama-3.1-8B-UltraMedical-20251019_064309.json",
+    "bytes": 2885249,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/Qwen3-8B/winogrande-valid-Qwen3-8B-20251019_064312.json",
+    "bytes": 6996986,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/granite-3.3-8b-instruct/winogrande-valid-granite-3.3-8b-instruct-20251019_064320.json",
+    "bytes": 1603026,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/DeepSeek-R1-0528-Qwen3-8B/winogrande-valid-DeepSeek-R1-0528-Qwen3-8B-20251019_064321.json",
+    "bytes": 11886135,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/winogrande/valid/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/winogrande/valid/NVIDIA-Nemotron-Nano-9B-v2/winogrande-valid-NVIDIA-Nemotron-Nano-9B-v2-20251019_064324.json",
+    "bytes": 5028176,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepHermes-3-Llama-3-8B-Preview/arcc-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064036.json",
+    "bytes": 2018309,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepSeek-R1-Distill-Qwen-7B/arcc-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064029.json",
+    "bytes": 11384611,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Qwen2.5-Coder-7B-Instruct/arcc-test-Qwen2.5-Coder-7B-Instruct-20251019_064046.json",
+    "bytes": 2295640,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-8B-Instruct/arcc-test-Llama-3.1-8B-Instruct-20251019_064020.json",
+    "bytes": 2539542,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/MiniCPM4.1-8B/arcc-test-MiniCPM4.1-8B-20251019_064042.json",
+    "bytes": 7246007,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/MiMo-7B-RL-0530/arcc-test-MiMo-7B-RL-0530-20251019_064043.json",
+    "bytes": 8295932,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/OpenThinker3-7B/arcc-test-OpenThinker3-7B-20251019_064044.json",
+    "bytes": 17557080,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/internlm3-8b-instruct/arcc-test-internlm3-8b-instruct-20251019_064039.json",
+    "bytes": 2937948,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Fin-R1/arcc-test-Fin-R1-20251019_064009.json",
+    "bytes": 4920821,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/cogito-v1-preview-llama-8B/arcc-test-cogito-v1-preview-llama-8B-20251019_064033.json",
+    "bytes": 1905129,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/glm-4-9b-chat/arcc-test-glm-4-9b-chat-20251019_064031.json",
+    "bytes": 2276453,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/GLM-Z1-9B-0414/arcc-test-GLM-Z1-9B-0414-20251019_064041.json",
+    "bytes": 5649954,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-Nemotron-Nano-8B-v1/arcc-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064030.json",
+    "bytes": 3688534,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Intern-S1-mini/arcc-test-Intern-S1-mini-20251019_064027.json",
+    "bytes": 13965102,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/gemma-2-9b-it/arcc-test-gemma-2-9b-it-20251019_064013.json",
+    "bytes": 1598889,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Llama-3.1-8B-UltraMedical/arcc-test-Llama-3.1-8B-UltraMedical-20251019_064016.json",
+    "bytes": 2892743,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/Qwen3-8B/arcc-test-Qwen3-8B-20251019_064026.json",
+    "bytes": 4749063,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/granite-3.3-8b-instruct/arcc-test-granite-3.3-8b-instruct-20251019_064034.json",
+    "bytes": 2106642,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/DeepSeek-R1-0528-Qwen3-8B/arcc-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064035.json",
+    "bytes": 7536016,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arcc/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arcc/test/NVIDIA-Nemotron-Nano-9B-v2/arcc-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064038.json",
+    "bytes": 3829860,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepHermes-3-Llama-3-8B-Preview/livecodebench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_093708.json",
+    "bytes": 6149123,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-no-thinking/livecodebench-test-qwen3-235b-a22b-no-thinking-20251018_101900.json",
+    "bytes": 6544105,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepSeek-R1-Distill-Qwen-7B/livecodebench-test-DeepSeek-R1-Distill-Qwen-7B-20251003_123505.json",
+    "bytes": 72603575,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-4.1/livecodebench-test-gpt-4.1-20251013_210140.json",
+    "bytes": 6816793,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Qwen2.5-Coder-7B-Instruct/livecodebench-test-Qwen2.5-Coder-7B-Instruct-20251012_041011.json",
+    "bytes": 5954165,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-2507/livecodebench-test-qwen3-235b-a22b-2507-20251013_105352.json",
+    "bytes": 11149410,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-v3.1-terminus/livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json",
+    "bytes": 9235999,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-8B-Instruct/livecodebench-test-Llama-3.1-8B-Instruct-20251002_125048.json",
+    "bytes": 6221578,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/MiniCPM4.1-8B/livecodebench-test-MiniCPM4.1-8B-20251007_154649.json",
+    "bytes": 59078446,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/MiMo-7B-RL-0530/livecodebench-test-MiMo-7B-RL-0530-20251008_165948.json",
+    "bytes": 12100880,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemini-2.5-flash/livecodebench-test-gemini-2.5-flash-20251013_003249.json",
+    "bytes": 18615974,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/claude-sonnet-4/livecodebench-test-claude-sonnet-4-20251013_031811.json",
+    "bytes": 7920585,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/OpenThinker3-7B/livecodebench-test-OpenThinker3-7B-20251009_090318.json",
+    "bytes": 77785242,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/internlm3-8b-instruct/livecodebench-test-internlm3-8b-instruct-20251006_141255.json",
+    "bytes": 6783498,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Fin-R1/livecodebench-test-Fin-R1-20251002_085319.json",
+    "bytes": 15345779,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/cogito-v1-preview-llama-8B/livecodebench-test-cogito-v1-preview-llama-8B-20251004_062214.json",
+    "bytes": 7912820,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/glm-4-9b-chat/livecodebench-test-glm-4-9b-chat-20251004_031845.json",
+    "bytes": 6132143,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/openrouter/livecodebench-test-openrouter-20251125_121727.json",
+    "bytes": 7941217,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/GLM-Z1-9B-0414/livecodebench-test-GLM-Z1-9B-0414-20251006_213832.json",
+    "bytes": 46635691,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemini-2.5-pro/livecodebench-test-gemini-2.5-pro-20251013_130201.json",
+    "bytes": 10222878,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-Nemotron-Nano-8B-v1/livecodebench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251003_140607.json",
+    "bytes": 25219944,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Intern-S1-mini/livecodebench-test-Intern-S1-mini-20251003_085101.json",
+    "bytes": 111884207,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gemma-2-9b-it/livecodebench-test-gemma-2-9b-it-20251002_093236.json",
+    "bytes": 5541753,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/kimi-k2-0905/livecodebench-test-kimi-k2-0905-20251017_155822.json",
+    "bytes": 12688889,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-thinking-2507/livecodebench-test-qwen3-235b-a22b-thinking-2507-20251019_210359.json",
+    "bytes": 8042460,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Llama-3.1-8B-UltraMedical/livecodebench-test-Llama-3.1-8B-UltraMedical-20251002_114115.json",
+    "bytes": 6337366,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/Qwen3-8B/livecodebench-test-Qwen3-8B-20251002_155958.json",
+    "bytes": 54225958,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/qwen3-235b-a22b-thinking/livecodebench-test-qwen3-235b-a22b-thinking-20251020_125722.json",
+    "bytes": 46098799,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/granite-3.3-8b-instruct/livecodebench-test-granite-3.3-8b-instruct-20251005_062602.json",
+    "bytes": 5736433,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/DeepSeek-R1-0528-Qwen3-8B/livecodebench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_220338.json",
+    "bytes": 67302970,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-5-chat/livecodebench-test-gpt-5-chat-20251013_114327.json",
+    "bytes": 6495408,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/intern-s1/livecodebench-test-intern-s1-20251018_082944.json",
+    "bytes": 6092248,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/gpt-5/livecodebench-test-gpt-5-20251013_115531.json",
+    "bytes": 6842474,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/NVIDIA-Nemotron-Nano-9B-v2/livecodebench-test-NVIDIA-Nemotron-Nano-9B-v2-20251011_220427.json",
+    "bytes": 60673244,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-r1-0528/livecodebench-test-deepseek-r1-0528-20251018_090719.json",
+    "bytes": 56436500,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/deepseek-v3-0324/livecodebench-test-deepseek-v3-0324-20251017_111427.json",
+    "bytes": 11757432,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/intern-s1-new/livecodebench-test-intern-s1-new-20251104_084334.json",
+    "bytes": 36212820,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livecodebench/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livecodebench/test/glm-4.6/livecodebench-test-glm-4.6-20251017_214543.json",
+    "bytes": 9714739,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepHermes-3-Llama-3-8B-Preview/humaneval-test-DeepHermes-3-Llama-3-8B-Preview-20251005_084230.json",
+    "bytes": 1476814,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepSeek-R1-Distill-Qwen-7B/humaneval-test-DeepSeek-R1-Distill-Qwen-7B-20250920_084305.json",
+    "bytes": 3750746,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/gpt-4.1/humaneval-test-gpt-4.1-20251013_220533.json",
+    "bytes": 673778,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Qwen2.5-Coder-7B-Instruct/humaneval-test-Qwen2.5-Coder-7B-Instruct-20251012_034614.json",
+    "bytes": 750438,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-8B-Instruct/humaneval-test-Llama-3.1-8B-Instruct-20250917_101228.json",
+    "bytes": 786912,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/MiniCPM4.1-8B/humaneval-test-MiniCPM4.1-8B-20251007_075116.json",
+    "bytes": 5029202,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/MiMo-7B-RL-0530/humaneval-test-MiMo-7B-RL-0530-20251008_160551.json",
+    "bytes": 1681734,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/OpenThinker3-7B/humaneval-test-OpenThinker3-7B-20251009_034653.json",
+    "bytes": 5754597,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/internlm3-8b-instruct/humaneval-test-internlm3-8b-instruct-20251006_130848.json",
+    "bytes": 762530,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Fin-R1/humaneval-test-Fin-R1-20250916_093853.json",
+    "bytes": 994703,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/cogito-v1-preview-llama-8B/humaneval-test-cogito-v1-preview-llama-8B-20251004_052357.json",
+    "bytes": 936261,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/glm-4-9b-chat/humaneval-test-glm-4-9b-chat-20251003_155902.json",
+    "bytes": 812350,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/GLM-Z1-9B-0414/humaneval-test-GLM-Z1-9B-0414-20251006_180551.json",
+    "bytes": 4486640,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-Nemotron-Nano-8B-v1/humaneval-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_114505.json",
+    "bytes": 2179813,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Intern-S1-mini/humaneval-test-Intern-S1-mini-20251011_074142.json",
+    "bytes": 10255991,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/gemma-2-9b-it/humaneval-test-gemma-2-9b-it-20250916_124728.json",
+    "bytes": 925614,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Llama-3.1-8B-UltraMedical/humaneval-test-Llama-3.1-8B-UltraMedical-20250916_144234.json",
+    "bytes": 867817,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/Qwen3-8B/humaneval-test-Qwen3-8B-20250919_090408.json",
+    "bytes": 3485364,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/granite-3.3-8b-instruct/humaneval-test-granite-3.3-8b-instruct-20251004_113325.json",
+    "bytes": 677953,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/DeepSeek-R1-0528-Qwen3-8B/humaneval-test-DeepSeek-R1-0528-Qwen3-8B-20251004_171835.json",
+    "bytes": 4257921,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/gpt-5-chat/humaneval-test-gpt-5-chat-20251013_220339.json",
+    "bytes": 767035,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/humaneval/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/humaneval/test/NVIDIA-Nemotron-Nano-9B-v2/humaneval-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_170139.json",
+    "bytes": 2833052,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepHermes-3-Llama-3-8B-Preview/medqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064143.json",
+    "bytes": 4402303,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepSeek-R1-Distill-Qwen-7B/medqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064134.json",
+    "bytes": 29323924,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Qwen2.5-Coder-7B-Instruct/medqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064152.json",
+    "bytes": 4822552,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-8B-Instruct/medqa-test-Llama-3.1-8B-Instruct-20251019_064129.json",
+    "bytes": 5748344,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/MiniCPM4.1-8B/medqa-test-MiniCPM4.1-8B-20251019_064148.json",
+    "bytes": 17063201,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/MiMo-7B-RL-0530/medqa-test-MiMo-7B-RL-0530-20251019_064149.json",
+    "bytes": 12773528,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/OpenThinker3-7B/medqa-test-OpenThinker3-7B-20251019_064151.json",
+    "bytes": 28132180,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/internlm3-8b-instruct/medqa-test-internlm3-8b-instruct-20251019_064145.json",
+    "bytes": 5878544,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Fin-R1/medqa-test-Fin-R1-20251019_064125.json",
+    "bytes": 8624460,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/cogito-v1-preview-llama-8B/medqa-test-cogito-v1-preview-llama-8B-20251019_064139.json",
+    "bytes": 3938331,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/glm-4-9b-chat/medqa-test-glm-4-9b-chat-20251019_064137.json",
+    "bytes": 4747304,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/GLM-Z1-9B-0414/medqa-test-GLM-Z1-9B-0414-20251019_064147.json",
+    "bytes": 13631038,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-Nemotron-Nano-8B-v1/medqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064136.json",
+    "bytes": 8174359,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Intern-S1-mini/medqa-test-Intern-S1-mini-20251019_064133.json",
+    "bytes": 48050287,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/gemma-2-9b-it/medqa-test-gemma-2-9b-it-20251019_064126.json",
+    "bytes": 3990065,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Llama-3.1-8B-UltraMedical/medqa-test-Llama-3.1-8B-UltraMedical-20251019_064128.json",
+    "bytes": 5384244,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/Qwen3-8B/medqa-test-Qwen3-8B-20251019_064130.json",
+    "bytes": 11760860,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/granite-3.3-8b-instruct/medqa-test-granite-3.3-8b-instruct-20251019_064140.json",
+    "bytes": 4684888,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/DeepSeek-R1-0528-Qwen3-8B/medqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064141.json",
+    "bytes": 14804310,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/medqa/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/medqa/test/NVIDIA-Nemotron-Nano-9B-v2/medqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064144.json",
+    "bytes": 10100681,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepHermes-3-Llama-3-8B-Preview/gpqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064112.json",
+    "bytes": 590407,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-no-thinking/gpqa-test-qwen3-235b-a22b-no-thinking-20251019_025313.json",
+    "bytes": 911362,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepSeek-R1-Distill-Qwen-7B/gpqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064108.json",
+    "bytes": 11465018,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-4.1/gpqa-test-gpt-4.1-20251019_025543.json",
+    "bytes": 746736,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Qwen2.5-Coder-7B-Instruct/gpqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064115.json",
+    "bytes": 725893,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-2507/gpqa-test-qwen3-235b-a22b-2507-20251019_024118.json",
+    "bytes": 625374,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-v3.1-terminus/gpqa-test-deepseek-v3.1-terminus-20251024_090057.json",
+    "bytes": 1057821,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-8B-Instruct/gpqa-test-Llama-3.1-8B-Instruct-20251019_064105.json",
+    "bytes": 1690976,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/MiniCPM4.1-8B/gpqa-test-MiniCPM4.1-8B-20251019_064114.json",
+    "bytes": 9213268,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/MiMo-7B-RL-0530/gpqa-test-MiMo-7B-RL-0530-20251019_064114.json",
+    "bytes": 1762860,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemini-2.5-flash/gpqa-test-gemini-2.5-flash-20251019_024111.json",
+    "bytes": 3528915,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/claude-sonnet-4/gpqa-test-claude-sonnet-4-20251019_024115.json",
+    "bytes": 735122,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/OpenThinker3-7B/gpqa-test-OpenThinker3-7B-20251019_064115.json",
+    "bytes": 8609999,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/internlm3-8b-instruct/gpqa-test-internlm3-8b-instruct-20251019_064113.json",
+    "bytes": 1616883,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Fin-R1/gpqa-test-Fin-R1-20251019_064104.json",
+    "bytes": 3305614,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/cogito-v1-preview-llama-8B/gpqa-test-cogito-v1-preview-llama-8B-20251019_064111.json",
+    "bytes": 509556,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/glm-4-9b-chat/gpqa-test-glm-4-9b-chat-20251019_064110.json",
+    "bytes": 1495100,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/openrouter/gpqa-test-openrouter-20251125_104433.json",
+    "bytes": 539598,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/GLM-Z1-9B-0414/gpqa-test-GLM-Z1-9B-0414-20251019_064113.json",
+    "bytes": 4590271,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemini-2.5-pro/gpqa-test-gemini-2.5-pro-20251019_024114.json",
+    "bytes": 1091065,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-Nemotron-Nano-8B-v1/gpqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064109.json",
+    "bytes": 3368861,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Intern-S1-mini/gpqa-test-Intern-S1-mini-20251019_064107.json",
+    "bytes": 9342243,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gemma-2-9b-it/gpqa-test-gemma-2-9b-it-20251019_064104.json",
+    "bytes": 543382,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/kimi-k2-0905/gpqa-test-kimi-k2-0905-20251019_024122.json",
+    "bytes": 1305941,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-thinking-2507/gpqa-test-qwen3-235b-a22b-thinking-2507-20251019_142809.json",
+    "bytes": 833103,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Llama-3.1-8B-UltraMedical/gpqa-test-Llama-3.1-8B-UltraMedical-20251019_064105.json",
+    "bytes": 1213169,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/Qwen3-8B/gpqa-test-Qwen3-8B-20251019_064106.json",
+    "bytes": 5820040,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/qwen3-235b-a22b-thinking/gpqa-test-qwen3-235b-a22b-thinking-20251019_083719.json",
+    "bytes": 4922516,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/granite-3.3-8b-instruct/gpqa-test-granite-3.3-8b-instruct-20251019_064111.json",
+    "bytes": 1029809,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/DeepSeek-R1-0528-Qwen3-8B/gpqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064111.json",
+    "bytes": 6059014,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-5-chat/gpqa-test-gpt-5-chat-20251019_024120.json",
+    "bytes": 908723,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/intern-s1/gpqa-test-intern-s1-20251019_024125.json",
+    "bytes": 493589,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/gpt-5/gpqa-test-gpt-5-20251019_024120.json",
+    "bytes": 450318,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/NVIDIA-Nemotron-Nano-9B-v2/gpqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064112.json",
+    "bytes": 5648766,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-r1-0528/gpqa-test-deepseek-r1-0528-20251019_024125.json",
+    "bytes": 5222352,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/deepseek-v3-0324/gpqa-test-deepseek-v3-0324-20251019_024125.json",
+    "bytes": 965586,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/intern-s1-new/gpqa-test-intern-s1-new-20251023_193844.json",
+    "bytes": 4889824,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/gpqa/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/gpqa/test/glm-4.6/gpqa-test-glm-4.6-20251109_073508.json",
+    "bytes": 491412,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/qwen3-235b-a22b-2507/SWE-Bench-verified_qwen3-235b-a22b-2507-20251024_133429.json",
+    "bytes": 73214006,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-v3.1-terminus/swe-bench-verified_deepseek-v3.1-terminus-20251027_093637.json",
+    "bytes": 74055625,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gemini-2.5-flash/swe-bench-verified_gemini-2.5-flash-20251024_132354.json",
+    "bytes": 73104627,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/claude-sonnet-4/swe-bench-verified-claude-sonnet-4-20251023_195220.json",
+    "bytes": 73777554,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/openrouter/SWE-Bench-verified_openrouter-20251125_134549.json",
+    "bytes": 74071886,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gemini-2.5-pro/SWE-Bench-verified_gemini-2.5-pro-20251023_195325.json",
+    "bytes": 73482004,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/kimi-k2-0905/SWE-Bench-verified_kimi-k2-0905-20251023_200415.json",
+    "bytes": 73997661,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/claude-opus-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/claude-opus-4.1/swe-bench-verified-claude-opus-4.1-20251023_195352.json",
+    "bytes": 74152732,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/qwen3-235b-a22b-thinking/SWE-Bench-verified_qwen3-235b-a22b-thinking-2507-20251026_124335.json",
+    "bytes": 72714552,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gpt-5-chat/SWE-Bench-verified_gpt-5-chat-20251023_195837.json",
+    "bytes": 73204776,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/intern-s1/SWE-Bench-verified_intern-s1-20251024_152351.json",
+    "bytes": 73387777,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/gpt-5/SWE-Bench-verified_gpt-5-medium-20251023_195432.json",
+    "bytes": 73710983,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-r1-0528/swe-bench-verified_deepseek-r1-0528-20251025_104715.json",
+    "bytes": 73409099,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/deepseek-v3-0324/swe-bench-verified_deepseek-v3-0324-20251024_131724.json",
+    "bytes": 73072989,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/swe-bench/verified/glm-4.6/SWE-Bench-verified_glm-4.6-20251023_195048.json",
+    "bytes": 73329550,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepHermes-3-Llama-3-8B-Preview/kandk-test-DeepHermes-3-Llama-3-8B-Preview-20251005_090608.json",
+    "bytes": 15891844,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepSeek-R1-Distill-Qwen-7B/kandk-test-DeepSeek-R1-Distill-Qwen-7B-20250920_091518.json",
+    "bytes": 26368310,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Qwen2.5-Coder-7B-Instruct/kandk-test-Qwen2.5-Coder-7B-Instruct-20251012_035318.json",
+    "bytes": 3710347,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-8B-Instruct/kandk-test-Llama-3.1-8B-Instruct-20250917_102136.json",
+    "bytes": 8409944,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/MiniCPM4.1-8B/kandk-test-MiniCPM4.1-8B-20251007_092039.json",
+    "bytes": 19170389,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/MiMo-7B-RL-0530/kandk-test-MiMo-7B-RL-0530-20251008_161755.json",
+    "bytes": 11762276,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/OpenThinker3-7B/kandk-test-OpenThinker3-7B-20251009_050214.json",
+    "bytes": 46020307,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/internlm3-8b-instruct/kandk-test-internlm3-8b-instruct-20251006_132343.json",
+    "bytes": 4110944,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Fin-R1/kandk-test-Fin-R1-20250915_153817.json",
+    "bytes": 7969023,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/cogito-v1-preview-llama-8B/kandk-test-cogito-v1-preview-llama-8B-20251004_052609.json",
+    "bytes": 2476887,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/glm-4-9b-chat/kandk-test-glm-4-9b-chat-20251003_161419.json",
+    "bytes": 7435021,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/GLM-Z1-9B-0414/kandk-test-GLM-Z1-9B-0414-20251006_183314.json",
+    "bytes": 9797713,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-Nemotron-Nano-8B-v1/kandk-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_120558.json",
+    "bytes": 15778599,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Intern-S1-mini/kandk-test-Intern-S1-mini-20250922_133039.json",
+    "bytes": 15359696,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/gemma-2-9b-it/kandk-test-gemma-2-9b-it-20250916_125410.json",
+    "bytes": 2664452,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Llama-3.1-8B-UltraMedical/kandk-test-Llama-3.1-8B-UltraMedical-20250916_144651.json",
+    "bytes": 3893264,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/Qwen3-8B/kandk-test-Qwen3-8B-20250919_092921.json",
+    "bytes": 9787935,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/granite-3.3-8b-instruct/kandk-test-granite-3.3-8b-instruct-20251004_114033.json",
+    "bytes": 3409114,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/DeepSeek-R1-0528-Qwen3-8B/kandk-test-DeepSeek-R1-0528-Qwen3-8B-20251004_174853.json",
+    "bytes": 12352676,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/kandk/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/kandk/test/NVIDIA-Nemotron-Nano-9B-v2/kandk-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_180526.json",
+    "bytes": 11886428,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/DeepHermes-3-Llama-3-8B-Preview/meld-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064229.json",
+    "bytes": 3668111,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/DeepSeek-R1-Distill-Qwen-7B/meld-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064202.json",
+    "bytes": 12029873,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Qwen2.5-Coder-7B-Instruct/meld-test-Qwen2.5-Coder-7B-Instruct-20251019_064240.json",
+    "bytes": 4142836,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-8B-Instruct/meld-test-Llama-3.1-8B-Instruct-20251019_064158.json",
+    "bytes": 4700130,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/MiniCPM4.1-8B/meld-test-MiniCPM4.1-8B-20251019_064235.json",
+    "bytes": 14714131,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/MiMo-7B-RL-0530/meld-test-MiMo-7B-RL-0530-20251019_064237.json",
+    "bytes": 9338602,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/OpenThinker3-7B/meld-test-OpenThinker3-7B-20251019_064238.json",
+    "bytes": 30318083,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/internlm3-8b-instruct/meld-test-internlm3-8b-instruct-20251019_064232.json",
+    "bytes": 5093965,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Fin-R1/meld-test-Fin-R1-20251019_064154.json",
+    "bytes": 7007786,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/cogito-v1-preview-llama-8B/meld-test-cogito-v1-preview-llama-8B-20251019_064213.json",
+    "bytes": 3730753,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/glm-4-9b-chat/meld-test-glm-4-9b-chat-20251019_064209.json",
+    "bytes": 3586745,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/GLM-Z1-9B-0414/meld-test-GLM-Z1-9B-0414-20251019_064234.json",
+    "bytes": 7117152,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-Nemotron-Nano-8B-v1/meld-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064204.json",
+    "bytes": 6140911,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Intern-S1-mini/meld-test-Intern-S1-mini-20251019_064201.json",
+    "bytes": 9673610,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/gemma-2-9b-it/meld-test-gemma-2-9b-it-20251019_064155.json",
+    "bytes": 3386088,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Llama-3.1-8B-UltraMedical/meld-test-Llama-3.1-8B-UltraMedical-20251019_064157.json",
+    "bytes": 5535774,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/Qwen3-8B/meld-test-Qwen3-8B-20251019_064159.json",
+    "bytes": 8450588,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/granite-3.3-8b-instruct/meld-test-granite-3.3-8b-instruct-20251019_064219.json",
+    "bytes": 3133844,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/DeepSeek-R1-0528-Qwen3-8B/meld-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064225.json",
+    "bytes": 13017392,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/meld/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/meld/test/NVIDIA-Nemotron-Nano-9B-v2/meld-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064231.json",
+    "bytes": 6238295,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepHermes-3-Llama-3-8B-Preview/mathbench-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064119.json",
+    "bytes": 1331423,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepSeek-R1-Distill-Qwen-7B/mathbench-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064117.json",
+    "bytes": 1895171,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Qwen2.5-Coder-7B-Instruct/mathbench-test-Qwen2.5-Coder-7B-Instruct-20251019_064124.json",
+    "bytes": 516750,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-8B-Instruct/mathbench-test-Llama-3.1-8B-Instruct-20251019_064116.json",
+    "bytes": 1341788,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/MiniCPM4.1-8B/mathbench-test-MiniCPM4.1-8B-20251019_064122.json",
+    "bytes": 2724537,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/MiMo-7B-RL-0530/mathbench-test-MiMo-7B-RL-0530-20251019_064123.json",
+    "bytes": 1085215,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/OpenThinker3-7B/mathbench-test-OpenThinker3-7B-20251019_064123.json",
+    "bytes": 5545778,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/internlm3-8b-instruct/mathbench-test-internlm3-8b-instruct-20251019_064120.json",
+    "bytes": 907314,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Fin-R1/mathbench-test-Fin-R1-20251019_064115.json",
+    "bytes": 1181634,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/cogito-v1-preview-llama-8B/mathbench-test-cogito-v1-preview-llama-8B-20251019_064118.json",
+    "bytes": 328292,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/glm-4-9b-chat/mathbench-test-glm-4-9b-chat-20251019_064118.json",
+    "bytes": 1737969,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/GLM-Z1-9B-0414/mathbench-test-GLM-Z1-9B-0414-20251019_064121.json",
+    "bytes": 1576802,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-Nemotron-Nano-8B-v1/mathbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064118.json",
+    "bytes": 949164,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Intern-S1-mini/mathbench-test-Intern-S1-mini-20251019_064117.json",
+    "bytes": 6869311,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/gemma-2-9b-it/mathbench-test-gemma-2-9b-it-20251019_064116.json",
+    "bytes": 303102,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Llama-3.1-8B-UltraMedical/mathbench-test-Llama-3.1-8B-UltraMedical-20251019_064116.json",
+    "bytes": 620667,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/Qwen3-8B/mathbench-test-Qwen3-8B-20251019_064117.json",
+    "bytes": 2048918,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/granite-3.3-8b-instruct/mathbench-test-granite-3.3-8b-instruct-20251019_064119.json",
+    "bytes": 798878,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/DeepSeek-R1-0528-Qwen3-8B/mathbench-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064119.json",
+    "bytes": 2367749,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mathbench/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mathbench/test/NVIDIA-Nemotron-Nano-9B-v2/mathbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064119.json",
+    "bytes": 1556883,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepHermes-3-Llama-3-8B-Preview/livemathbench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_094836.json",
+    "bytes": 1747447,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepSeek-R1-Distill-Qwen-7B/livemathbench-test-DeepSeek-R1-Distill-Qwen-7B-20250920_103007.json",
+    "bytes": 2314270,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-4.1/livemathbench-test-gpt-4.1-20251013_220100.json",
+    "bytes": 559614,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Qwen2.5-Coder-7B-Instruct/livemathbench-test-Qwen2.5-Coder-7B-Instruct-20251012_041824.json",
+    "bytes": 570882,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/qwen3-235b-a22b-2507/livemathbench-test-qwen3-235b-a22b-2507-20251105_071209.json",
+    "bytes": 1152192,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-v3.1-terminus/livemathbench-test-deepseek-v3.1-terminus-20251105_072117.json",
+    "bytes": 653526,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-8B-Instruct/livemathbench-test-Llama-3.1-8B-Instruct-20250917_104104.json",
+    "bytes": 1084515,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/MiniCPM4.1-8B/livemathbench-test-MiniCPM4.1-8B-20251007_163107.json",
+    "bytes": 3258636,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/MiMo-7B-RL-0530/livemathbench-test-MiMo-7B-RL-0530-20251008_170232.json",
+    "bytes": 834127,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemini-2.5-flash/livemathbench-test-gemini-2.5-flash-20251105_071201.json",
+    "bytes": 1801925,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/claude-sonnet-4/livemathbench-test-claude-sonnet-4-20251105_071208.json",
+    "bytes": 393484,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/OpenThinker3-7B/livemathbench-test-OpenThinker3-7B-20251009_092059.json",
+    "bytes": 5255473,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/internlm3-8b-instruct/livemathbench-test-internlm3-8b-instruct-20251006_142531.json",
+    "bytes": 1095147,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Fin-R1/livemathbench-test-Fin-R1-20250915_233332.json",
+    "bytes": 707572,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/cogito-v1-preview-llama-8B/livemathbench-test-cogito-v1-preview-llama-8B-20251004_063227.json",
+    "bytes": 725613,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/glm-4-9b-chat/livemathbench-test-glm-4-9b-chat-20251004_033024.json",
+    "bytes": 1258773,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/openrouter/livemathbench-test-openrouter-20251125_105002.json",
+    "bytes": 404599,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/GLM-Z1-9B-0414/livemathbench-test-GLM-Z1-9B-0414-20251006_215224.json",
+    "bytes": 1756680,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemini-2.5-pro/livemathbench-test-gemini-2.5-pro-20251105_071205.json",
+    "bytes": 521469,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-Nemotron-Nano-8B-v1/livemathbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_123351.json",
+    "bytes": 1704116,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Intern-S1-mini/livemathbench-test-Intern-S1-mini-20250923_042258.json",
+    "bytes": 3857371,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gemma-2-9b-it/livemathbench-test-gemma-2-9b-it-20250916_130244.json",
+    "bytes": 271629,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/kimi-k2-0905/livemathbench-test-kimi-k2-0905-20251105_072109.json",
+    "bytes": 949794,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/qwen3-235b-a22b-thinking-2507/livemathbench-test-qwen3-235b-a22b-thinking-2507-20251025_131139.json",
+    "bytes": 275166,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Llama-3.1-8B-UltraMedical/livemathbench-test-Llama-3.1-8B-UltraMedical-20250916_233721.json",
+    "bytes": 540699,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/Qwen3-8B/livemathbench-test-Qwen3-8B-20250919_112608.json",
+    "bytes": 3337694,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/granite-3.3-8b-instruct/livemathbench-test-granite-3.3-8b-instruct-20251005_063756.json",
+    "bytes": 581878,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/DeepSeek-R1-0528-Qwen3-8B/livemathbench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_222129.json",
+    "bytes": 2848293,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-5-chat/livemathbench-test-gpt-5-chat-20251105_071834.json",
+    "bytes": 551262,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/intern-s1/livemathbench-test-intern-s1-20251105_072124.json",
+    "bytes": 261258,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/gpt-5/livemathbench-test-gpt-5-20251105_071836.json",
+    "bytes": 199785,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/NVIDIA-Nemotron-Nano-9B-v2/livemathbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_080224.json",
+    "bytes": 2720795,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-r1-0528/livemathbench-test-deepseek-r1-0528-20251105_072123.json",
+    "bytes": 3557980,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/deepseek-v3-0324/livemathbench-test-deepseek-v3-0324-20251105_072121.json",
+    "bytes": 676053,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/livemathbench/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/livemathbench/test/glm-4.6/livemathbench-test-glm-4.6-20251109_083231.json",
+    "bytes": 261357,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-no-thinking/arc-agi-v1-qwen3-235b-a22b-no-thinking-20251018_063313.json",
+    "bytes": 5911244,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-2507/arc-agi-v1-qwen3-235b-a22b-2507-20251016_194544.json",
+    "bytes": 7495587,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-v3.1-terminus/arc-agi-v1-deepseek-v3.1-terminus-20251024_085603.json",
+    "bytes": 6821512,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gemini-2.5-flash/arc-agi-v1-gemini-2.5-flash-20251016_065442.json",
+    "bytes": 5225123,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/claude-sonnet-4/arc-agi-v1-claude-sonnet-4-20251016_093206.json",
+    "bytes": 5918974,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/openrouter/arc-agi-v1-openrouter-20251020_143256.json",
+    "bytes": 5125137,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gemini-2.5-pro/arc-agi-v1-gemini-2.5-pro-20251016_084432.json",
+    "bytes": 6245577,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/kimi-k2-0905/arc-agi-v1-kimi-k2-0905-20251017_141819.json",
+    "bytes": 6001977,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-thinking-2507/arc-agi-v1-qwen3-235b-a22b-thinking-2507-20251019_142801.json",
+    "bytes": 3520068,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/qwen3-235b-a22b-thinking/arc-agi-v1-qwen3-235b-a22b-thinking-20251019_040319.json",
+    "bytes": 19821074,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gpt-5-chat/arc-agi-v1-gpt-5-chat-20251017_101453.json",
+    "bytes": 5275518,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/intern-s1/arc-agi-v1-intern-s1-20251017_071501.json",
+    "bytes": 4159839,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/gpt-5/arc-agi-v1-gpt-5-20251017_155245.json",
+    "bytes": 5160255,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-r1-0528/arc-agi-v1-deepseek-r1-0528-20251017_145554.json",
+    "bytes": 19036337,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/deepseek-v3-0324/arc-agi-v1-deepseek-v3-0324-20251017_083141.json",
+    "bytes": 6893503,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/intern-s1-new/arc-agi-v1-intern-s1-new-20251023_154930.json",
+    "bytes": 14448782,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arc-agi/v1/glm-4.6/arc-agi-v1-glm-4.6-20251109_073504.json",
+    "bytes": 4927188,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepHermes-3-Llama-3-8B-Preview/bbh-test-DeepHermes-3-Llama-3-8B-Preview-20251005_081436.json",
+    "bytes": 3034057,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepSeek-R1-Distill-Qwen-7B/bbh-test-DeepSeek-R1-Distill-Qwen-7B-20250920_073544.json",
+    "bytes": 14260961,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Qwen2.5-Coder-7B-Instruct/bbh-test-Qwen2.5-Coder-7B-Instruct-20251012_034025.json",
+    "bytes": 6146140,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-8B-Instruct/bbh-test-Llama-3.1-8B-Instruct-20250917_094924.json",
+    "bytes": 5287359,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/MiniCPM4.1-8B/bbh-test-MiniCPM4.1-8B-20251007_044133.json",
+    "bytes": 10623071,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/MiMo-7B-RL-0530/bbh-test-MiMo-7B-RL-0530-20251008_153147.json",
+    "bytes": 9768708,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/OpenThinker3-7B/bbh-test-OpenThinker3-7B-20251009_012507.json",
+    "bytes": 39179893,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/internlm3-8b-instruct/bbh-test-internlm3-8b-instruct-20251006_122757.json",
+    "bytes": 5459547,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Fin-R1/bbh-test-Fin-R1-20250915_152243.json",
+    "bytes": 8571884,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/cogito-v1-preview-llama-8B/bbh-test-cogito-v1-preview-llama-8B-20251004_050508.json",
+    "bytes": 3371626,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/glm-4-9b-chat/bbh-test-glm-4-9b-chat-20251003_152155.json",
+    "bytes": 3194739,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/GLM-Z1-9B-0414/bbh-test-GLM-Z1-9B-0414-20251006_165126.json",
+    "bytes": 9673266,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-Nemotron-Nano-8B-v1/bbh-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_111625.json",
+    "bytes": 8021341,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Intern-S1-mini/bbh-test-Intern-S1-mini-20250922_083416.json",
+    "bytes": 9651871,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/gemma-2-9b-it/bbh-test-gemma-2-9b-it-20250916_123538.json",
+    "bytes": 3055754,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Llama-3.1-8B-UltraMedical/bbh-test-Llama-3.1-8B-UltraMedical-20250916_142222.json",
+    "bytes": 4376526,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/Qwen3-8B/bbh-test-Qwen3-8B-20250919_071923.json",
+    "bytes": 8002640,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/granite-3.3-8b-instruct/bbh-test-granite-3.3-8b-instruct-20251004_111151.json",
+    "bytes": 4069371,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/DeepSeek-R1-0528-Qwen3-8B/bbh-test-DeepSeek-R1-0528-Qwen3-8B-20251004_152248.json",
+    "bytes": 12650243,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/bbh/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/bbh/test/NVIDIA-Nemotron-Nano-9B-v2/bbh-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_141555.json",
+    "bytes": 6008916,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepHermes-3-Llama-3-8B-Preview/arenahard-math-DeepHermes-3-Llama-3-8B-Preview-20251029_012339.json",
+    "bytes": 1668218,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepSeek-R1-Distill-Qwen-7B/arenahard-math-DeepSeek-R1-Distill-Qwen-7B-20251028_184158.json",
+    "bytes": 11462316,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Qwen2.5-Coder-7B-Instruct/arenahard-math-Qwen2.5-Coder-7B-Instruct-20251029_003751.json",
+    "bytes": 1763220,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/qwen3-235b-a22b-2507/arenahard-math-qwen3-235b-a22b-2507-20251029_201146.json",
+    "bytes": 3811574,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-v3.1-terminus/arenahard-math-deepseek-v3.1-terminus-20251029_190331.json",
+    "bytes": 2873582,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-8B-Instruct/arenahard-math-Llama-3.1-8B-Instruct-20251028_153200.json",
+    "bytes": 3150841,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/MiniCPM4.1-8B/arenahard-math-MiniCPM4.1-8B-20251029_055029.json",
+    "bytes": 19547757,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/MiMo-7B-RL-0530/arenahard-math-MiMo-7B-RL-0530-20251029_003341.json",
+    "bytes": 4209734,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemini-2.5-flash/arenahard-math-gemini-2.5-flash-20251028_084349.json",
+    "bytes": 4565755,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/claude-sonnet-4/arenahard-math-claude-sonnet-4-20251029_191638.json",
+    "bytes": 1888192,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/OpenThinker3-7B/arenahard-math-OpenThinker3-7B-20251029_021713.json",
+    "bytes": 19919292,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/internlm3-8b-instruct/arenahard-math-internlm3-8b-instruct-20251028_180016.json",
+    "bytes": 2925428,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Fin-R1/arenahard-math-Fin-R1-20251029_005047.json",
+    "bytes": 3138133,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/cogito-v1-preview-llama-8B/arenahard-math-cogito-v1-preview-llama-8B-20251028_165156.json",
+    "bytes": 1556216,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/glm-4-9b-chat/arenahard-math-glm-4-9b-chat-20251028_161621.json",
+    "bytes": 2055326,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/GLM-Z1-9B-0414/arenahard-math-GLM-Z1-9B-0414-20251029_015203.json",
+    "bytes": 13164088,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemini-2.5-pro/arenahard-math-gemini-2.5-pro-20251029_190213.json",
+    "bytes": 2950989,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-Nemotron-Nano-8B-v1/arenahard-math-Llama-3.1-Nemotron-Nano-8B-v1-20251028_155651.json",
+    "bytes": 8543704,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Intern-S1-mini/arenahard-math-Intern-S1-mini-20251029_065816.json",
+    "bytes": 20201006,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/gemma-2-9b-it/arenahard-math-gemma-2-9b-it-20251028_152437.json",
+    "bytes": 1427422,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/kimi-k2-0905/arenahard-math-kimi-k2-0905-20251029_210356.json",
+    "bytes": 2301846,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/qwen3-235b-a22b-thinking-2507/arenahard-math-qwen3-235b-a22b-thinking-2507-20251030_000339.json",
+    "bytes": 2033173,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Llama-3.1-8B-UltraMedical/arenahard-math-Llama-3.1-8B-UltraMedical-20251028_152825.json",
+    "bytes": 2722296,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/Qwen3-8B/arenahard-math-Qwen3-8B-20251028_181153.json",
+    "bytes": 14449410,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/granite-3.3-8b-instruct/arenahard-math-granite-3.3-8b-instruct-20251029_004129.json",
+    "bytes": 1735375,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/DeepSeek-R1-0528-Qwen3-8B/arenahard-math-DeepSeek-R1-0528-Qwen3-8B-20251028_174953.json",
+    "bytes": 12904444,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/gpt-5-chat/arenahard-math-gpt-5-chat-20251029_184248.json",
+    "bytes": 2201907,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/intern-s1/arenahard-math-intern-s1-20251029_034530.json",
+    "bytes": 1877705,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/gpt-5/arenahard-math-gpt-5-20251029_194015.json",
+    "bytes": 1518000,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/NVIDIA-Nemotron-Nano-9B-v2/arenahard-math-NVIDIA-Nemotron-Nano-9B-v2-20251029_012630.json",
+    "bytes": 10837360,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-r1-0528/arenahard-math-deepseek-r1-0528-20251030_003959.json",
+    "bytes": 13214504,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/deepseek-v3-0324/arenahard-math-deepseek-v3-0324-20251029_205720.json",
+    "bytes": 3083865,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_math/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_math/glm-4.6/arenahard-math-glm-4.6-20251029_203850.json",
+    "bytes": 3504629,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/qwen3-235b-a22b-2507/tau2-test-qwen3-235b-a22b-2507-20251030_003124.json",
+    "bytes": 5979019,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-v3.1-terminus/tau2-test-deepseek-v3.1-terminus-20251030_003124.json",
+    "bytes": 6298097,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/gemini-2.5-flash/tau2-test-gemini-2.5-flash-20251030_003124.json",
+    "bytes": 3757162,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/claude-sonnet-4/tau2-test-claude-sonnet-4-20251030_003123.json",
+    "bytes": 5847152,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/gemini-2.5-pro/tau2-test-gemini-2.5-pro-20251030_003124.json",
+    "bytes": 5196008,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/kimi-k2-0905/tau2-test-kimi-k2-0905-20251030_003124.json",
+    "bytes": 6256300,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/qwen3-235b-a22b-thinking-2507/tau2-test-qwen3-235b-a22b-thinking-2507-20251030_003124.json",
+    "bytes": 6230862,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/intern-s1/tau2-test-intern-s1-20251030_003124.json",
+    "bytes": 5375167,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/gpt-5/tau2-test-gpt-5-20251030_003124.json",
+    "bytes": 6087519,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-r1-0528/tau2-test-deepseek-r1-0528-20251030_003123.json",
+    "bytes": 5544497,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/deepseek-v3-0324/tau2-test-deepseek-v3-0324-20251030_003124.json",
+    "bytes": 2367469,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/tau2/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/tau2/test/glm-4.6/tau2-test-glm-4.6-20251030_003124.json",
+    "bytes": 6719540,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepHermes-3-Llama-3-8B-Preview/aime-hybrid-DeepHermes-3-Llama-3-8B-Preview-20251005_080458.json",
+    "bytes": 1438566,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-no-thinking/aime-hybrid-qwen3-235b-a22b-no-thinking-20251018_045336.json",
+    "bytes": 409437,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepSeek-R1-Distill-Qwen-7B/aime-hybrid-DeepSeek-R1-Distill-Qwen-7B-20250920_065352.json",
+    "bytes": 1851687,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-4.1/aime-hybrid-gpt-4.1-20251013_201810.json",
+    "bytes": 503980,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Qwen2.5-Coder-7B-Instruct/aime-hybrid-Qwen2.5-Coder-7B-Instruct-20251012_032806.json",
+    "bytes": 354425,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-2507/aime-hybrid-qwen3-235b-a22b-2507-20251105_072714.json",
+    "bytes": 1082810,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-v3.1-terminus/aime-hybrid-deepseek-v3.1-terminus-20251105_072827.json",
+    "bytes": 569270,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-8B-Instruct/aime-hybrid-Llama-3.1-8B-Instruct-20250917_093956.json",
+    "bytes": 786342,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/MiniCPM4.1-8B/aime-hybrid-MiniCPM4.1-8B-20251007_034321.json",
+    "bytes": 2929604,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/MiMo-7B-RL-0530/aime-hybrid-MiMo-7B-RL-0530-20251008_150137.json",
+    "bytes": 470592,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemini-2.5-flash/aime-hybrid-gemini-2.5-flash-20251105_072706.json",
+    "bytes": 2487694,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/claude-sonnet-4/aime-hybrid-claude-sonnet-4-20251105_072713.json",
+    "bytes": 263134,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/OpenThinker3-7B/aime-hybrid-OpenThinker3-7B-20251008_234702.json",
+    "bytes": 3760346,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/internlm3-8b-instruct/aime-hybrid-internlm3-8b-instruct-20251006_120557.json",
+    "bytes": 695155,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Fin-R1/aime-hybrid-Fin-R1-20250915_151526.json",
+    "bytes": 501118,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/cogito-v1-preview-llama-8B/aime-hybrid-cogito-v1-preview-llama-8B-20251004_050149.json",
+    "bytes": 504303,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/glm-4-9b-chat/aime-hybrid-glm-4-9b-chat-20251003_150835.json",
+    "bytes": 968987,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/openrouter/aime-hybrid-openrouter-20251125_102816.json",
+    "bytes": 264284,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/GLM-Z1-9B-0414/aime-hybrid-GLM-Z1-9B-0414-20251006_160634.json",
+    "bytes": 1937946,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemini-2.5-pro/aime-hybrid-gemini-2.5-pro-20251105_072710.json",
+    "bytes": 362836,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-Nemotron-Nano-8B-v1/aime-hybrid-Llama-3.1-Nemotron-Nano-8B-v1-20250930_105924.json",
+    "bytes": 1323240,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Intern-S1-mini/aime-hybrid-Intern-S1-mini-20251011_062702.json",
+    "bytes": 3241886,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gemma-2-9b-it/aime-hybrid-gemma-2-9b-it-20250916_123055.json",
+    "bytes": 166573,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/kimi-k2-0905/aime-hybrid-kimi-k2-0905-20251017_140943.json",
+    "bytes": 853825,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-thinking-2507/aime-hybrid-qwen3-235b-a22b-thinking-2507-20251105_072715.json",
+    "bytes": 235791,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Llama-3.1-8B-UltraMedical/aime-hybrid-Llama-3.1-8B-UltraMedical-20250916_141252.json",
+    "bytes": 338686,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/Qwen3-8B/aime-hybrid-Qwen3-8B-20251004_134240.json",
+    "bytes": 2705314,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/qwen3-235b-a22b-thinking/aime-hybrid-qwen3-235b-a22b-thinking-20251018_121601.json",
+    "bytes": 2275366,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/granite-3.3-8b-instruct/aime-hybrid-granite-3.3-8b-instruct-20251004_095625.json",
+    "bytes": 673204,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/DeepSeek-R1-0528-Qwen3-8B/aime-hybrid-DeepSeek-R1-0528-Qwen3-8B-20251004_144142.json",
+    "bytes": 2676041,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-5-chat/aime-hybrid-gpt-5-chat-20251105_072717.json",
+    "bytes": 510927,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/intern-s1/aime-hybrid-intern-s1-20251105_072828.json",
+    "bytes": 144396,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/gpt-5/aime-hybrid-gpt-5-20251105_155925.json",
+    "bytes": 137826,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/NVIDIA-Nemotron-Nano-9B-v2/aime-hybrid-NVIDIA-Nemotron-Nano-9B-v2-20251005_133053.json",
+    "bytes": 2829116,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-r1-0528/aime-hybrid-deepseek-r1-0528-20251105_072828.json",
+    "bytes": 2800144,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/deepseek-v3-0324/aime-hybrid-deepseek-v3-0324-20251105_072828.json",
+    "bytes": 605897,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/intern-s1-new/aime-hybrid-intern-s1-new-20251022_203143.json",
+    "bytes": 2143776,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/aime/hybrid/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/aime/hybrid/glm-4.6/aime-hybrid-glm-4.6-20251109_073456.json",
+    "bytes": 198055,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepHermes-3-Llama-3-8B-Preview/finqa-test-DeepHermes-3-Llama-3-8B-Preview-20251005_082436.json",
+    "bytes": 6615079,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepSeek-R1-Distill-Qwen-7B/finqa-test-DeepSeek-R1-Distill-Qwen-7B-20250920_080354.json",
+    "bytes": 12446804,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Qwen2.5-Coder-7B-Instruct/finqa-test-Qwen2.5-Coder-7B-Instruct-20251012_034401.json",
+    "bytes": 6413425,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-8B-Instruct/finqa-test-Llama-3.1-8B-Instruct-20250917_100146.json",
+    "bytes": 9633118,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/MiniCPM4.1-8B/finqa-test-MiniCPM4.1-8B-20251007_062914.json",
+    "bytes": 19551612,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/MiMo-7B-RL-0530/finqa-test-MiMo-7B-RL-0530-20251008_155809.json",
+    "bytes": 12262420,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/OpenThinker3-7B/finqa-test-OpenThinker3-7B-20251009_031159.json",
+    "bytes": 41002214,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/internlm3-8b-instruct/finqa-test-internlm3-8b-instruct-20251006_124423.json",
+    "bytes": 7170840,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Fin-R1/finqa-test-Fin-R1-20251002_082756.json",
+    "bytes": 8636262,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/cogito-v1-preview-llama-8B/finqa-test-cogito-v1-preview-llama-8B-20251004_051414.json",
+    "bytes": 6189375,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/glm-4-9b-chat/finqa-test-glm-4-9b-chat-20251003_153540.json",
+    "bytes": 6571545,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/GLM-Z1-9B-0414/finqa-test-GLM-Z1-9B-0414-20251006_173123.json",
+    "bytes": 12825967,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-Nemotron-Nano-8B-v1/finqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_113326.json",
+    "bytes": 11721208,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Intern-S1-mini/finqa-test-Intern-S1-mini-20250922_095929.json",
+    "bytes": 23043176,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/gemma-2-9b-it/finqa-test-gemma-2-9b-it-20250916_124106.json",
+    "bytes": 5987652,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Llama-3.1-8B-UltraMedical/finqa-test-Llama-3.1-8B-UltraMedical-20251011_050157.json",
+    "bytes": 7535797,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/Qwen3-8B/finqa-test-Qwen3-8B-20250919_081013.json",
+    "bytes": 18714283,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/granite-3.3-8b-instruct/finqa-test-granite-3.3-8b-instruct-20251004_111806.json",
+    "bytes": 6533628,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/DeepSeek-R1-0528-Qwen3-8B/finqa-test-DeepSeek-R1-0528-Qwen3-8B-20251004_163738.json",
+    "bytes": 22891507,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/finqa/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/finqa/test/NVIDIA-Nemotron-Nano-9B-v2/finqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_150038.json",
+    "bytes": 9168287,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepHermes-3-Llama-3-8B-Preview/emorynlp-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064057.json",
+    "bytes": 2567802,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepSeek-R1-Distill-Qwen-7B/emorynlp-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064052.json",
+    "bytes": 6839580,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Qwen2.5-Coder-7B-Instruct/emorynlp-test-Qwen2.5-Coder-7B-Instruct-20251019_064104.json",
+    "bytes": 2901366,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-8B-Instruct/emorynlp-test-Llama-3.1-8B-Instruct-20251019_064049.json",
+    "bytes": 3047542,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/MiniCPM4.1-8B/emorynlp-test-MiniCPM4.1-8B-20251019_064101.json",
+    "bytes": 8972882,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/MiMo-7B-RL-0530/emorynlp-test-MiMo-7B-RL-0530-20251019_064102.json",
+    "bytes": 5982925,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/OpenThinker3-7B/emorynlp-test-OpenThinker3-7B-20251019_064103.json",
+    "bytes": 18256647,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/internlm3-8b-instruct/emorynlp-test-internlm3-8b-instruct-20251019_064059.json",
+    "bytes": 3431733,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Fin-R1/emorynlp-test-Fin-R1-20251019_064047.json",
+    "bytes": 4199666,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/cogito-v1-preview-llama-8B/emorynlp-test-cogito-v1-preview-llama-8B-20251019_064055.json",
+    "bytes": 2635272,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/glm-4-9b-chat/emorynlp-test-glm-4-9b-chat-20251019_064054.json",
+    "bytes": 2514042,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/GLM-Z1-9B-0414/emorynlp-test-GLM-Z1-9B-0414-20251019_064100.json",
+    "bytes": 4633848,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-Nemotron-Nano-8B-v1/emorynlp-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064053.json",
+    "bytes": 3697706,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Intern-S1-mini/emorynlp-test-Intern-S1-mini-20251019_064051.json",
+    "bytes": 5136925,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/gemma-2-9b-it/emorynlp-test-gemma-2-9b-it-20251019_064048.json",
+    "bytes": 2388119,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Llama-3.1-8B-UltraMedical/emorynlp-test-Llama-3.1-8B-UltraMedical-20251019_064048.json",
+    "bytes": 3654849,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/Qwen3-8B/emorynlp-test-Qwen3-8B-20251019_064050.json",
+    "bytes": 5253692,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/granite-3.3-8b-instruct/emorynlp-test-granite-3.3-8b-instruct-20251019_064055.json",
+    "bytes": 2315730,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/DeepSeek-R1-0528-Qwen3-8B/emorynlp-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064056.json",
+    "bytes": 8165542,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/emorynlp/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/emorynlp/test/NVIDIA-Nemotron-Nano-9B-v2/emorynlp-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064058.json",
+    "bytes": 4018279,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/qwen3-235b-a22b-2507/hle-test-qwen3-235b-a22b-2507-20251024_153802.json",
+    "bytes": 26768018,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-v3.1-terminus/hle-test-deepseek-v3.1-terminus-20251024_101122.json",
+    "bytes": 18699541,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/gemini-2.5-flash/hle-test-gemini-2.5-flash-20251024_095135.json",
+    "bytes": 86091398,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/claude-sonnet-4/hle-test-claude-sonnet-4-20251025_093645.json",
+    "bytes": 9298179,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/openrouter/hle-test-openrouter-20251202_073816.json",
+    "bytes": 7990585,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/gemini-2.5-pro/hle-test-gemini-2.5-pro-20251025_145141.json",
+    "bytes": 12794166,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/kimi-k2-0905/hle-test-kimi-k2-0905-20251025_094559.json",
+    "bytes": 8223649,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/qwen3-235b-a22b-thinking-2507/hle-test-qwen3-235b-a22b-thinking-2507-20251025_052029.json",
+    "bytes": 6443280,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/gpt-5-chat/hle-test-gpt-5-chat-20251025_094129.json",
+    "bytes": 10668441,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/intern-s1/hle-test-intern-s1-20251026_021212.json",
+    "bytes": 7165457,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/gpt-5/hle-test-gpt-5-20251025_114522.json",
+    "bytes": 6688555,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-r1-0528/hle-test-deepseek-r1-0528-20251024_210146.json",
+    "bytes": 109422602,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/deepseek-v3-0324/hle-test-deepseek-v3-0324-20251022_105232.json",
+    "bytes": 12054820,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/intern-s1-new/hle-test-intern-s1-new-20251026_031324.json",
+    "bytes": 65570317,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/test/glm-4.6/hle-test-glm-4.6-20251111_044758.json",
+    "bytes": 7628984,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-no-thinking/hle-subset_500-qwen3-235b-a22b-no-thinking-20251018_091739.json",
+    "bytes": 2006834,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-2507/hle-subset_500-qwen3-235b-a22b-2507-20251012_235352.json",
+    "bytes": 8201224,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gemini-2.5-flash/hle-subset_500-gemini-2.5-flash-20251012_234058.json",
+    "bytes": 13127792,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/claude-sonnet-4/hle-subset_500-claude-sonnet-4-20251012_234810.json",
+    "bytes": 2242540,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/openrouter/hle-subset_500-openrouter-20251020_150418.json",
+    "bytes": 1751426,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gemini-2.5-pro/hle-subset_500-gemini-2.5-pro-20251012_234702.json",
+    "bytes": 2998219,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/kimi-k2-0905/hle-subset_500-kimi-k2-0905-20251017_150225.json",
+    "bytes": 1783422,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-thinking-2507/hle-subset_500-qwen3-235b-a22b-thinking-2507-20251019_170714.json",
+    "bytes": 1706566,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/qwen3-235b-a22b-thinking/hle-subset_500-qwen3-235b-a22b-thinking-20251020_034227.json",
+    "bytes": 15510000,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gpt-5-chat/hle-subset_500-gpt-5-chat-20251013_001255.json",
+    "bytes": 2824272,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/intern-s1/hle-subset_500-intern-s1-20251017_151924.json",
+    "bytes": 1545995,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/gpt-5/hle-subset_500-gpt-5-20251013_001912.json",
+    "bytes": 1549315,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/deepseek-r1-0528/hle-subset_500-deepseek-r1-0528-20251017_222804.json",
+    "bytes": 23907653,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/deepseek-v3-0324/hle-subset_500-deepseek-v3-0324-20251017_130937.json",
+    "bytes": 2684645,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/hle/subset_500/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/hle/subset_500/glm-4.6/hle-subset_500-glm-4.6-20251017_200444.json",
+    "bytes": 2677058,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/DeepHermes-3-Llama-3-8B-Preview/arenahard-test-DeepHermes-3-Llama-3-8B-Preview-20251029_012339.json",
+    "bytes": 11663222,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/DeepSeek-R1-Distill-Qwen-7B/arenahard-test-DeepSeek-R1-Distill-Qwen-7B-20251028_184158.json",
+    "bytes": 26949490,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Qwen2.5-Coder-7B-Instruct/arenahard-test-Qwen2.5-Coder-7B-Instruct-20251029_003751.json",
+    "bytes": 8784453,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/qwen3-235b-a22b-2507/arenahard-test-qwen3-235b-a22b-2507-20251029_201146.json",
+    "bytes": 11605717,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-v3.1-terminus/arenahard-test-deepseek-v3.1-terminus-20251029_190331.json",
+    "bytes": 10882927,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-8B-Instruct/arenahard-test-Llama-3.1-8B-Instruct-20251028_153200.json",
+    "bytes": 9717315,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/MiniCPM4.1-8B/arenahard-test-MiniCPM4.1-8B-20251029_055029.json",
+    "bytes": 49348444,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/MiMo-7B-RL-0530/arenahard-test-MiMo-7B-RL-0530-20251029_003341.json",
+    "bytes": 15048304,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/gemini-2.5-flash/arenahard-test-gemini-2.5-flash-20251028_084349.json",
+    "bytes": 17929526,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/claude-sonnet-4/arenahard-test-claude-sonnet-4-20251029_191638.json",
+    "bytes": 9778349,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/OpenThinker3-7B/arenahard-test-OpenThinker3-7B-20251029_021713.json",
+    "bytes": 50912932,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/internlm3-8b-instruct/arenahard-test-internlm3-8b-instruct-20251028_180016.json",
+    "bytes": 14739842,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Fin-R1/arenahard-test-Fin-R1-20251029_005047.json",
+    "bytes": 9904653,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/cogito-v1-preview-llama-8B/arenahard-test-cogito-v1-preview-llama-8B-20251028_165156.json",
+    "bytes": 9622181,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/glm-4-9b-chat/arenahard-test-glm-4-9b-chat-20251028_161621.json",
+    "bytes": 9549952,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/openrouter/arenahard-test-openrouter-20251125_183817.json",
+    "bytes": 9795743,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/GLM-Z1-9B-0414/arenahard-test-GLM-Z1-9B-0414-20251029_015203.json",
+    "bytes": 33898310,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/gemini-2.5-pro/arenahard-test-gemini-2.5-pro-20251029_190213.json",
+    "bytes": 12358779,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-Nemotron-Nano-8B-v1/arenahard-test-Llama-3.1-Nemotron-Nano-8B-v1-20251028_155651.json",
+    "bytes": 21916161,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Intern-S1-mini/arenahard-test-Intern-S1-mini-20251029_065816.json",
+    "bytes": 40618169,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/gemma-2-9b-it/arenahard-test-gemma-2-9b-it-20251028_152437.json",
+    "bytes": 6207443,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/kimi-k2-0905/arenahard-test-kimi-k2-0905-20251029_210356.json",
+    "bytes": 8872367,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/qwen3-235b-a22b-thinking-2507/arenahard-test-qwen3-235b-a22b-thinking-2507-20251030_000339.json",
+    "bytes": 9912985,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/test/glm-4.6-3888",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/test/glm-4.6-3888/arenahard-test-glm-4.6-3888-20251110_084436.json",
+    "bytes": 12963920,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Llama-3.1-8B-UltraMedical/arenahard-test-Llama-3.1-8B-UltraMedical-20251028_152825.json",
+    "bytes": 9111693,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/Qwen3-8B/arenahard-test-Qwen3-8B-20251028_181153.json",
+    "bytes": 31426606,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/granite-3.3-8b-instruct/arenahard-test-granite-3.3-8b-instruct-20251029_004129.json",
+    "bytes": 6968560,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/DeepSeek-R1-0528-Qwen3-8B/arenahard-test-DeepSeek-R1-0528-Qwen3-8B-20251028_174953.json",
+    "bytes": 31633477,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/gpt-5-chat/arenahard-test-gpt-5-chat-20251029_184248.json",
+    "bytes": 8083082,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/intern-s1/arenahard-test-intern-s1-20251029_034530.json",
+    "bytes": 8090061,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/gpt-5/arenahard-test-gpt-5-20251029_194015.json",
+    "bytes": 9855688,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/NVIDIA-Nemotron-Nano-9B-v2/arenahard-test-NVIDIA-Nemotron-Nano-9B-v2-20251029_012630.json",
+    "bytes": 26838985,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-r1-0528/arenahard-test-deepseek-r1-0528-20251030_003959.json",
+    "bytes": 31780935,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/deepseek-v3-0324/arenahard-test-deepseek-v3-0324-20251029_205720.json",
+    "bytes": 9272144,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard/glm-4.6/arenahard-test-glm-4.6-20251029_203850.json",
+    "bytes": 12846057,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/qwen3-235b-a22b-2507/mmlupro-test_3000-qwen3-235b-a22b-2507-20251024_165615.json",
+    "bytes": 13802384,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-v3.1-terminus/mmlupro-test_3000-deepseek-v3.1-terminus-20251024_104950.json",
+    "bytes": 9313187,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gemini-2.5-flash/mmlupro-test_3000-gemini-2.5-flash-20251024_100341.json",
+    "bytes": 18428446,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/claude-sonnet-4/mmlupro-test_3000-claude-sonnet-4-20251025_094628.json",
+    "bytes": 8926008,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/openrouter/mmlupro-test_3000-openrouter-20251125_111843.json",
+    "bytes": 6567799,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gemini-2.5-pro/mmlupro-test_3000-gemini-2.5-pro-20251025_153231.json",
+    "bytes": 11914665,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/kimi-k2-0905/mmlupro-test_3000-kimi-k2-0905-20251025_101901.json",
+    "bytes": 10486461,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/qwen3-235b-a22b-thinking-2507/mmlupro-test_3000-qwen3-235b-a22b-thinking-2507-20251025_100011.json",
+    "bytes": 9203764,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gpt-5-chat/mmlupro-test_3000-gpt-5-chat-20251025_095905.json",
+    "bytes": 8625946,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/intern-s1/mmlupro-test_3000-intern-s1-20251026_104015.json",
+    "bytes": 5691884,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/gpt-5/mmlupro-test_3000-gpt-5-20251025_121135.json",
+    "bytes": 5242433,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-r1-0528/mmlupro-test_3000-deepseek-r1-0528-20251025_025539.json",
+    "bytes": 42551542,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/deepseek-v3-0324/mmlupro-test_3000-deepseek-v3-0324-20251022_125342.json",
+    "bytes": 11141775,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/intern-s1-new/mmlupro-test_3000-intern-s1-new-20251104_223037.json",
+    "bytes": 35914011,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_3000/glm-4.6/mmlupro-test_3000-glm-4.6-20251109_182823.json",
+    "bytes": 6455879,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepHermes-3-Llama-3-8B-Preview/mmlupro-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064257.json",
+    "bytes": 4120674,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-no-thinking/mmlupro-test-qwen3-235b-a22b-no-thinking-20251019_025314.json",
+    "bytes": 3177051,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepSeek-R1-Distill-Qwen-7B/mmlupro-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064249.json",
+    "bytes": 21160150,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-4.1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-4.1/mmlupro-test-gpt-4.1-20251019_025545.json",
+    "bytes": 3066545,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Qwen2.5-Coder-7B-Instruct/mmlupro-test-Qwen2.5-Coder-7B-Instruct-20251019_064306.json",
+    "bytes": 3321611,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-2507/mmlupro-test-qwen3-235b-a22b-2507-20251019_024703.json",
+    "bytes": 4767768,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-8B-Instruct/mmlupro-test-Llama-3.1-8B-Instruct-20251019_064244.json",
+    "bytes": 5831151,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/MiniCPM4.1-8B/mmlupro-test-MiniCPM4.1-8B-20251019_064302.json",
+    "bytes": 16260630,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/MiMo-7B-RL-0530/mmlupro-test-MiMo-7B-RL-0530-20251019_064303.json",
+    "bytes": 8666361,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemini-2.5-flash/mmlupro-test-gemini-2.5-flash-20251019_024127.json",
+    "bytes": 6747401,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/claude-sonnet-4/mmlupro-test-claude-sonnet-4-20251019_024129.json",
+    "bytes": 2958623,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/OpenThinker3-7B/mmlupro-test-OpenThinker3-7B-20251019_064305.json",
+    "bytes": 35094160,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/internlm3-8b-instruct/mmlupro-test-internlm3-8b-instruct-20251019_064259.json",
+    "bytes": 4897000,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Fin-R1/mmlupro-test-Fin-R1-20251019_064241.json",
+    "bytes": 9106040,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/cogito-v1-preview-llama-8B/mmlupro-test-cogito-v1-preview-llama-8B-20251019_064253.json",
+    "bytes": 2656386,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/glm-4-9b-chat/mmlupro-test-glm-4-9b-chat-20251019_064252.json",
+    "bytes": 5895097,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/openrouter/mmlupro-test-openrouter-20251020_152934.json",
+    "bytes": 2074675,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/GLM-Z1-9B-0414/mmlupro-test-GLM-Z1-9B-0414-20251019_064300.json",
+    "bytes": 14477818,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemini-2.5-pro/mmlupro-test-gemini-2.5-pro-20251019_024128.json",
+    "bytes": 3917219,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-Nemotron-Nano-8B-v1/mmlupro-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064251.json",
+    "bytes": 8236236,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Intern-S1-mini/mmlupro-test-Intern-S1-mini-20251019_064248.json",
+    "bytes": 46612984,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gemma-2-9b-it/mmlupro-test-gemma-2-9b-it-20251019_064242.json",
+    "bytes": 2262284,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/kimi-k2-0905/mmlupro-test-kimi-k2-0905-20251019_025257.json",
+    "bytes": 3467043,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-thinking-2507/mmlupro-test-qwen3-235b-a22b-thinking-2507-20251019_220209.json",
+    "bytes": 3112346,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Llama-3.1-8B-UltraMedical/mmlupro-test-Llama-3.1-8B-UltraMedical-20251019_064243.json",
+    "bytes": 4165583,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/Qwen3-8B/mmlupro-test-Qwen3-8B-20251019_064245.json",
+    "bytes": 14257091,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/qwen3-235b-a22b-thinking/mmlupro-test-qwen3-235b-a22b-thinking-20251020_191720.json",
+    "bytes": 12815507,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/granite-3.3-8b-instruct/mmlupro-test-granite-3.3-8b-instruct-20251019_064254.json",
+    "bytes": 3468249,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/DeepSeek-R1-0528-Qwen3-8B/mmlupro-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064256.json",
+    "bytes": 15206800,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-5-chat/mmlupro-test-gpt-5-chat-20251019_025245.json",
+    "bytes": 2879886,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/intern-s1/mmlupro-test-intern-s1-20251019_025301.json",
+    "bytes": 1897145,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/gpt-5/mmlupro-test-gpt-5-20251019_025250.json",
+    "bytes": 1736969,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/NVIDIA-Nemotron-Nano-9B-v2/mmlupro-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064258.json",
+    "bytes": 11482804,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/deepseek-r1-0528/mmlupro-test-deepseek-r1-0528-20251019_025259.json",
+    "bytes": 14541020,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/deepseek-v3-0324/mmlupro-test-deepseek-v3-0324-20251019_025258.json",
+    "bytes": 3670030,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mmlupro/test_1000/glm-4.6/mmlupro-test-glm-4.6-20251019_025252.json",
+    "bytes": 3314016,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepHermes-3-Llama-3-8B-Preview/arenahard-creative_writing-DeepHermes-3-Llama-3-8B-Preview-20251029_012339.json",
+    "bytes": 3431825,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepSeek-R1-Distill-Qwen-7B/arenahard-creative_writing-DeepSeek-R1-Distill-Qwen-7B-20251028_184158.json",
+    "bytes": 6973773,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Qwen2.5-Coder-7B-Instruct/arenahard-creative_writing-Qwen2.5-Coder-7B-Instruct-20251029_003751.json",
+    "bytes": 3483312,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/qwen3-235b-a22b-2507/arenahard-creative_writing-qwen3-235b-a22b-2507-20251029_201146.json",
+    "bytes": 2868489,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-v3.1-terminus/arenahard-creative_writing-deepseek-v3.1-terminus-20251029_190331.json",
+    "bytes": 2999850,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-8B-Instruct/arenahard-creative_writing-Llama-3.1-8B-Instruct-20251028_153200.json",
+    "bytes": 2719727,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/MiniCPM4.1-8B/arenahard-creative_writing-MiniCPM4.1-8B-20251029_055029.json",
+    "bytes": 12048569,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/MiMo-7B-RL-0530/arenahard-creative_writing-MiMo-7B-RL-0530-20251029_003341.json",
+    "bytes": 4739717,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemini-2.5-flash/arenahard-creative_writing-gemini-2.5-flash-20251028_084349.json",
+    "bytes": 4007932,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/claude-sonnet-4/arenahard-creative_writing-claude-sonnet-4-20251029_191638.json",
+    "bytes": 2673374,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/OpenThinker3-7B/arenahard-creative_writing-OpenThinker3-7B-20251029_021713.json",
+    "bytes": 11311808,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/internlm3-8b-instruct/arenahard-creative_writing-internlm3-8b-instruct-20251028_180016.json",
+    "bytes": 6361934,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Fin-R1/arenahard-creative_writing-Fin-R1-20251029_005047.json",
+    "bytes": 2706840,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/cogito-v1-preview-llama-8B/arenahard-creative_writing-cogito-v1-preview-llama-8B-20251028_165156.json",
+    "bytes": 3455526,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/glm-4-9b-chat/arenahard-creative_writing-glm-4-9b-chat-20251028_161621.json",
+    "bytes": 3474611,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/GLM-Z1-9B-0414/arenahard-creative_writing-GLM-Z1-9B-0414-20251029_015203.json",
+    "bytes": 5679952,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemini-2.5-pro/arenahard-creative_writing-gemini-2.5-pro-20251029_190213.json",
+    "bytes": 3418306,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-Nemotron-Nano-8B-v1/arenahard-creative_writing-Llama-3.1-Nemotron-Nano-8B-v1-20251028_155651.json",
+    "bytes": 5142592,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Intern-S1-mini/arenahard-creative_writing-Intern-S1-mini-20251029_065816.json",
+    "bytes": 6741142,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gemma-2-9b-it/arenahard-creative_writing-gemma-2-9b-it-20251028_152437.json",
+    "bytes": 1813266,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/kimi-k2-0905/arenahard-creative_writing-kimi-k2-0905-20251029_210356.json",
+    "bytes": 2772426,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/qwen3-235b-a22b-thinking-2507/arenahard-creative_writing-qwen3-235b-a22b-thinking-2507-20251030_000339.json",
+    "bytes": 3263728,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Llama-3.1-8B-UltraMedical/arenahard-creative_writing-Llama-3.1-8B-UltraMedical-20251028_152825.json",
+    "bytes": 2613085,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/Qwen3-8B/arenahard-creative_writing-Qwen3-8B-20251028_181153.json",
+    "bytes": 4374550,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/granite-3.3-8b-instruct/arenahard-creative_writing-granite-3.3-8b-instruct-20251029_004129.json",
+    "bytes": 2336043,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/DeepSeek-R1-0528-Qwen3-8B/arenahard-creative_writing-DeepSeek-R1-0528-Qwen3-8B-20251028_174953.json",
+    "bytes": 5183864,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gpt-5-chat/arenahard-creative_writing-gpt-5-chat-20251029_184248.json",
+    "bytes": 2207724,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/intern-s1/arenahard-creative_writing-intern-s1-20251029_034530.json",
+    "bytes": 2455788,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/gpt-5/arenahard-creative_writing-gpt-5-20251029_194015.json",
+    "bytes": 3720750,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/NVIDIA-Nemotron-Nano-9B-v2/arenahard-creative_writing-NVIDIA-Nemotron-Nano-9B-v2-20251029_012630.json",
+    "bytes": 4913645,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-r1-0528/arenahard-creative_writing-deepseek-r1-0528-20251030_003959.json",
+    "bytes": 5526345,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/deepseek-v3-0324/arenahard-creative_writing-deepseek-v3-0324-20251029_205720.json",
+    "bytes": 2084473,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/arenahard_creative_writing/glm-4.6/arenahard-creative_writing-glm-4.6-20251029_203850.json",
+    "bytes": 3229527,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/qwen3-235b-a22b-2507/simpleqa-test-qwen3-235b-a22b-2507-20251024_172056.json",
+    "bytes": 3311222,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-v3.1-terminus",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-v3.1-terminus/simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json",
+    "bytes": 5387917,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gemini-2.5-flash/simpleqa-test-gemini-2.5-flash-20251024_101744.json",
+    "bytes": 2802764,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/claude-sonnet-4/simpleqa-test-claude-sonnet-4-20251025_100028.json",
+    "bytes": 4083691,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/openrouter/simpleqa-test-openrouter-20251125_114028.json",
+    "bytes": 3827328,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gemini-2.5-pro/simpleqa-test-gemini-2.5-pro-20251025_160328.json",
+    "bytes": 3413773,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/kimi-k2-0905/simpleqa-test-kimi-k2-0905-20251025_103053.json",
+    "bytes": 2703668,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/qwen3-235b-a22b-thinking-2507/simpleqa-test-qwen3-235b-a22b-thinking-2507-20251025_112400.json",
+    "bytes": 8725728,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gpt-5-chat/simpleqa-test-gpt-5-chat-20251025_100915.json",
+    "bytes": 3024680,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/intern-s1/simpleqa-test-intern-s1-20251026_163639.json",
+    "bytes": 4851457,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json",
+    "bytes": 2195965,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-r1-0528/simpleqa-test-deepseek-r1-0528-20251025_045315.json",
+    "bytes": 14745010,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/deepseek-v3-0324/simpleqa-test-deepseek-v3-0324-20251022_134405.json",
+    "bytes": 4252226,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/intern-s1-new",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/intern-s1-new/simpleqa-test-intern-s1-new-20251105_064937.json",
+    "bytes": 2900303,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/test/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/test/glm-4.6/simpleqa-test-glm-4.6-20251109_190405.json",
+    "bytes": 4095466,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-no-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-no-thinking/simpleqa-subset_500-qwen3-235b-a22b-no-thinking-20251018_120010.json",
+    "bytes": 473837,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-2507/simpleqa-subset_500-qwen3-235b-a22b-2507-20251013_030134.json",
+    "bytes": 381693,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gemini-2.5-flash",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gemini-2.5-flash/simpleqa-subset_500-gemini-2.5-flash-20251013_025937.json",
+    "bytes": 305693,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/claude-sonnet-4",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/claude-sonnet-4/simpleqa-subset_500-claude-sonnet-4-20251013_030052.json",
+    "bytes": 481671,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/openrouter",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/openrouter/simpleqa-subset_500-openrouter-20251020_153354.json",
+    "bytes": 397084,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gemini-2.5-pro",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gemini-2.5-pro/simpleqa-subset_500-gemini-2.5-pro-20251013_030014.json",
+    "bytes": 395189,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/kimi-k2-0905",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/kimi-k2-0905/simpleqa-subset_500-kimi-k2-0905-20251017_163002.json",
+    "bytes": 317154,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-thinking-2507",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-thinking-2507/simpleqa-subset_500-qwen3-235b-a22b-thinking-2507-20251019_220254.json",
+    "bytes": 1002726,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-thinking",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/qwen3-235b-a22b-thinking/simpleqa-subset_500-qwen3-235b-a22b-thinking-20251020_203856.json",
+    "bytes": 3993996,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gpt-5-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gpt-5-chat/simpleqa-subset_500-gpt-5-chat-20251023_034753.json",
+    "bytes": 33799,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/intern-s1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/intern-s1/simpleqa-subset_500-intern-s1-20251018_130612.json",
+    "bytes": 556742,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gpt-5",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/gpt-5/simpleqa-subset_500-gpt-5-20251013_030352.json",
+    "bytes": 257784,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/deepseek-r1-0528",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/deepseek-r1-0528/simpleqa-subset_500-deepseek-r1-0528-20251018_124243.json",
+    "bytes": 1706356,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/deepseek-v3-0324",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/deepseek-v3-0324/simpleqa-subset_500-deepseek-v3-0324-20251017_131104.json",
+    "bytes": 488051,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/glm-4.6",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/simpleqa/subset_500/glm-4.6/simpleqa-subset_500-glm-4.6-20251017_222834.json",
+    "bytes": 466589,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepHermes-3-Llama-3-8B-Preview/korbench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_091632.json",
+    "bytes": 7164236,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepSeek-R1-Distill-Qwen-7B/korbench-test-DeepSeek-R1-Distill-Qwen-7B-20250920_100454.json",
+    "bytes": 25463411,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Qwen2.5-Coder-7B-Instruct/korbench-test-Qwen2.5-Coder-7B-Instruct-20251012_040053.json",
+    "bytes": 5743175,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-8B-Instruct/korbench-test-Llama-3.1-8B-Instruct-20250917_103351.json",
+    "bytes": 10339689,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/MiniCPM4.1-8B/korbench-test-MiniCPM4.1-8B-20251007_112834.json",
+    "bytes": 29906753,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/MiMo-7B-RL-0530/korbench-test-MiMo-7B-RL-0530-20251008_163535.json",
+    "bytes": 12763337,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/OpenThinker3-7B/korbench-test-OpenThinker3-7B-20251009_065300.json",
+    "bytes": 57364345,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/internlm3-8b-instruct/korbench-test-internlm3-8b-instruct-20251006_135225.json",
+    "bytes": 10474005,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Fin-R1/korbench-test-Fin-R1-20250915_154508.json",
+    "bytes": 14315816,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/cogito-v1-preview-llama-8B/korbench-test-cogito-v1-preview-llama-8B-20251004_060027.json",
+    "bytes": 15606795,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/glm-4-9b-chat/korbench-test-glm-4-9b-chat-20251004_030254.json",
+    "bytes": 8172055,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/GLM-Z1-9B-0414/korbench-test-GLM-Z1-9B-0414-20251006_193334.json",
+    "bytes": 22182425,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-Nemotron-Nano-8B-v1/korbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_121813.json",
+    "bytes": 10520857,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Intern-S1-mini/korbench-test-Intern-S1-mini-20250923_025655.json",
+    "bytes": 29714757,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/gemma-2-9b-it/korbench-test-gemma-2-9b-it-20250916_125836.json",
+    "bytes": 5729470,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Llama-3.1-8B-UltraMedical/korbench-test-Llama-3.1-8B-UltraMedical-20251011_051802.json",
+    "bytes": 11354460,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/Qwen3-8B/korbench-test-Qwen3-8B-20250919_102827.json",
+    "bytes": 23207739,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/granite-3.3-8b-instruct/korbench-test-granite-3.3-8b-instruct-20251005_061224.json",
+    "bytes": 44563230,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/DeepSeek-R1-0528-Qwen3-8B/korbench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_184641.json",
+    "bytes": 22620782,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/korbench/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/korbench/test/NVIDIA-Nemotron-Nano-9B-v2/korbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251006_053458.json",
+    "bytes": 21551889,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepHermes-3-Llama-3-8B-Preview/mbpp-test-DeepHermes-3-Llama-3-8B-Preview-20251005_103136.json",
+    "bytes": 1547892,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepSeek-R1-Distill-Qwen-7B/mbpp-test-DeepSeek-R1-Distill-Qwen-7B-20250920_132403.json",
+    "bytes": 19833505,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Qwen2.5-Coder-7B-Instruct/mbpp-test-Qwen2.5-Coder-7B-Instruct-20251012_043950.json",
+    "bytes": 2583506,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-8B-Instruct/mbpp-test-Llama-3.1-8B-Instruct-20250917_110632.json",
+    "bytes": 3347148,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/MiniCPM4.1-8B/mbpp-test-MiniCPM4.1-8B-20251008_122817.json",
+    "bytes": 18402882,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/MiMo-7B-RL-0530/mbpp-test-MiMo-7B-RL-0530-20251008_173325.json",
+    "bytes": 8126317,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/OpenThinker3-7B/mbpp-test-OpenThinker3-7B-20251009_111444.json",
+    "bytes": 31490743,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/internlm3-8b-instruct/mbpp-test-internlm3-8b-instruct-20251006_151307.json",
+    "bytes": 1584077,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Fin-R1/mbpp-test-Fin-R1-20250916_115938.json",
+    "bytes": 4139117,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/cogito-v1-preview-llama-8B/mbpp-test-cogito-v1-preview-llama-8B-20251004_071056.json",
+    "bytes": 3242131,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/glm-4-9b-chat/mbpp-test-glm-4-9b-chat-20251004_040903.json",
+    "bytes": 2579810,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/GLM-Z1-9B-0414/mbpp-test-GLM-Z1-9B-0414-20251006_234626.json",
+    "bytes": 29960413,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-Nemotron-Nano-8B-v1/mbpp-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_131353.json",
+    "bytes": 11705607,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Intern-S1-mini/mbpp-test-Intern-S1-mini-20250923_084852.json",
+    "bytes": 66635713,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/gemma-2-9b-it/mbpp-test-gemma-2-9b-it-20250916_132535.json",
+    "bytes": 3283175,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Llama-3.1-8B-UltraMedical/mbpp-test-Llama-3.1-8B-UltraMedical-20251011_053021.json",
+    "bytes": 3275676,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/Qwen3-8B/mbpp-test-Qwen3-8B-20250919_132029.json",
+    "bytes": 23006804,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/granite-3.3-8b-instruct/mbpp-test-granite-3.3-8b-instruct-20251005_071328.json",
+    "bytes": 2366598,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/DeepSeek-R1-0528-Qwen3-8B/mbpp-test-DeepSeek-R1-0528-Qwen3-8B-20251004_235947.json",
+    "bytes": 17021470,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/mbpp/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/mbpp/test/NVIDIA-Nemotron-Nano-9B-v2/mbpp-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_130619.json",
+    "bytes": 18360419,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/DeepHermes-3-Llama-3-8B-Preview",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/DeepHermes-3-Llama-3-8B-Preview/math500-test-DeepHermes-3-Llama-3-8B-Preview-20251005_100853.json",
+    "bytes": 4206087,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/DeepSeek-R1-Distill-Qwen-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/DeepSeek-R1-Distill-Qwen-7B/math500-test-DeepSeek-R1-Distill-Qwen-7B-20250920_104305.json",
+    "bytes": 4696979,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Qwen2.5-Coder-7B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Qwen2.5-Coder-7B-Instruct/math500-test-Qwen2.5-Coder-7B-Instruct-20251012_042701.json",
+    "bytes": 1454381,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-8B-Instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-8B-Instruct/math500-test-Llama-3.1-8B-Instruct-20250917_104843.json",
+    "bytes": 2923965,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/MiniCPM4.1-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/MiniCPM4.1-8B/math500-test-MiniCPM4.1-8B-20251007_173208.json",
+    "bytes": 7746034,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/MiMo-7B-RL-0530",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/MiMo-7B-RL-0530/math500-test-MiMo-7B-RL-0530-20251008_171049.json",
+    "bytes": 3261891,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/OpenThinker3-7B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/OpenThinker3-7B/math500-test-OpenThinker3-7B-20251009_095701.json",
+    "bytes": 15155378,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/internlm3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/internlm3-8b-instruct/math500-test-internlm3-8b-instruct-20251006_144219.json",
+    "bytes": 2939925,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Fin-R1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Fin-R1/math500-test-Fin-R1-20250915_233558.json",
+    "bytes": 1944877,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/cogito-v1-preview-llama-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/cogito-v1-preview-llama-8B/math500-test-cogito-v1-preview-llama-8B-20251004_064324.json",
+    "bytes": 2316210,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/glm-4-9b-chat",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/glm-4-9b-chat/math500-test-glm-4-9b-chat-20251004_034519.json",
+    "bytes": 3417193,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/GLM-Z1-9B-0414",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/GLM-Z1-9B-0414/math500-test-GLM-Z1-9B-0414-20251006_221047.json",
+    "bytes": 4026468,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-Nemotron-Nano-8B-v1",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-Nemotron-Nano-8B-v1/math500-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_124510.json",
+    "bytes": 4501033,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Intern-S1-mini",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Intern-S1-mini/math500-test-Intern-S1-mini-20250923_050040.json",
+    "bytes": 8826998,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/gemma-2-9b-it",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/gemma-2-9b-it/math500-test-gemma-2-9b-it-20250916_130920.json",
+    "bytes": 979677,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-8B-UltraMedical",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Llama-3.1-8B-UltraMedical/math500-test-Llama-3.1-8B-UltraMedical-20250916_234025.json",
+    "bytes": 1715238,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/Qwen3-8B/math500-test-Qwen3-8B-20250919_115621.json",
+    "bytes": 7705773,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/granite-3.3-8b-instruct",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/granite-3.3-8b-instruct/math500-test-granite-3.3-8b-instruct-20251005_064958.json",
+    "bytes": 1618046,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/DeepSeek-R1-0528-Qwen3-8B",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/DeepSeek-R1-0528-Qwen3-8B/math500-test-DeepSeek-R1-0528-Qwen3-8B-20251004_225205.json",
+    "bytes": 7185933,
+    "type": "0"
+  },
+  {
+    "path": "bench-release/math500/test/NVIDIA-Nemotron-Nano-9B-v2",
+    "bytes": 0,
+    "type": "5"
+  },
+  {
+    "path": "bench-release/math500/test/NVIDIA-Nemotron-Nano-9B-v2/math500-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_085519.json",
+    "bytes": 5127168,
+    "type": "0"
+  }
+]

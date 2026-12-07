@@ -1,0 +1,29 @@
+{
+  "dataset": "livecodebench",
+  "method": "svm",
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.4130577025313868,
+  "selected_fit_seconds": 0.5466114999999263,
+  "training_seconds": 1.9014881000000514,
+  "training_peak_rss_mib": 200.15625,
+  "training_rss_delta_mib": 8.6328125,
+  "serialized_bytes": 2580704,
+  "trials": [
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.29658792650918636,
+      "fit_seconds": 0.5385757999999896
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.39588945804085246,
+      "fit_seconds": 0.5758555999998407
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.4130577025313868,
+      "fit_seconds": 0.5466114999999263
+    }
+  ],
+  "refit_policy": "Selected training-only fit, no validation refit"
+}

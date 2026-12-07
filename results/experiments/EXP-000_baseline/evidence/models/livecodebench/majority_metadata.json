@@ -1,0 +1,19 @@
+{
+  "dataset": "livecodebench",
+  "method": "majority",
+  "selected_C": 1,
+  "validation_macro_f1": 0.29658792650918636,
+  "selected_fit_seconds": 0.14073899999993955,
+  "training_seconds": 0.1725291999998717,
+  "training_peak_rss_mib": 188.6875,
+  "training_rss_delta_mib": 0.0,
+  "serialized_bytes": 985,
+  "trials": [
+    {
+      "C": 1,
+      "validation_macro_f1": 0.29658792650918636,
+      "fit_seconds": 0.14073899999993955
+    }
+  ],
+  "refit_policy": "Selected training-only fit, no validation refit"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "simpleqa",
+  "method": "length",
+  "selected_C": 0.1,
+  "validation_macro_f1": 0.22433302190387208,
+  "selected_fit_seconds": 0.06964679999987311,
+  "training_seconds": 0.25023639999994884,
+  "training_peak_rss_mib": 173.6875,
+  "training_rss_delta_mib": 0.46875,
+  "serialized_bytes": 1809,
+  "trials": [
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.22433302190387208,
+      "fit_seconds": 0.06964679999987311
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.22326819759425665,
+      "fit_seconds": 0.0709030000000439
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.22326819759425665,
+      "fit_seconds": 0.06227239999998346
+    }
+  ],
+  "refit_policy": "Selected training-only fit, no validation refit"
+}

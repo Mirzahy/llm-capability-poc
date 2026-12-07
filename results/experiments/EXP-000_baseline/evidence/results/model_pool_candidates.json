@@ -1,0 +1,206 @@
+[
+  {
+    "pool": [
+      "deepseek-v3.1-terminus",
+      "deepseek-r1-0528",
+      "gpt-5"
+    ],
+    "mean_train_gain": 0.2226594301221167,
+    "sum_train_mean_cost": 0.09820521993141734,
+    "statistics": {
+      "simpleqa": {
+        "common": 4326,
+        "coverage": 1.0,
+        "train_n": 3025,
+        "train_accuracy": [
+          0.24231404958677685,
+          0.2707438016528926,
+          0.4786776859504132
+        ],
+        "train_mean_cost": [
+          0.00018509795041322323,
+          0.001451980165289259,
+          0.013298597107438059
+        ],
+        "train_label_counts": [
+          733,
+          322,
+          655
+        ]
+      },
+      "livecodebench": {
+        "common": 1055,
+        "coverage": 1.0,
+        "train_n": 737,
+        "train_accuracy": [
+          0.6689280868385346,
+          0.8005427408412483,
+          0.8778833107191316
+        ],
+        "train_mean_cost": [
+          0.0011471101763907742,
+          0.02940339246947078,
+          0.05271904206241524
+        ],
+        "train_label_counts": [
+          493,
+          111,
+          70
+        ]
+      }
+    }
+  },
+  {
+    "pool": [
+      "gemini-2.5-flash",
+      "qwen3-235b-a22b-thinking-2507",
+      "gemini-2.5-pro"
+    ],
+    "mean_train_gain": 0.21195263352658192,
+    "sum_train_mean_cost": 0.16616086417195022,
+    "statistics": {
+      "simpleqa": {
+        "common": 4326,
+        "coverage": 1.0,
+        "train_n": 3025,
+        "train_accuracy": [
+          0.29652892561983474,
+          0.48198347107438017,
+          0.5345454545454545
+        ],
+        "train_mean_cost": [
+          0.00010845927272727287,
+          0.0028159683801653027,
+          0.00950202768595041
+        ],
+        "train_label_counts": [
+          897,
+          809,
+          407
+        ]
+      },
+      "livecodebench": {
+        "common": 1055,
+        "coverage": 1.0,
+        "train_n": 737,
+        "train_accuracy": [
+          0.5997286295793759,
+          0.7829036635006784,
+          0.7856173677069199
+        ],
+        "train_mean_cost": [
+          0.005943163772048849,
+          0.014091513039348705,
+          0.13369973202170968
+        ],
+        "train_label_counts": [
+          442,
+          150,
+          36
+        ]
+      }
+    }
+  },
+  {
+    "pool": [
+      "deepseek-v3.1-terminus",
+      "qwen3-235b-a22b-thinking-2507",
+      "gemini-2.5-pro"
+    ],
+    "mean_train_gain": 0.20446034291353155,
+    "sum_train_mean_cost": 0.1614414492539781,
+    "statistics": {
+      "simpleqa": {
+        "common": 4326,
+        "coverage": 1.0,
+        "train_n": 3025,
+        "train_accuracy": [
+          0.24231404958677685,
+          0.48198347107438017,
+          0.5345454545454545
+        ],
+        "train_mean_cost": [
+          0.00018509795041322323,
+          0.0028159683801653027,
+          0.00950202768595041
+        ],
+        "train_label_counts": [
+          733,
+          915,
+          465
+        ]
+      },
+      "livecodebench": {
+        "common": 1055,
+        "coverage": 1.0,
+        "train_n": 737,
+        "train_accuracy": [
+          0.6689280868385346,
+          0.7829036635006784,
+          0.7856173677069199
+        ],
+        "train_mean_cost": [
+          0.0011471101763907742,
+          0.014091513039348705,
+          0.13369973202170968
+        ],
+        "train_label_counts": [
+          493,
+          110,
+          29
+        ]
+      }
+    }
+  },
+  {
+    "pool": [
+      "deepseek-v3-0324",
+      "qwen3-235b-a22b-thinking-2507",
+      "gemini-2.5-pro"
+    ],
+    "mean_train_gain": 0.19249784137165413,
+    "sum_train_mean_cost": 0.16171107275100535,
+    "statistics": {
+      "simpleqa": {
+        "common": 4326,
+        "coverage": 1.0,
+        "train_n": 3025,
+        "train_accuracy": [
+          0.2743801652892562,
+          0.48198347107438017,
+          0.5345454545454545
+        ],
+        "train_mean_cost": [
+          0.00011095977851239673,
+          0.0028159683801653027,
+          0.00950202768595041
+        ],
+        "train_label_counts": [
+          830,
+          850,
+          442
+        ]
+      },
+      "livecodebench": {
+        "common": 1055,
+        "coverage": 1.0,
+        "train_n": 737,
+        "train_accuracy": [
+          0.66078697421981,
+          0.7829036635006784,
+          0.7856173677069199
+        ],
+        "train_mean_cost": [
+          0.0014908718453188593,
+          0.014091513039348705,
+          0.13369973202170968
+        ],
+        "train_label_counts": [
+          487,
+          117,
+          29
+        ]
+      }
+    }
+  }
+]

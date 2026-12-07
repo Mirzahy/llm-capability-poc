@@ -1,0 +1,33 @@
+{
+  "dataset": "livecodebench",
+  "method": "distilbert",
+  "training_seconds": 64.99392660000012,
+  "training_peak_rss_mib": 2116.515625,
+  "training_rss_delta_mib": 128.02734375,
+  "serialized_bytes": 268548323,
+  "gpu_peak_allocated_mib": 1635.7919921875,
+  "gpu_peak_reserved_mib": 1766.0,
+  "device": "cuda",
+  "physical_batch": 4,
+  "gradient_accumulation": 4,
+  "effective_batch": 16,
+  "fp16": true,
+  "gradient_checkpointing": false,
+  "max_length": 512,
+  "best_epoch": 1,
+  "validation_macro_f1": 0.29658792650918636,
+  "initial_model": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased"
+  },
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "optimizer": "AdamW, weight_decay=.01; linear decay, no warmup; grad clip=1",
+  "artifacts": {
+    "config.json": "d14418b8e776c6707600df3052cde5c2a95991a151d4cdf6f26b4410dc2bec06",
+    "model.safetensors": "f05b032ec90cc28a5389a278ee0550596cc666c91cad67caaef62cd094d6b6b0",
+    "tokenizer.json": "435667fab0c06c165b1283ecb422497c37124f2d6a35b2ac73dc876332fc9518",
+    "tokenizer_config.json": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17"
+  }
+}

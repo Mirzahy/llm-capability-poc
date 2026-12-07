@@ -1,0 +1,29 @@
+{
+  "dataset": "simpleqa",
+  "method": "logistic",
+  "selected_C": 10.0,
+  "validation_macro_f1": 0.3563782210703596,
+  "selected_fit_seconds": 1.5730656000000636,
+  "training_seconds": 2.8148725000000923,
+  "training_peak_rss_mib": 202.2109375,
+  "training_rss_delta_mib": 28.53515625,
+  "serialized_bytes": 1395812,
+  "trials": [
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.2112065439672802,
+      "fit_seconds": 0.37046009999994567
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.32881927618769724,
+      "fit_seconds": 0.7473085000001447
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.3563782210703596,
+      "fit_seconds": 1.5730656000000636
+    }
+  ],
+  "refit_policy": "Selected training-only fit, no validation refit"
+}

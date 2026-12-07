@@ -1,0 +1,283 @@
+{
+  "repository": "https://github.com/ynulihao/LLMRouterBench",
+  "repository_commit": "811df08b1b37646064eeb8cb6acfd498bf99885a",
+  "archive_source": "https://huggingface.co/datasets/NPULH/LLMRouterBench/resolve/b95870f9e60c589e82f7972c91ffa8de9ca89f85/bench-release.tar.gz",
+  "hf_commit": "b95870f9e60c589e82f7972c91ffa8de9ca89f85",
+  "archive_sha256": "b79f8cde1a6f029c2efa663a3a3b6f7748defb22341fe59f328cebef6648c8f1",
+  "archive_bytes": 1283503080,
+  "extracted": [
+    {
+      "path": "data\\raw\\livecodebench\\test\\DeepHermes-3-Llama-3-8B-Preview\\livecodebench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_093708.json",
+      "sha256": "115bd61d7c2e51ae7e2dd7337779d9f2483fe7f7486563262ae80e73d68f7abc"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\qwen3-235b-a22b-no-thinking\\livecodebench-test-qwen3-235b-a22b-no-thinking-20251018_101900.json",
+      "sha256": "5d63a51561f4db20ab2317365a4378177f552a761fa3fa29b930c0a63487a3b2"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\DeepSeek-R1-Distill-Qwen-7B\\livecodebench-test-DeepSeek-R1-Distill-Qwen-7B-20251003_123505.json",
+      "sha256": "16258ad20a290c56453c63b562454103623924175d6a6a08ff4cc9c85a776814"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gpt-4.1\\livecodebench-test-gpt-4.1-20251013_210140.json",
+      "sha256": "2ffca516f5540e5bd7bf948bbf2d08897717c4ed4db882009e862603e39fbef7"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Qwen2.5-Coder-7B-Instruct\\livecodebench-test-Qwen2.5-Coder-7B-Instruct-20251012_041011.json",
+      "sha256": "afa0b2d70d3daa419bd27a1868402f4ce51d0e3285ed1a4d406f5e3bde520409"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\qwen3-235b-a22b-2507\\livecodebench-test-qwen3-235b-a22b-2507-20251013_105352.json",
+      "sha256": "28133496f3b6032ea949c816e6ea2d1a797f198c3e5c9ca9ee328b20b6819e48"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\deepseek-v3.1-terminus\\livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json",
+      "sha256": "3534dc6067877475b751e94bf0f097c244e3449de1e795b2f267366ac3213424"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Llama-3.1-8B-Instruct\\livecodebench-test-Llama-3.1-8B-Instruct-20251002_125048.json",
+      "sha256": "272f21b0e688a7323518193836e17dc9835b4395586f71ab1847c3ae96d3b327"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\MiniCPM4.1-8B\\livecodebench-test-MiniCPM4.1-8B-20251007_154649.json",
+      "sha256": "bf8f1a71c0c86c79782bda28bbff5f8ad872e031a596ef882d3bda58ff7e52ef"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\MiMo-7B-RL-0530\\livecodebench-test-MiMo-7B-RL-0530-20251008_165948.json",
+      "sha256": "4f744aa56912c1cb3fc34f021002c6de1c589d57640b65ccf368f6e858a9a5c5"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gemini-2.5-flash\\livecodebench-test-gemini-2.5-flash-20251013_003249.json",
+      "sha256": "902afe4bfa74465f524c21ea69b81a18015694929d59703f1647582db9089b36"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\claude-sonnet-4\\livecodebench-test-claude-sonnet-4-20251013_031811.json",
+      "sha256": "c5193b098dc71e5172ee0aacbf235e50ce7c3ba480cabc4222bed2d5960a1958"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\OpenThinker3-7B\\livecodebench-test-OpenThinker3-7B-20251009_090318.json",
+      "sha256": "cf011cc1e88484deafde6b1af03dd5d30dfb9d22675708a86789f43324c0d729"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\internlm3-8b-instruct\\livecodebench-test-internlm3-8b-instruct-20251006_141255.json",
+      "sha256": "fbc3ed8758588529e647fb4021491a45c226258058d27cd9c1bd721288795e8e"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Fin-R1\\livecodebench-test-Fin-R1-20251002_085319.json",
+      "sha256": "f3e92c9c0de2e74a44679cd775dad4444b08620415ab6b6dc5e283b59e15060e"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\cogito-v1-preview-llama-8B\\livecodebench-test-cogito-v1-preview-llama-8B-20251004_062214.json",
+      "sha256": "23e38b8f7394ae651ff3fd01df7deff50333f27a0c0649ea540c547d22acb0cd"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\glm-4-9b-chat\\livecodebench-test-glm-4-9b-chat-20251004_031845.json",
+      "sha256": "a7cfa872f6aff59ca9c980ddb83414b9c91a1c4f687365ddf6c2e39351935df9"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\openrouter\\livecodebench-test-openrouter-20251125_121727.json",
+      "sha256": "d712a4bd78069a7666c34581b6a73f97fa78e0e2f14dbb53bd7964f991a874b6"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\GLM-Z1-9B-0414\\livecodebench-test-GLM-Z1-9B-0414-20251006_213832.json",
+      "sha256": "2e7b0ba4d6b027ded0ad73e42244cf279d3198977d3fbc07fefbc41da4da6eda"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gemini-2.5-pro\\livecodebench-test-gemini-2.5-pro-20251013_130201.json",
+      "sha256": "f9f5739f606296b57c03b7592ca94a84e64f68ab077954b556b1288a09308762"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Llama-3.1-Nemotron-Nano-8B-v1\\livecodebench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251003_140607.json",
+      "sha256": "6733ad5ed22244b7a4f7661a64875bf84e5d5be51f5e451a8e88f33063c380e1"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Intern-S1-mini\\livecodebench-test-Intern-S1-mini-20251003_085101.json",
+      "sha256": "010fa1d7e40425a9b57b1ba0e8bae0e4f1ac80cab3e43ed5cc9d670256ea059c"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gemma-2-9b-it\\livecodebench-test-gemma-2-9b-it-20251002_093236.json",
+      "sha256": "784549bf707eee3fa29747c29d7e3ed1511bf6b004f0858a7cd6d7bb47e4234a"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\kimi-k2-0905\\livecodebench-test-kimi-k2-0905-20251017_155822.json",
+      "sha256": "169e037b6e44a3ee11eda4b14ba0d6bbd4770ae360b79589886c081181fb7201"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\qwen3-235b-a22b-thinking-2507\\livecodebench-test-qwen3-235b-a22b-thinking-2507-20251019_210359.json",
+      "sha256": "41909498a4204fe38cce5470f239304baec45fbf522f1118f13d324287a3f9bf"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Llama-3.1-8B-UltraMedical\\livecodebench-test-Llama-3.1-8B-UltraMedical-20251002_114115.json",
+      "sha256": "a506b7137282677bb4b626a8577ea779320c70d8489155a8feac0d946fc4c566"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\Qwen3-8B\\livecodebench-test-Qwen3-8B-20251002_155958.json",
+      "sha256": "ff871d9818d7ac2cfdf91113bee648534f2908b0dda33da15c3f1c24805258eb"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\qwen3-235b-a22b-thinking\\livecodebench-test-qwen3-235b-a22b-thinking-20251020_125722.json",
+      "sha256": "8a89bec65a75be69002e23a029eae463c9ac0ec548d84b1eec7a577b9b64d082"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\granite-3.3-8b-instruct\\livecodebench-test-granite-3.3-8b-instruct-20251005_062602.json",
+      "sha256": "c3ba80f59c9c9c398fcd86e17d01cd58c182fd84e591d75a8169cda38d37330b"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\DeepSeek-R1-0528-Qwen3-8B\\livecodebench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_220338.json",
+      "sha256": "4c87329c0fadc89d0e22a3097b2c695a8606c0b92fb5e813addc46028fbe3afc"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gpt-5-chat\\livecodebench-test-gpt-5-chat-20251013_114327.json",
+      "sha256": "aac478e3c420345f45635bfb5599f062e4fe640ff79235285abf83979000b663"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\intern-s1\\livecodebench-test-intern-s1-20251018_082944.json",
+      "sha256": "ef17a53dc31d1868ff924ac0ad5f15c07929b544abde32e484a60397786cd518"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\gpt-5\\livecodebench-test-gpt-5-20251013_115531.json",
+      "sha256": "68871a481043a8d129daaf300edc68b94f95df87ba676814c42bbc6bc2f81ad6"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\NVIDIA-Nemotron-Nano-9B-v2\\livecodebench-test-NVIDIA-Nemotron-Nano-9B-v2-20251011_220427.json",
+      "sha256": "447dd4a0e467eec271b53e4b484eb7fd662f7f2e9d7fc9e0f9b21e12aa22538e"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\deepseek-r1-0528\\livecodebench-test-deepseek-r1-0528-20251018_090719.json",
+      "sha256": "f567a73f190bb07f6845262c565da5959010abe921a56c55cd1b35cf4b2dcc73"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\deepseek-v3-0324\\livecodebench-test-deepseek-v3-0324-20251017_111427.json",
+      "sha256": "3a56a0caf016a4b2b44ef67dbdc47b67bf2fecde9a5ae7ccf5378ba591e172d0"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\intern-s1-new\\livecodebench-test-intern-s1-new-20251104_084334.json",
+      "sha256": "fe73e4e9f642bee1427b2fd562f1246a21a716867f10bd14efaf231845a0b0e2"
+    },
+    {
+      "path": "data\\raw\\livecodebench\\test\\glm-4.6\\livecodebench-test-glm-4.6-20251017_214543.json",
+      "sha256": "07c723e15843d85e73b2bce3d3763b35384cec268e35596fc4b826d5ae3e9529"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\qwen3-235b-a22b-2507\\simpleqa-test-qwen3-235b-a22b-2507-20251024_172056.json",
+      "sha256": "a95e6216f1c787353d71667fb2e7c7c8ac5397f0f0c0ad1d983a0444506282c2"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\deepseek-v3.1-terminus\\simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json",
+      "sha256": "a8bfc086627ae4b4dc1c07db8e6c040be2bd6167ad435b8177c2c6ce8b1c9f10"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\gemini-2.5-flash\\simpleqa-test-gemini-2.5-flash-20251024_101744.json",
+      "sha256": "648d4e0b18bb1b9e4e4d7be58d3ecdb232976a247649984bae41a7dedd96ea81"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\claude-sonnet-4\\simpleqa-test-claude-sonnet-4-20251025_100028.json",
+      "sha256": "551f4c7f654d2caf1281d525b04c7e4bdae9f5d155ab3110660b616f9cc82cf9"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\openrouter\\simpleqa-test-openrouter-20251125_114028.json",
+      "sha256": "6f11a293bb0c95422e227be3ea70f35d06dff23a8048381d288da78cd2edb275"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\gemini-2.5-pro\\simpleqa-test-gemini-2.5-pro-20251025_160328.json",
+      "sha256": "efc5b201dce8e7e552d1a64202eafda5c50fe3f8f35897f840acf58fa987d926"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\kimi-k2-0905\\simpleqa-test-kimi-k2-0905-20251025_103053.json",
+      "sha256": "e0ec9537df91168c8487b94c0d062f499d169dc4c4e90e5c1789f36de13d8ca1"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\qwen3-235b-a22b-thinking-2507\\simpleqa-test-qwen3-235b-a22b-thinking-2507-20251025_112400.json",
+      "sha256": "e49959715d24c122b486650bbbca1f909de64346c0da711712c68a5278076289"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\gpt-5-chat\\simpleqa-test-gpt-5-chat-20251025_100915.json",
+      "sha256": "50edde21c08fb716b4d423a3ebfb34d63c165586c8c29512d88dd05669429ee8"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\intern-s1\\simpleqa-test-intern-s1-20251026_163639.json",
+      "sha256": "35be4c9f002826c49f9e9ef8ea8fe75061baf14ac5f7faffe8a35b818268b831"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\gpt-5\\simpleqa-test-gpt-5-20251025_131712.json",
+      "sha256": "dd7ce81675db4167bbfba89c65107ae3dbe2251fc1060ec4ef9b7ed70b01086f"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\deepseek-r1-0528\\simpleqa-test-deepseek-r1-0528-20251025_045315.json",
+      "sha256": "caba2cc8be684f3e328ff5d0d9c4dad2f0b6c8e8b5f3fac8af1d9069e39a77f4"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\deepseek-v3-0324\\simpleqa-test-deepseek-v3-0324-20251022_134405.json",
+      "sha256": "280a766dad454601ea06aa74befaf6ec56cba9c9d5b1abdcbccbfc88258882ec"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\intern-s1-new\\simpleqa-test-intern-s1-new-20251105_064937.json",
+      "sha256": "f0132cdeb4b6058453e6d92a150795e4e6d17ea7447cc3609b5be654e5d77b48"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\test\\glm-4.6\\simpleqa-test-glm-4.6-20251109_190405.json",
+      "sha256": "d616002a908fd8c74c943f982b648cfa860863fd64dae20067843a288f639e16"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\qwen3-235b-a22b-no-thinking\\simpleqa-subset_500-qwen3-235b-a22b-no-thinking-20251018_120010.json",
+      "sha256": "df5b435a7e6a2c713427126c59ec189de1e0b1ff8e423280c9fff55fb442b8a3"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\qwen3-235b-a22b-2507\\simpleqa-subset_500-qwen3-235b-a22b-2507-20251013_030134.json",
+      "sha256": "ee79dca28226f24fcbb958932acb9e035c505763f9a6af78b52417e8fcb97dbd"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\gemini-2.5-flash\\simpleqa-subset_500-gemini-2.5-flash-20251013_025937.json",
+      "sha256": "456b0243b4cb0dd28cf0da8daed75e90c2d0871e55692aae65040d6c4d3f0443"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\claude-sonnet-4\\simpleqa-subset_500-claude-sonnet-4-20251013_030052.json",
+      "sha256": "33989b115d8f450c463a13a5cc0f98c25c25efba59bc7e9f84dfc1ed4b73e278"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\openrouter\\simpleqa-subset_500-openrouter-20251020_153354.json",
+      "sha256": "ae91530ffd7072a55b622c52e2f3c52ddbb836e6ad8a36c4399354345d17d84d"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\gemini-2.5-pro\\simpleqa-subset_500-gemini-2.5-pro-20251013_030014.json",
+      "sha256": "099ad91b834cddcde541074d62a0ce38d9e0dc54a2209bd7d54d5cb10be0f8c7"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\kimi-k2-0905\\simpleqa-subset_500-kimi-k2-0905-20251017_163002.json",
+      "sha256": "7735d5a4eb090a7df470ef2d2281eed1dac1fdfe52014eac3d51fe0c183af795"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\qwen3-235b-a22b-thinking-2507\\simpleqa-subset_500-qwen3-235b-a22b-thinking-2507-20251019_220254.json",
+      "sha256": "39a3cf09191ac5caf292fbb43428e4d65634cbe50b81dd0925330608c77fc822"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\qwen3-235b-a22b-thinking\\simpleqa-subset_500-qwen3-235b-a22b-thinking-20251020_203856.json",
+      "sha256": "6ddfff456a40cf3b2e7d1329ff89fbd5669e84e501ee2effdf2c112cf9ef1a8b"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\gpt-5-chat\\simpleqa-subset_500-gpt-5-chat-20251023_034753.json",
+      "sha256": "dbe2f53ca8e0258f0ebbf93e30cf56289c1c3bb383bb9c6a31eed722ee21dd00"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\intern-s1\\simpleqa-subset_500-intern-s1-20251018_130612.json",
+      "sha256": "d806a6462f62604a5011fba2dc2905fe76660fe443ce72d639be74c1af2714a4"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\gpt-5\\simpleqa-subset_500-gpt-5-20251013_030352.json",
+      "sha256": "905a26081a8e161adae85073a254ef68689a2383fb92c7575ffd36f323be19d8"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\deepseek-r1-0528\\simpleqa-subset_500-deepseek-r1-0528-20251018_124243.json",
+      "sha256": "8ecdcfbb99e2aaad41d455e3eca86acd609e655c19a20e99784404afb99a079e"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\deepseek-v3-0324\\simpleqa-subset_500-deepseek-v3-0324-20251017_131104.json",
+      "sha256": "1118ccfc4795bc313efd1804b556f905d8e54ef8705d9b7115c4210b9e1edd46"
+    },
+    {
+      "path": "data\\raw\\simpleqa\\subset_500\\glm-4.6\\simpleqa-subset_500-glm-4.6-20251017_222834.json",
+      "sha256": "9d50de05b8ab4606335c83d2eb37e29a4d97d7a473bdcf981c8a3e4dde4f7e28"
+    }
+  ],
+  "selection": "Only SimpleQA and LiveCodeBench regular JSON files; full archive retained because no individual release files exist."
+}
