@@ -1,0 +1,76 @@
+{
+  "audit_kind": "non-training methodological audit",
+  "date_utc": "2026-12-07T03:12:45.233351+00:00",
+  "pool": [
+    "deepseek-v3.1-terminus",
+    "deepseek-r1-0528",
+    "gpt-5"
+  ],
+  "inputs": [
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-v3.1-terminus",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-v3.1-terminus/simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json",
+      "sha256": "a8bfc086627ae4b4dc1c07db8e6c040be2bd6167ad435b8177c2c6ce8b1c9f10",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-r1-0528",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-r1-0528/simpleqa-test-deepseek-r1-0528-20251025_045315.json",
+      "sha256": "caba2cc8be684f3e328ff5d0d9c4dad2f0b6c8e8b5f3fac8af1d9069e39a77f4",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json",
+      "sha256": "dd7ce81675db4167bbfba89c65107ae3dbe2251fc1060ec4ef9b7ed70b01086f",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-v3.1-terminus",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-v3.1-terminus/livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json",
+      "sha256": "3534dc6067877475b751e94bf0f097c244e3449de1e795b2f267366ac3213424",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-r1-0528",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-r1-0528/livecodebench-test-deepseek-r1-0528-20251018_090719.json",
+      "sha256": "f567a73f190bb07f6845262c565da5959010abe921a56c55cd1b35cf4b2dcc73",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "gpt-5",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gpt-5/livecodebench-test-gpt-5-20251013_115531.json",
+      "sha256": "68871a481043a8d129daaf300edc68b94f95df87ba676814c42bbc6bc2f81ad6",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    }
+  ],
+  "protected_scope": "All historical results, checkpoints from previous manifest, raw evaluations, processed data, local upstream, code and configurations",
+  "allowed_test_scope": "Test labels/raw benchmark records only: construction/provenance and aggregate label, pattern and cost-definition audits. No classifier test predictions parsed; no test examples saved.",
+  "cost_label_rule": "argmin (recorded cost, fixed tier index) among score=1; unresolved stays -1; no repricing",
+  "new_model_selection": false,
+  "registry_change": false
+}

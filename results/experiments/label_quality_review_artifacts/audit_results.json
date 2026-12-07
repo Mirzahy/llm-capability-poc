@@ -1,0 +1,2333 @@
+{
+  "checks": {
+    "simpleqa": {
+      "available_union_questions": 4326,
+      "selected_common_questions": 4326,
+      "complete_questions": 4326,
+      "excluded_missing_or_ambiguous": 0,
+      "selected_missing_evaluations": 0,
+      "selected_missing_scores": 0,
+      "selected_invalid_costs": 0,
+      "selected_zero_costs": 9,
+      "selected_duplicate_question_rows": 0,
+      "selected_duplicate_indices": 0,
+      "selected_contradictory_duplicates": 0,
+      "simpleqa_score_vs_saved_grader_letter_mismatches": 0,
+      "construction_checks": {
+        "saved_duplicate_qids": 0,
+        "source_only_complete_qids": 0,
+        "saved_not_complete_qids": 0,
+        "missing_split_ids": 0,
+        "extra_split_ids": 0,
+        "indices_with_multiple_requests": 0,
+        "label_mismatches": 0,
+        "score_vector_mismatches": 0,
+        "cost_vector_mismatches": 0,
+        "index_vector_mismatches": 0,
+        "qid_text_mismatches": 0,
+        "source_text_mismatches": 0,
+        "partition_mismatches": 0,
+        "group_mismatches": 0,
+        "cross_partition_group_overlap": 0,
+        "cross_partition_casefold_text_overlap": 0,
+        "saved_near_pairs_split_across_partitions": 0
+      },
+      "saved_near_duplicate_pairs_checked": 87,
+      "raw_duplicate_by_model": {
+        "deepseek-v3.1-terminus": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        },
+        "deepseek-r1-0528": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        },
+        "gpt-5": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        }
+      }
+    },
+    "livecodebench": {
+      "available_union_questions": 1055,
+      "selected_common_questions": 1055,
+      "complete_questions": 1055,
+      "excluded_missing_or_ambiguous": 0,
+      "selected_missing_evaluations": 0,
+      "selected_missing_scores": 0,
+      "selected_invalid_costs": 0,
+      "selected_zero_costs": 0,
+      "selected_duplicate_question_rows": 0,
+      "selected_duplicate_indices": 0,
+      "selected_contradictory_duplicates": 0,
+      "simpleqa_score_vs_saved_grader_letter_mismatches": 0,
+      "construction_checks": {
+        "saved_duplicate_qids": 0,
+        "source_only_complete_qids": 0,
+        "saved_not_complete_qids": 0,
+        "missing_split_ids": 0,
+        "extra_split_ids": 0,
+        "indices_with_multiple_requests": 0,
+        "label_mismatches": 0,
+        "score_vector_mismatches": 0,
+        "cost_vector_mismatches": 0,
+        "index_vector_mismatches": 0,
+        "qid_text_mismatches": 0,
+        "source_text_mismatches": 0,
+        "partition_mismatches": 0,
+        "group_mismatches": 0,
+        "cross_partition_group_overlap": 0,
+        "cross_partition_casefold_text_overlap": 0,
+        "saved_near_pairs_split_across_partitions": 0
+      },
+      "saved_near_duplicate_pairs_checked": 1,
+      "raw_duplicate_by_model": {
+        "deepseek-v3.1-terminus": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        },
+        "deepseek-r1-0528": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        },
+        "gpt-5": {
+          "duplicate_question_rows": 0,
+          "contradictory_duplicates": 0
+        }
+      }
+    },
+    "cross_dataset_exact_request_hash_overlap": 0,
+    "source_archive_sha256": "b79f8cde1a6f029c2efa663a3a3b6f7748defb22341fe59f328cebef6648c8f1",
+    "pinned_repository_commit": "811df08b1b37646064eeb8cb6acfd498bf99885a",
+    "extracted_raw_files_verified": 68,
+    "existing_seed": 42,
+    "classifier_inference_runs": 0,
+    "training_runs": 0,
+    "test_classifier_evaluations": 0,
+    "scope": "Test labels/raw benchmark records only: construction/provenance and aggregate label, pattern and cost-definition audits. No classifier test predictions parsed; no test examples saved."
+  },
+  "distributions": [
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "available": 4326,
+      "complete": 4326,
+      "excluded": 0,
+      "resolved": 2444,
+      "unresolved": 1882,
+      "easy_n": 1058,
+      "easy_pct_all_complete": 24.45677300046232,
+      "easy_pct_resolved": 43.289689034369886,
+      "medium_n": 461,
+      "medium_pct_all_complete": 10.656495607951918,
+      "medium_pct_resolved": 18.862520458265138,
+      "hard_n": 925,
+      "hard_pct_all_complete": 21.38233934350439,
+      "hard_pct_resolved": 37.84779050736498,
+      "unresolved_n": 1882,
+      "unresolved_pct_all_complete": 43.50439204808137
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "available": 3025,
+      "complete": 3025,
+      "excluded": 0,
+      "resolved": 1710,
+      "unresolved": 1315,
+      "easy_n": 733,
+      "easy_pct_all_complete": 24.231404958677686,
+      "easy_pct_resolved": 42.865497076023395,
+      "medium_n": 322,
+      "medium_pct_all_complete": 10.644628099173554,
+      "medium_pct_resolved": 18.830409356725145,
+      "hard_n": 655,
+      "hard_pct_all_complete": 21.65289256198347,
+      "hard_pct_resolved": 38.30409356725146,
+      "unresolved_n": 1315,
+      "unresolved_pct_all_complete": 43.47107438016529
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "available": 646,
+      "complete": 646,
+      "excluded": 0,
+      "resolved": 368,
+      "unresolved": 278,
+      "easy_n": 153,
+      "easy_pct_all_complete": 23.68421052631579,
+      "easy_pct_resolved": 41.57608695652174,
+      "medium_n": 73,
+      "medium_pct_all_complete": 11.30030959752322,
+      "medium_pct_resolved": 19.83695652173913,
+      "hard_n": 142,
+      "hard_pct_all_complete": 21.981424148606813,
+      "hard_pct_resolved": 38.58695652173913,
+      "unresolved_n": 278,
+      "unresolved_pct_all_complete": 43.03405572755418
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "available": 655,
+      "complete": 655,
+      "excluded": 0,
+      "resolved": 366,
+      "unresolved": 289,
+      "easy_n": 172,
+      "easy_pct_all_complete": 26.259541984732824,
+      "easy_pct_resolved": 46.994535519125684,
+      "medium_n": 66,
+      "medium_pct_all_complete": 10.076335877862595,
+      "medium_pct_resolved": 18.0327868852459,
+      "hard_n": 128,
+      "hard_pct_all_complete": 19.541984732824428,
+      "hard_pct_resolved": 34.97267759562842,
+      "unresolved_n": 289,
+      "unresolved_pct_all_complete": 44.12213740458015
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "available": 1055,
+      "complete": 1055,
+      "excluded": 0,
+      "resolved": 954,
+      "unresolved": 101,
+      "easy_n": 710,
+      "easy_pct_all_complete": 67.29857819905213,
+      "easy_pct_resolved": 74.42348008385744,
+      "medium_n": 154,
+      "medium_pct_all_complete": 14.597156398104266,
+      "medium_pct_resolved": 16.142557651991613,
+      "hard_n": 90,
+      "hard_pct_all_complete": 8.530805687203792,
+      "hard_pct_resolved": 9.433962264150944,
+      "unresolved_n": 101,
+      "unresolved_pct_all_complete": 9.57345971563981
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "available": 737,
+      "complete": 737,
+      "excluded": 0,
+      "resolved": 674,
+      "unresolved": 63,
+      "easy_n": 493,
+      "easy_pct_all_complete": 66.89280868385346,
+      "easy_pct_resolved": 73.1454005934718,
+      "medium_n": 111,
+      "medium_pct_all_complete": 15.061058344640434,
+      "medium_pct_resolved": 16.468842729970326,
+      "hard_n": 70,
+      "hard_pct_all_complete": 9.49796472184532,
+      "hard_pct_resolved": 10.385756676557863,
+      "unresolved_n": 63,
+      "unresolved_pct_all_complete": 8.548168249660787
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "available": 158,
+      "complete": 158,
+      "excluded": 0,
+      "resolved": 141,
+      "unresolved": 17,
+      "easy_n": 113,
+      "easy_pct_all_complete": 71.51898734177215,
+      "easy_pct_resolved": 80.1418439716312,
+      "medium_n": 19,
+      "medium_pct_all_complete": 12.025316455696203,
+      "medium_pct_resolved": 13.47517730496454,
+      "hard_n": 9,
+      "hard_pct_all_complete": 5.69620253164557,
+      "hard_pct_resolved": 6.382978723404255,
+      "unresolved_n": 17,
+      "unresolved_pct_all_complete": 10.759493670886076
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "available": 160,
+      "complete": 160,
+      "excluded": 0,
+      "resolved": 139,
+      "unresolved": 21,
+      "easy_n": 104,
+      "easy_pct_all_complete": 65.0,
+      "easy_pct_resolved": 74.82014388489209,
+      "medium_n": 24,
+      "medium_pct_all_complete": 15.0,
+      "medium_pct_resolved": 17.26618705035971,
+      "hard_n": 11,
+      "hard_pct_all_complete": 6.875,
+      "hard_pct_resolved": 7.913669064748201,
+      "unresolved_n": 21,
+      "unresolved_pct_all_complete": 13.125
+    }
+  ],
+  "patterns": [
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 1882,
+      "pct_complete": 43.50439204808137
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 925,
+      "pct_complete": 21.38233934350439
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 146,
+      "pct_complete": 3.3749422098936663
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 315,
+      "pct_complete": 7.281553398058253
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 113,
+      "pct_complete": 2.6121128062875636
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 233,
+      "pct_complete": 5.386037910309755
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 113,
+      "pct_complete": 2.6121128062875636
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 599,
+      "pct_complete": 13.846509477577438
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 1315,
+      "pct_complete": 43.47107438016529
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 655,
+      "pct_complete": 21.65289256198347
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 111,
+      "pct_complete": 3.669421487603306
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 211,
+      "pct_complete": 6.975206611570248
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 74,
+      "pct_complete": 2.446280991735537
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 162,
+      "pct_complete": 5.355371900826446
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 77,
+      "pct_complete": 2.5454545454545454
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 420,
+      "pct_complete": 13.884297520661157
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 278,
+      "pct_complete": 43.03405572755418
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 142,
+      "pct_complete": 21.981424148606813
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 16,
+      "pct_complete": 2.476780185758514
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 57,
+      "pct_complete": 8.823529411764707
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 22,
+      "pct_complete": 3.4055727554179565
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 31,
+      "pct_complete": 4.798761609907121
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 18,
+      "pct_complete": 2.7863777089783284
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 82,
+      "pct_complete": 12.693498452012383
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 289,
+      "pct_complete": 44.12213740458015
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 128,
+      "pct_complete": 19.541984732824428
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 19,
+      "pct_complete": 2.900763358778626
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 47,
+      "pct_complete": 7.175572519083969
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 17,
+      "pct_complete": 2.595419847328244
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 40,
+      "pct_complete": 6.106870229007634
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 18,
+      "pct_complete": 2.7480916030534353
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 97,
+      "pct_complete": 14.80916030534351
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 101,
+      "pct_complete": 9.57345971563981
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 90,
+      "pct_complete": 8.530805687203792
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 12,
+      "pct_complete": 1.1374407582938388
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 142,
+      "pct_complete": 13.459715639810426
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 2,
+      "pct_complete": 0.1895734597156398
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 17,
+      "pct_complete": 1.6113744075829384
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 28,
+      "pct_complete": 2.654028436018957
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 663,
+      "pct_complete": 62.843601895734594
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 63,
+      "pct_complete": 8.548168249660787
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 70,
+      "pct_complete": 9.49796472184532
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 10,
+      "pct_complete": 1.3568521031207599
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 101,
+      "pct_complete": 13.704206241519675
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 1,
+      "pct_complete": 0.13568521031207598
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 13,
+      "pct_complete": 1.7639077340569878
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 16,
+      "pct_complete": 2.1709633649932156
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 463,
+      "pct_complete": 62.82225237449118
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 17,
+      "pct_complete": 10.759493670886076
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 9,
+      "pct_complete": 5.69620253164557
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 0,
+      "pct_complete": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 19,
+      "pct_complete": 12.025316455696203
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 0,
+      "pct_complete": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 0,
+      "pct_complete": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 6,
+      "pct_complete": 3.7974683544303796
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 107,
+      "pct_complete": 67.72151898734177
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "000",
+      "label": "Unresolved",
+      "nonmonotonic": false,
+      "count": 21,
+      "pct_complete": 13.125
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "001",
+      "label": "Hard",
+      "nonmonotonic": false,
+      "count": 11,
+      "pct_complete": 6.875
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "010",
+      "label": "Medium",
+      "nonmonotonic": true,
+      "count": 2,
+      "pct_complete": 1.25
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "011",
+      "label": "Medium",
+      "nonmonotonic": false,
+      "count": 22,
+      "pct_complete": 13.75
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "100",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 1,
+      "pct_complete": 0.625
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "101",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 4,
+      "pct_complete": 2.5
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "110",
+      "label": "Easy",
+      "nonmonotonic": true,
+      "count": 6,
+      "pct_complete": 3.75
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "pattern_small_medium_strong": "111",
+      "label": "Easy",
+      "nonmonotonic": false,
+      "count": 93,
+      "pct_complete": 58.125
+    }
+  ],
+  "cost_comparison": [
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "complete_n": 4326,
+      "resolved_n": 2444,
+      "disagreements": 3,
+      "pct_resolved": 0.12274959083469722,
+      "pct_complete": 0.06934812760055478,
+      "nonmonotonic_n": 605,
+      "nonmonotonic_pct_complete": 13.985205732778548,
+      "actual_cost_order_violations": 76,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "complete_n": 3025,
+      "resolved_n": 1710,
+      "disagreements": 3,
+      "pct_resolved": 0.17543859649122806,
+      "pct_complete": 0.09917355371900827,
+      "nonmonotonic_n": 424,
+      "nonmonotonic_pct_complete": 14.016528925619834,
+      "actual_cost_order_violations": 51,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "complete_n": 646,
+      "resolved_n": 368,
+      "disagreements": 0,
+      "pct_resolved": 0.0,
+      "pct_complete": 0.0,
+      "nonmonotonic_n": 87,
+      "nonmonotonic_pct_complete": 13.467492260061919,
+      "actual_cost_order_violations": 10,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "complete_n": 655,
+      "resolved_n": 366,
+      "disagreements": 0,
+      "pct_resolved": 0.0,
+      "pct_complete": 0.0,
+      "nonmonotonic_n": 94,
+      "nonmonotonic_pct_complete": 14.351145038167939,
+      "actual_cost_order_violations": 15,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "complete_n": 1055,
+      "resolved_n": 954,
+      "disagreements": 51,
+      "pct_resolved": 5.345911949685535,
+      "pct_complete": 4.834123222748815,
+      "nonmonotonic_n": 59,
+      "nonmonotonic_pct_complete": 5.592417061611374,
+      "actual_cost_order_violations": 384,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "complete_n": 737,
+      "resolved_n": 674,
+      "disagreements": 30,
+      "pct_resolved": 4.451038575667655,
+      "pct_complete": 4.07055630936228,
+      "nonmonotonic_n": 40,
+      "nonmonotonic_pct_complete": 5.4274084124830395,
+      "actual_cost_order_violations": 261,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "complete_n": 158,
+      "resolved_n": 141,
+      "disagreements": 11,
+      "pct_resolved": 7.801418439716312,
+      "pct_complete": 6.962025316455696,
+      "nonmonotonic_n": 6,
+      "nonmonotonic_pct_complete": 3.7974683544303796,
+      "actual_cost_order_violations": 65,
+      "minimum_success_cost_ties": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "complete_n": 160,
+      "resolved_n": 139,
+      "disagreements": 10,
+      "pct_resolved": 7.194244604316546,
+      "pct_complete": 6.25,
+      "nonmonotonic_n": 13,
+      "nonmonotonic_pct_complete": 8.125,
+      "actual_cost_order_violations": 58,
+      "minimum_success_cost_ties": 0
+    }
+  ],
+  "cost_disagreement_directions": [
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "all",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 3,
+      "pct_resolved": 0.12274959083469722
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 3,
+      "pct_resolved": 0.17543859649122806
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "validation",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "test",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "all",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 51,
+      "pct_resolved": 5.345911949685535
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 30,
+      "pct_resolved": 4.451038575667655
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 11,
+      "pct_resolved": 7.801418439716312
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Medium",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "fixed_tier": "Easy",
+      "cheapest_successful_tier": "Hard",
+      "count": 0,
+      "pct_resolved": 0.0
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "test",
+      "fixed_tier": "Medium",
+      "cheapest_successful_tier": "Hard",
+      "count": 10,
+      "pct_resolved": 7.194244604316546
+    }
+  ],
+  "token_cost_metadata": [
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-v3.1-terminus",
+      "requests": 4326,
+      "cost_min_usd": 1.602e-05,
+      "cost_mean_usd": 0.0001857435182616736,
+      "cost_max_usd": 0.00176421,
+      "prompt_tokens_min": 9,
+      "prompt_tokens_mean": 26.351826167360148,
+      "prompt_tokens_max": 108,
+      "completion_tokens_min": 5,
+      "completion_tokens_mean": 178.62852519648635,
+      "completion_tokens_max": 1758,
+      "medium_config_fallback_formula_matches": null
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-r1-0528",
+      "requests": 4326,
+      "cost_min_usd": 0.00024635,
+      "cost_mean_usd": 0.0014305109570041609,
+      "cost_max_usd": 0.0269282,
+      "prompt_tokens_min": 8,
+      "prompt_tokens_mean": 25.351826167360148,
+      "prompt_tokens_max": 107,
+      "completion_tokens_min": 109,
+      "completion_tokens_mean": 659.4581599630143,
+      "completion_tokens_max": 12518,
+      "medium_config_fallback_formula_matches": 4326
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "requests": 4326,
+      "cost_min_usd": 0.0,
+      "cost_mean_usd": 0.013233496012482663,
+      "cost_max_usd": 0.11969,
+      "prompt_tokens_min": 0,
+      "prompt_tokens_mean": 29.30374479889043,
+      "prompt_tokens_max": 106,
+      "completion_tokens_min": -38,
+      "completion_tokens_mean": 1319.663430420712,
+      "completion_tokens_max": 11963,
+      "medium_config_fallback_formula_matches": null
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-v3.1-terminus",
+      "requests": 1055,
+      "cost_min_usd": 9.456e-05,
+      "cost_mean_usd": 0.0011249379052132701,
+      "cost_max_usd": 0.01033903,
+      "prompt_tokens_min": 228,
+      "prompt_tokens_mean": 565.0113744075829,
+      "prompt_tokens_max": 1585,
+      "completion_tokens_min": 17,
+      "completion_tokens_mean": 972.3848341232227,
+      "completion_tokens_max": 10072,
+      "medium_config_fallback_formula_matches": null
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-r1-0528",
+      "requests": 1055,
+      "cost_min_usd": 0.00123215,
+      "cost_mean_usd": 0.028872312369668245,
+      "cost_max_usd": 0.0699975,
+      "prompt_tokens_min": 227,
+      "prompt_tokens_mean": 564.0113744075829,
+      "prompt_tokens_max": 1584,
+      "completion_tokens_min": 501,
+      "completion_tokens_mean": 13297.817061611375,
+      "completion_tokens_max": 32490,
+      "medium_config_fallback_formula_matches": 1055
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "gpt-5",
+      "requests": 1055,
+      "cost_min_usd": 0.001466,
+      "cost_mean_usd": 0.05205347109004739,
+      "cost_max_usd": 0.601845,
+      "prompt_tokens_min": 230,
+      "prompt_tokens_mean": 569.0710900473933,
+      "prompt_tokens_max": 1647,
+      "completion_tokens_min": 108,
+      "completion_tokens_mean": 5134.211374407583,
+      "completion_tokens_max": 60078,
+      "medium_config_fallback_formula_matches": null
+    }
+  ],
+  "verified_selected_pool_training_statistics": [
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-v3.1-terminus",
+      "training_requests": 3025,
+      "training_success_pct": 24.231404958677686,
+      "training_mean_recorded_usd": 0.00018509795041322314
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-r1-0528",
+      "training_requests": 3025,
+      "training_success_pct": 27.07438016528926,
+      "training_mean_recorded_usd": 0.001451980165289256
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "training_requests": 3025,
+      "training_success_pct": 47.86776859504132,
+      "training_mean_recorded_usd": 0.013298597107438017
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-v3.1-terminus",
+      "training_requests": 737,
+      "training_success_pct": 66.89280868385346,
+      "training_mean_recorded_usd": 0.0011471101763907733
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-r1-0528",
+      "training_requests": 737,
+      "training_success_pct": 80.05427408412483,
+      "training_mean_recorded_usd": 0.029403392469470827
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "gpt-5",
+      "training_requests": 737,
+      "training_success_pct": 87.78833107191316,
+      "training_mean_recorded_usd": 0.0527190420624152
+    }
+  ],
+  "selected_raw_sources": [
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-v3.1-terminus",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-v3.1-terminus/simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json",
+      "sha256": "a8bfc086627ae4b4dc1c07db8e6c040be2bd6167ad435b8177c2c6ce8b1c9f10",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "deepseek-r1-0528",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-r1-0528/simpleqa-test-deepseek-r1-0528-20251025_045315.json",
+      "sha256": "caba2cc8be684f3e328ff5d0d9c4dad2f0b6c8e8b5f3fac8af1d9069e39a77f4",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json",
+      "sha256": "dd7ce81675db4167bbfba89c65107ae3dbe2251fc1060ec4ef9b7ed70b01086f",
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-v3.1-terminus",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-v3.1-terminus/livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json",
+      "sha256": "3534dc6067877475b751e94bf0f097c244e3449de1e795b2f267366ac3213424",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "deepseek-r1-0528",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-r1-0528/livecodebench-test-deepseek-r1-0528-20251018_090719.json",
+      "sha256": "f567a73f190bb07f6845262c565da5959010abe921a56c55cd1b35cf4b2dcc73",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    },
+    {
+      "dataset": "livecodebench",
+      "model": "gpt-5",
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gpt-5/livecodebench-test-gpt-5-20251013_115531.json",
+      "sha256": "68871a481043a8d129daaf300edc68b94f95df87ba676814c42bbc6bc2f81ad6",
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "upstream_split": "test",
+      "demo": false
+    }
+  ],
+  "raw_run_metadata": [
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/claude-sonnet-4/livecodebench-test-claude-sonnet-4-20251013_031811.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "claude-sonnet-4",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "c5193b098dc71e5172ee0aacbf235e50ce7c3ba480cabc4222bed2d5960a1958"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/cogito-v1-preview-llama-8B/livecodebench-test-cogito-v1-preview-llama-8B-20251004_062214.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "23e38b8f7394ae651ff3fd01df7deff50333f27a0c0649ea540c547d22acb0cd"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/DeepHermes-3-Llama-3-8B-Preview/livecodebench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_093708.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "115bd61d7c2e51ae7e2dd7337779d9f2483fe7f7486563262ae80e73d68f7abc"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-r1-0528/livecodebench-test-deepseek-r1-0528-20251018_090719.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "deepseek-r1-0528",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "f567a73f190bb07f6845262c565da5959010abe921a56c55cd1b35cf4b2dcc73"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/DeepSeek-R1-0528-Qwen3-8B/livecodebench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_220338.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "4c87329c0fadc89d0e22a3097b2c695a8606c0b92fb5e813addc46028fbe3afc"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/DeepSeek-R1-Distill-Qwen-7B/livecodebench-test-DeepSeek-R1-Distill-Qwen-7B-20251003_123505.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "16258ad20a290c56453c63b562454103623924175d6a6a08ff4cc9c85a776814"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-v3-0324/livecodebench-test-deepseek-v3-0324-20251017_111427.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "deepseek-v3-0324",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "3a56a0caf016a4b2b44ef67dbdc47b67bf2fecde9a5ae7ccf5378ba591e172d0"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/deepseek-v3.1-terminus/livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "deepseek-v3.1-terminus",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "3534dc6067877475b751e94bf0f097c244e3449de1e795b2f267366ac3213424"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Fin-R1/livecodebench-test-Fin-R1-20251002_085319.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Fin-R1",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "f3e92c9c0de2e74a44679cd775dad4444b08620415ab6b6dc5e283b59e15060e"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gemini-2.5-flash/livecodebench-test-gemini-2.5-flash-20251013_003249.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gemini-2.5-flash",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "902afe4bfa74465f524c21ea69b81a18015694929d59703f1647582db9089b36"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gemini-2.5-pro/livecodebench-test-gemini-2.5-pro-20251013_130201.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gemini-2.5-pro",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "f9f5739f606296b57c03b7592ca94a84e64f68ab077954b556b1288a09308762"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gemma-2-9b-it/livecodebench-test-gemma-2-9b-it-20251002_093236.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gemma-2-9b-it",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "784549bf707eee3fa29747c29d7e3ed1511bf6b004f0858a7cd6d7bb47e4234a"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/glm-4-9b-chat/livecodebench-test-glm-4-9b-chat-20251004_031845.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "glm-4-9b-chat",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "a7cfa872f6aff59ca9c980ddb83414b9c91a1c4f687365ddf6c2e39351935df9"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/glm-4.6/livecodebench-test-glm-4.6-20251017_214543.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "glm-4.6",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "07c723e15843d85e73b2bce3d3763b35384cec268e35596fc4b826d5ae3e9529"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/GLM-Z1-9B-0414/livecodebench-test-GLM-Z1-9B-0414-20251006_213832.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "2e7b0ba4d6b027ded0ad73e42244cf279d3198977d3fbc07fefbc41da4da6eda"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gpt-4.1/livecodebench-test-gpt-4.1-20251013_210140.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gpt-4.1",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "2ffca516f5540e5bd7bf948bbf2d08897717c4ed4db882009e862603e39fbef7"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gpt-5/livecodebench-test-gpt-5-20251013_115531.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gpt-5",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "68871a481043a8d129daaf300edc68b94f95df87ba676814c42bbc6bc2f81ad6"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/gpt-5-chat/livecodebench-test-gpt-5-chat-20251013_114327.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "gpt-5-chat",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "aac478e3c420345f45635bfb5599f062e4fe640ff79235285abf83979000b663"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/granite-3.3-8b-instruct/livecodebench-test-granite-3.3-8b-instruct-20251005_062602.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "c3ba80f59c9c9c398fcd86e17d01cd58c182fd84e591d75a8169cda38d37330b"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/intern-s1/livecodebench-test-intern-s1-20251018_082944.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "intern-s1",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "ef17a53dc31d1868ff924ac0ad5f15c07929b544abde32e484a60397786cd518"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Intern-S1-mini/livecodebench-test-Intern-S1-mini-20251003_085101.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Intern-S1-mini",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "010fa1d7e40425a9b57b1ba0e8bae0e4f1ac80cab3e43ed5cc9d670256ea059c"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/intern-s1-new/livecodebench-test-intern-s1-new-20251104_084334.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "intern-s1-new",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "fe73e4e9f642bee1427b2fd562f1246a21a716867f10bd14efaf231845a0b0e2"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/internlm3-8b-instruct/livecodebench-test-internlm3-8b-instruct-20251006_141255.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "internlm3-8b-instruct",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "fbc3ed8758588529e647fb4021491a45c226258058d27cd9c1bd721288795e8e"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/kimi-k2-0905/livecodebench-test-kimi-k2-0905-20251017_155822.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "kimi-k2-0905",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "169e037b6e44a3ee11eda4b14ba0d6bbd4770ae360b79589886c081181fb7201"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Llama-3.1-8B-Instruct/livecodebench-test-Llama-3.1-8B-Instruct-20251002_125048.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "272f21b0e688a7323518193836e17dc9835b4395586f71ab1847c3ae96d3b327"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Llama-3.1-8B-UltraMedical/livecodebench-test-Llama-3.1-8B-UltraMedical-20251002_114115.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "a506b7137282677bb4b626a8577ea779320c70d8489155a8feac0d946fc4c566"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Llama-3.1-Nemotron-Nano-8B-v1/livecodebench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251003_140607.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "6733ad5ed22244b7a4f7661a64875bf84e5d5be51f5e451a8e88f33063c380e1"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/MiMo-7B-RL-0530/livecodebench-test-MiMo-7B-RL-0530-20251008_165948.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "4f744aa56912c1cb3fc34f021002c6de1c589d57640b65ccf368f6e858a9a5c5"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/MiniCPM4.1-8B/livecodebench-test-MiniCPM4.1-8B-20251007_154649.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "MiniCPM4.1-8B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "bf8f1a71c0c86c79782bda28bbff5f8ad872e031a596ef882d3bda58ff7e52ef"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/NVIDIA-Nemotron-Nano-9B-v2/livecodebench-test-NVIDIA-Nemotron-Nano-9B-v2-20251011_220427.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "447dd4a0e467eec271b53e4b484eb7fd662f7f2e9d7fc9e0f9b21e12aa22538e"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/openrouter/livecodebench-test-openrouter-20251125_121727.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "openrouter",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "d712a4bd78069a7666c34581b6a73f97fa78e0e2f14dbb53bd7964f991a874b6"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/OpenThinker3-7B/livecodebench-test-OpenThinker3-7B-20251009_090318.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "OpenThinker3-7B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "cf011cc1e88484deafde6b1af03dd5d30dfb9d22675708a86789f43324c0d729"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Qwen2.5-Coder-7B-Instruct/livecodebench-test-Qwen2.5-Coder-7B-Instruct-20251012_041011.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "afa0b2d70d3daa419bd27a1868402f4ce51d0e3285ed1a4d406f5e3bde520409"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/qwen3-235b-a22b-2507/livecodebench-test-qwen3-235b-a22b-2507-20251013_105352.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-2507",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "28133496f3b6032ea949c816e6ea2d1a797f198c3e5c9ca9ee328b20b6819e48"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/qwen3-235b-a22b-no-thinking/livecodebench-test-qwen3-235b-a22b-no-thinking-20251018_101900.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-no-thinking",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "5d63a51561f4db20ab2317365a4378177f552a761fa3fa29b930c0a63487a3b2"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/qwen3-235b-a22b-thinking/livecodebench-test-qwen3-235b-a22b-thinking-20251020_125722.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-thinking",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "8a89bec65a75be69002e23a029eae463c9ac0ec548d84b1eec7a577b9b64d082"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/qwen3-235b-a22b-thinking-2507/livecodebench-test-qwen3-235b-a22b-thinking-2507-20251019_210359.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-thinking-2507",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": "5b6020ea195c260d426803fb6db244b44c74fcc25c4892c5e74cb1400707915a",
+      "sha256": "41909498a4204fe38cce5470f239304baec45fbf522f1118f13d324287a3f9bf"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/livecodebench/test/Qwen3-8B/livecodebench-test-Qwen3-8B-20251002_155958.json",
+      "dataset": "livecodebench",
+      "upstream_split": "test",
+      "model": "Qwen3-8B",
+      "demo": false,
+      "records": 1055,
+      "fingerprint": null,
+      "sha256": "ff871d9818d7ac2cfdf91113bee648534f2908b0dda33da15c3f1c24805258eb"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/claude-sonnet-4/simpleqa-subset_500-claude-sonnet-4-20251013_030052.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "claude-sonnet-4",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "33989b115d8f450c463a13a5cc0f98c25c25efba59bc7e9f84dfc1ed4b73e278"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/deepseek-r1-0528/simpleqa-subset_500-deepseek-r1-0528-20251018_124243.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "deepseek-r1-0528",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "8ecdcfbb99e2aaad41d455e3eca86acd609e655c19a20e99784404afb99a079e"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/deepseek-v3-0324/simpleqa-subset_500-deepseek-v3-0324-20251017_131104.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "deepseek-v3-0324",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "1118ccfc4795bc313efd1804b556f905d8e54ef8705d9b7115c4210b9e1edd46"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/gemini-2.5-flash/simpleqa-subset_500-gemini-2.5-flash-20251013_025937.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "gemini-2.5-flash",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "456b0243b4cb0dd28cf0da8daed75e90c2d0871e55692aae65040d6c4d3f0443"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/gemini-2.5-pro/simpleqa-subset_500-gemini-2.5-pro-20251013_030014.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "gemini-2.5-pro",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "099ad91b834cddcde541074d62a0ce38d9e0dc54a2209bd7d54d5cb10be0f8c7"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/glm-4.6/simpleqa-subset_500-glm-4.6-20251017_222834.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "glm-4.6",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "9d50de05b8ab4606335c83d2eb37e29a4d97d7a473bdcf981c8a3e4dde4f7e28"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/gpt-5/simpleqa-subset_500-gpt-5-20251013_030352.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "gpt-5",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "905a26081a8e161adae85073a254ef68689a2383fb92c7575ffd36f323be19d8"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/gpt-5-chat/simpleqa-subset_500-gpt-5-chat-20251023_034753.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "gpt-5-chat",
+      "demo": true,
+      "records": 50,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "dbe2f53ca8e0258f0ebbf93e30cf56289c1c3bb383bb9c6a31eed722ee21dd00"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/intern-s1/simpleqa-subset_500-intern-s1-20251018_130612.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "intern-s1",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "d806a6462f62604a5011fba2dc2905fe76660fe443ce72d639be74c1af2714a4"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/kimi-k2-0905/simpleqa-subset_500-kimi-k2-0905-20251017_163002.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "kimi-k2-0905",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "7735d5a4eb090a7df470ef2d2281eed1dac1fdfe52014eac3d51fe0c183af795"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/openrouter/simpleqa-subset_500-openrouter-20251020_153354.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "openrouter",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "ae91530ffd7072a55b622c52e2f3c52ddbb836e6ad8a36c4399354345d17d84d"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/qwen3-235b-a22b-2507/simpleqa-subset_500-qwen3-235b-a22b-2507-20251013_030134.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "qwen3-235b-a22b-2507",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "ee79dca28226f24fcbb958932acb9e035c505763f9a6af78b52417e8fcb97dbd"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/qwen3-235b-a22b-no-thinking/simpleqa-subset_500-qwen3-235b-a22b-no-thinking-20251018_120010.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "qwen3-235b-a22b-no-thinking",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "df5b435a7e6a2c713427126c59ec189de1e0b1ff8e423280c9fff55fb442b8a3"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/qwen3-235b-a22b-thinking/simpleqa-subset_500-qwen3-235b-a22b-thinking-20251020_203856.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "qwen3-235b-a22b-thinking",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "6ddfff456a40cf3b2e7d1329ff89fbd5669e84e501ee2effdf2c112cf9ef1a8b"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/subset_500/qwen3-235b-a22b-thinking-2507/simpleqa-subset_500-qwen3-235b-a22b-thinking-2507-20251019_220254.json",
+      "dataset": "simpleqa",
+      "upstream_split": "subset_500",
+      "model": "qwen3-235b-a22b-thinking-2507",
+      "demo": false,
+      "records": 500,
+      "fingerprint": "15ea217a239c60adb839a21585da7d54fdc6b25163b8f1ed3893fe71b3412a4c",
+      "sha256": "39a3cf09191ac5caf292fbb43428e4d65634cbe50b81dd0925330608c77fc822"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/claude-sonnet-4/simpleqa-test-claude-sonnet-4-20251025_100028.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "claude-sonnet-4",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "551f4c7f654d2caf1281d525b04c7e4bdae9f5d155ab3110660b616f9cc82cf9"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-r1-0528/simpleqa-test-deepseek-r1-0528-20251025_045315.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "deepseek-r1-0528",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "caba2cc8be684f3e328ff5d0d9c4dad2f0b6c8e8b5f3fac8af1d9069e39a77f4"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-v3-0324/simpleqa-test-deepseek-v3-0324-20251022_134405.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "deepseek-v3-0324",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "280a766dad454601ea06aa74befaf6ec56cba9c9d5b1abdcbccbfc88258882ec"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/deepseek-v3.1-terminus/simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "deepseek-v3.1-terminus",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "a8bfc086627ae4b4dc1c07db8e6c040be2bd6167ad435b8177c2c6ce8b1c9f10"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gemini-2.5-flash/simpleqa-test-gemini-2.5-flash-20251024_101744.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "gemini-2.5-flash",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "648d4e0b18bb1b9e4e4d7be58d3ecdb232976a247649984bae41a7dedd96ea81"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gemini-2.5-pro/simpleqa-test-gemini-2.5-pro-20251025_160328.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "gemini-2.5-pro",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "efc5b201dce8e7e552d1a64202eafda5c50fe3f8f35897f840acf58fa987d926"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/glm-4.6/simpleqa-test-glm-4.6-20251109_190405.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "glm-4.6",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "d616002a908fd8c74c943f982b648cfa860863fd64dae20067843a288f639e16"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "gpt-5",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "dd7ce81675db4167bbfba89c65107ae3dbe2251fc1060ec4ef9b7ed70b01086f"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gpt-5-chat/simpleqa-test-gpt-5-chat-20251025_100915.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "gpt-5-chat",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "50edde21c08fb716b4d423a3ebfb34d63c165586c8c29512d88dd05669429ee8"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/intern-s1/simpleqa-test-intern-s1-20251026_163639.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "intern-s1",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "35be4c9f002826c49f9e9ef8ea8fe75061baf14ac5f7faffe8a35b818268b831"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/intern-s1-new/simpleqa-test-intern-s1-new-20251105_064937.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "intern-s1-new",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "f0132cdeb4b6058453e6d92a150795e4e6d17ea7447cc3609b5be654e5d77b48"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/kimi-k2-0905/simpleqa-test-kimi-k2-0905-20251025_103053.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "kimi-k2-0905",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "e0ec9537df91168c8487b94c0d062f499d169dc4c4e90e5c1789f36de13d8ca1"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/openrouter/simpleqa-test-openrouter-20251125_114028.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "openrouter",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "6f11a293bb0c95422e227be3ea70f35d06dff23a8048381d288da78cd2edb275"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/qwen3-235b-a22b-2507/simpleqa-test-qwen3-235b-a22b-2507-20251024_172056.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-2507",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "a95e6216f1c787353d71667fb2e7c7c8ac5397f0f0c0ad1d983a0444506282c2"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/qwen3-235b-a22b-thinking-2507/simpleqa-test-qwen3-235b-a22b-thinking-2507-20251025_112400.json",
+      "dataset": "simpleqa",
+      "upstream_split": "test",
+      "model": "qwen3-235b-a22b-thinking-2507",
+      "demo": false,
+      "records": 4326,
+      "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+      "sha256": "e49959715d24c122b486650bbbca1f909de64346c0da711712c68a5278076289"
+    }
+  ],
+  "representative_training_validation_examples": [
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "00515e16f20aac134b19fcc37913bc8cc71765de9eee760238ad9ef19a7d0a61",
+      "kind": "nonmonotonic",
+      "request_excerpt": "From which university in the District of Columbia did New York State Representative Andrew Garbarino earn a Bachelor of Arts degree in History and Classical Humanities?",
+      "scores": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "costs": [
+        4.318e-05,
+        0.00115815,
+        0.00399375
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "00bd1678f9ac30cb7ad826036b47d5362246330e9315fbf01917d0bbbabbeec6",
+      "kind": "nonmonotonic",
+      "request_excerpt": "What soccer team was the first to be sponsored by the brand New Balance in England?",
+      "scores": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "costs": [
+        0.00024867,
+        0.0017472,
+        0.00931875
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "00d84c39ed2baa3bb7d447e7a8764cd8a1750331942d54ae941b985fc453595c",
+      "kind": "nonmonotonic",
+      "request_excerpt": "What surname of a mathematician is engraved on the Eiffel Tower at location NW06?",
+      "scores": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "costs": [
+        6.294e-05,
+        0.00129405,
+        0.02315875
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "0b4b8512ab34d4d5488ef393b4f1afeeae3a89154d19804ade7bef7b664a0a9c",
+      "kind": "cost_disagreement",
+      "request_excerpt": "How many hours, minutes, and seconds in the solar day on Mars are equivalent to 24 hours on Earth?",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00091929,
+        0.026524649999999997,
+        0.02386625
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "486b3a5f0b694cb1ff00c6ed4941f20e01e9a5c408b1b6e4ae8e70e70de1c2b1",
+      "kind": "cost_disagreement",
+      "request_excerpt": "How many balls did Ishan Kishan play in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00016699,
+        0.012159050000000001,
+        0.00973875
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "simpleqa",
+      "partition": "train",
+      "qid": "ea3d7667078a7a31ea6aa20f351e97a0aa20f062447090d1074354fc2025d134",
+      "kind": "cost_disagreement",
+      "request_excerpt": "How many balls did Hardik Pandya play in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00024199,
+        0.0086481,
+        0.00845875
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "qid": "002952a9fdf26d372d733536dfb2691252359d4ebf9e0885357984a632a6e0e8",
+      "kind": "nonmonotonic",
+      "request_excerpt": "You are given a string s. Consider performing the following operation until s becomes empty:  For every alphabet character from 'a' to 'z', remove the first occurrence of that char",
+      "scores": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "costs": [
+        0.00028077,
+        0.03144675,
+        0.02574
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "validation",
+      "qid": "00c06d4db2c36d289371bd9673275d5647540d298907ee4581e62f4ec442be93",
+      "kind": "cost_disagreement",
+      "request_excerpt": "You are given a string source of size n, a string pattern that is a subsequence of source, and a sorted integer array targetIndices that contains distinct numbers in the range [0, ",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00051606,
+        0.061056099999999995,
+        0.030448
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "qid": "024bf695660c5db0a8e608485eb926dff1f9649d69ee0576535dd65c90161b2c",
+      "kind": "nonmonotonic",
+      "request_excerpt": "For a positive integer k, the Pyramid Sequence of size k is a sequence of length (2k-1) where the terms of the sequence have the values 1,2,\\ldots,k-1,k,k-1,\\ldots,2,1 in this orde",
+      "scores": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "costs": [
+        0.00197762,
+        0.04860439999999999,
+        0.048648
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "qid": "0743ae8849c0cb2bb44f5d68de6467e96c4ccc646a91d619e123eb0c618310bf",
+      "kind": "cost_disagreement",
+      "request_excerpt": "You are given two strings s and pattern. A string x is called almost equal to y if you can change at most one character in x to make it identical to y. Return the smallest starting",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00028257,
+        0.067877,
+        0.061422
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "qid": "0d169db0c20714df784afdd0ae5fcf2cb2455ef7d820aedb28473dfc73e2deb8",
+      "kind": "cost_disagreement",
+      "request_excerpt": "Given an array of integers nums and an integer k, return the number of subarrays of nums where the bitwise AND of the elements of the subarray equals k.   Example 1:  Input: nums =",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costs": [
+        0.00027578,
+        0.062183999999999996,
+        0.031139
+      ],
+      "fixed_tier": "Medium",
+      "cheapest_successful": "Hard"
+    },
+    {
+      "dataset": "livecodebench",
+      "partition": "train",
+      "qid": "11d6cd5202493b797fbafdb2f25f9f13e90430e55f32e8f1efedae14cad2c573",
+      "kind": "nonmonotonic",
+      "request_excerpt": "There is a grid with H rows and W columns.\r Let (i,j) denote the cell at the i-th row from the top and the j-th column from the left. There are N horizontal bars numbered from 1 to",
+      "scores": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "costs": [
+        0.0008181,
+        0.06811485,
+        0.107935
+      ],
+      "fixed_tier": "Easy",
+      "cheapest_successful": "Easy"
+    }
+  ],
+  "source_metadata_anomalies": [
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "validation",
+      "label": "Unresolved",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": false,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 1
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "test",
+      "label": "Easy",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": false,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 1
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "train",
+      "label": "Unresolved",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": true,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 3
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "train",
+      "label": "Easy",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": false,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 1
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "train",
+      "label": "Unresolved",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": false,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 1
+    },
+    {
+      "dataset": "simpleqa",
+      "model": "gpt-5",
+      "partition": "test",
+      "label": "Unresolved",
+      "observed_score": 0.0,
+      "zero_cost": true,
+      "negative_tokens": true,
+      "empty_output": true,
+      "failure_marker": false,
+      "count": 2
+    }
+  ]
+}

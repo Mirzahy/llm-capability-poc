@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "dataset": "livecodebench",
+  "method": "length",
+  "source": "preserved source code + saved per-method metadata; no configuration changed",
+  "split_identifiers": "evidence/data/processed/livecodebench_splits.json",
+  "metadata": "evidence/models/livecodebench/length_metadata.json",
+  "selection_metric": "validation macro F1",
+  "test_partition_used_for_selection": false,
+  "features": "log1p(character count, whitespace word count, newline count, nonalphanumeric nonwhitespace count)",
+  "scaler": "StandardScaler fitted on training",
+  "classifier": "LogisticRegression, max_iter=2000, random_state=42",
+  "selected_C": 0.1,
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "trials": [
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.2951251646903821,
+      "fit_seconds": 0.15964920000010352
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.2951251646903821,
+      "fit_seconds": 0.18476899999996022
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.2951251646903821,
+      "fit_seconds": 0.18690700000001925
+    }
+  ]
+}

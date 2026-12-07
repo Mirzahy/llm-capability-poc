@@ -1,0 +1,12 @@
+id,nondominated,dominators,constant_dominators
+livecodebench__EXP000_logistic,False,livecodebench__EXP000_distilbert;livecodebench__majority;livecodebench__always_small,livecodebench__always_small
+livecodebench__EXP000_svm,True,,
+livecodebench__EXP000_distilbert,True,,
+livecodebench__fixed_denominator_seed_7,False,livecodebench__always_medium,livecodebench__always_medium
+livecodebench__fixed_denominator_seed_21,True,,
+livecodebench__fixed_denominator_seed_42,True,,
+livecodebench__fixed_denominator_seed_123,True,,
+livecodebench__majority,True,,
+livecodebench__always_small,True,,
+livecodebench__always_medium,True,,
+livecodebench__always_strong,True,,

@@ -1,0 +1,13 @@
+{
+  "policy": "prefix",
+  "partition": "validation",
+  "requests": 158,
+  "single_request_n": 100,
+  "single_request_median_ms": 18.76509999965492,
+  "single_request_p95_ms": 22.215294999023172,
+  "batch_amortized_ms": 17.79745126581866,
+  "process_peak_rss_mib": 1848.10546875,
+  "gpu_peak_allocated_mib": 388.54736328125,
+  "gpu_peak_reserved_mib": 452.0,
+  "protocol": "new validation measurement; batch4; warmup4; 5 full passes and first100 singles; tokenization, transfer and CUDA synchronization included; prediction FP32 as baseline"
+}

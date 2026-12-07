@@ -1,0 +1,30 @@
+{
+  "id": "livecodebench__fixed_denominator_seed_21",
+  "dataset": "livecodebench",
+  "method": "distilbert_fixed_denominator",
+  "complete_n": 160,
+  "cold_load_seconds": 3.607588899998518,
+  "cold_load_scope": "checkpoint/tokenizer deserialize + device transfer; library imports excluded",
+  "full_pass_elapsed_ms": [
+    2622.3251,
+    2627.7509,
+    2638.007,
+    2633.9069,
+    2628.6245
+  ],
+  "batch_amortized_median_ms": 16.428903124999998,
+  "single_request_median_ms": 16.57955,
+  "single_request_p95_ms": 18.82557,
+  "single_requests_n": 100,
+  "rss_baseline_mib": 1021.03515625,
+  "rss_peak_mib": 1041.07421875,
+  "rss_peak_delta_mib": 20.0390625,
+  "gpu_peak_allocated_mib": 356.54736328125,
+  "gpu_peak_reserved_mib": 424.0,
+  "latency_scope": "saved request feature/token transform + forward/predict + argmax/CPU return",
+  "all_repeated_classes_equal": true,
+  "all_single_classes_equal": true,
+  "historical_training_seconds": 59.695353299999624,
+  "training_time_caveat": "historical duration only; differing training/diagnostic instrumentation; never remeasured",
+  "gpu_memory_caveat": "CUDA allocated/reserved on loaded inference model after warmup, not total board usage"
+}

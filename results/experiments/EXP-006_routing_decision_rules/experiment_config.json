@@ -1,0 +1,75 @@
+{
+  "experiment_id": "EXP-006",
+  "date": "2026-12-07",
+  "created_before_calibration_utc": "2026-12-07T02:52:46.392824+00:00",
+  "training_runs": 0,
+  "seeds": [
+    7,
+    21,
+    42,
+    123
+  ],
+  "policies": [
+    "argmax",
+    "margin_005",
+    "cost_lambda_0",
+    "cost_lambda_1",
+    "cost_lambda_5"
+  ],
+  "margin": 0.05,
+  "cost_penalties_probability_per_usd": {
+    "cost_lambda_0": 0.0,
+    "cost_lambda_1": 1.0,
+    "cost_lambda_5": 5.0
+  },
+  "references": {
+    "always_small": 0,
+    "always_medium": 1,
+    "always_strong": 2
+  },
+  "parameter_selection": "none: margin, penalties and shrinkage fixed a priori; report all candidates, no assessment-driven choice",
+  "success_calibration": "separate observed binary success for each LLM; 3 bins defined by frozen argmax; global Laplace(1,1) rate; shrink each bin toward global at strength10; empty bin -> global",
+  "expected_cost": "per-LLM mean recorded cost on calibration only, common across predicted-tier bins; no assessment realized cost available to decide()",
+  "cost_utility": "maximize (q_LLM-q_Small) - lambda*(estimated_cost_LLM-estimated_cost_Small); ties lower estimated cost then lower tier",
+  "margin_rule": "choose lowest fixed tier among those with class probability>=max(class probability)-0.05; tier order is not a guarantee of lowest realized cost",
+  "calibration_ids_sha256": "e598e1d28ef9f2dff92a4d1929523539e24212aefbfc6cbefe874f41fb926f14",
+  "assessment_ids_sha256": "229e0ef017e1c3141e12cba1c30e79e692e1a5eee00f93345fe4d0f08732f20a",
+  "data_sha256": "8e697387b6360e99b5d22278a392e88f36ff375870f5e4e7a0c9d4b56b3059e3",
+  "original_split_ids_sha256": "3dec1322e8f74b598a0a816c903ee011ef809bc7ae0935cc59edb3d52780600a",
+  "split_protocol_sha256": "d2c8462e94027e9629717468dca135ac9426f9322225bacd88695630c173e42a",
+  "subset_counts": [
+    {
+      "subset": "calibration",
+      "total": 77,
+      "resolved": 69,
+      "Easy": 56,
+      "Medium": 9,
+      "Hard": 4,
+      "Unresolved": 8
+    },
+    {
+      "subset": "assessment",
+      "total": 81,
+      "resolved": 72,
+      "Easy": 57,
+      "Medium": 10,
+      "Hard": 5,
+      "Unresolved": 9
+    }
+  ],
+  "source_hashes": {
+    "scripts/run_exp006.py": "7876d5f64fc5c291bb1cb8d4a3bc2adeec8a246d5a5cec14b1681517134e5beb",
+    "scripts/exp006_policies.py": "1cae6f6b75eaab84b142c73adf76b37bc340ad0be70e2a98f14a689ca64fbbeb",
+    "scripts/exp006_reporting.py": "5bf621f03887e0c1e56341b4b9732c3bc6c616afe6e495bff81e5e603e36088b",
+    "tests/test_exp006_policies.py": "03a214e0d2087f940c964565c14f9aabc1ae6ad9b91e6013c20de5eb46e0b186",
+    "scripts/run_exp001.py": "aac6bd39fec694fdb1d71a4e67b38af6af35f05d576173b44d6d4ea6c493a69f",
+    "scripts/run_exp004.py": "ae8c7fa9667e377e34c731b046db2e338c99a1919dbbb0de8c1eb2c9b707045b"
+  },
+  "assessment_protocol": "141 resolved validation classification scope is subdivided; assessment72 resolved/81 routing incl9 unresolved; common fixed IDs for every seed/rule",
+  "inference_overhead": "reuse stored scores for decisions/metrics; new frozen-checkpoint timing on assessment only, batch4 warmup4/5 passes/first81 singles; separate CPU softmax+rule timings",
+  "pareto": "per-seed nondominance in actual total assessment cost and correct-answer count; include all 5 policies plus 3 constant controls; report equivalents and all operating points",
+  "uncertainty": "2000 paired question-bootstrap resamples seed2026 vs same-seed argmax, descriptive only; seed summaries use sample SD ddof1",
+  "limitations": "assessment already influenced original checkpoint selection and earlier hypotheses; only5 Hard assessment/4 calibration; no genuinely untouched confirmatory evaluation",
+  "prohibited": "classifier fitting, weight/configuration/label/dataset changes, test evaluation, assessment-based parameter/seed selection, paid APIs",
+  "git_head": "c2fe5b4f2f436d0b834f27ae6c3a7cd44eb31e88"
+}

@@ -1,0 +1,13 @@
+method,length_band,class,resolved_n_in_band,class_support,precision,recall,f1,predicted_count
+EXP-000_prefix,<=512_total_tokens,Easy,97,81,0.8350515463917526,1.0,0.9101123595505618,97
+EXP-000_prefix,<=512_total_tokens,Medium,97,12,0.0,0.0,0.0,0
+EXP-000_prefix,<=512_total_tokens,Hard,97,4,0.0,0.0,0.0,0
+EXP-002_head_tail,<=512_total_tokens,Easy,97,81,0.8350515463917526,1.0,0.9101123595505618,97
+EXP-002_head_tail,<=512_total_tokens,Medium,97,12,0.0,0.0,0.0,0
+EXP-002_head_tail,<=512_total_tokens,Hard,97,4,0.0,0.0,0.0,0
+EXP-000_prefix,>512_total_tokens,Easy,44,32,0.7272727272727273,1.0,0.8421052631578947,44
+EXP-000_prefix,>512_total_tokens,Medium,44,7,0.0,0.0,0.0,0
+EXP-000_prefix,>512_total_tokens,Hard,44,5,0.0,0.0,0.0,0
+EXP-002_head_tail,>512_total_tokens,Easy,44,32,0.7272727272727273,1.0,0.8421052631578947,44
+EXP-002_head_tail,>512_total_tokens,Medium,44,7,0.0,0.0,0.0,0
+EXP-002_head_tail,>512_total_tokens,Hard,44,5,0.0,0.0,0.0,0

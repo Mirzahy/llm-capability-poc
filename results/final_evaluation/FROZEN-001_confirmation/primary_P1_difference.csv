@@ -1,0 +1,2 @@
+candidate,reference,metric,difference,comparison_status,ci_low,ci_high,valid_replicates,undefined_replicates,sparse_warning
+livecodebench__fixed_denominator_four_seed_mean,livecodebench__EXP000_distilbert,macro_f1,0.053714095067486756,P1 primary,0.004898770097031224,0.10048711394456851,10000,0,False

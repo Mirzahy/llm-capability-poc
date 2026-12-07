@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP-001",
+  "type": "post_run_saved_validation_record_analysis_no_new_inference",
+  "date": "2026-12-07",
+  "initial_manifest_sha256": "8914d72a8eaa3dcb1617d6a9eeccde4b00d663a17ffe76b9ea39f561ad571f44",
+  "main_report_unchanged_sha256": "8906fbc179765aca3a1599f857c3cc80516013a65fe0c42ad1fb66fb55f52774",
+  "source_artifact_sha256": {
+    "comparison_checks.json": "d0dd61779b72d771241131a6b9eaafddc043f20ffbed1a99bd4cff8471583f01",
+    "classification_validation.csv": "9c7b145d0c756b0ebb3c344a2ff4c67772df586faee6c8e9e3c25608608d02a1",
+    "per_class_validation.csv": "28f4073c30f39cbe2630a6e28417b21166a012eda38697a725fb783716013d9c",
+    "routing_validation.csv": "dda82201a4002e7f25a85e0bacd5ff47a274ce51496edc6d24ed2a6312e4c26a",
+    "routing_choices_EXP-000_unweighted_validation.csv": "c9484d72cd32d73a2348c46b8d43f9254b3866e8da40267b1605b551eb5d28ac",
+    "routing_choices_EXP-001_balanced_validation.csv": "37d91a5478297fc01d3907da4c47c9ac7959d952bf99abab066c3fd95eefad17"
+  },
+  "addendum_sha256": "e1e32b7f15ec24d9cd38f516f0f60368b1a1df81f74e4c0a5510559dff093ed0",
+  "report_notes_before_sha256": "ffbea7614a81cc248a33be475edfcaca3435a1011591984e3219219e9d0b6041",
+  "report_notes_after_sha256": "56ee4dfb90693646b36f08e72e07aa9ca9c2374aee0f207adbd1d202d29f247a",
+  "report_notes_original_bytes_preserved_as_prefix": true,
+  "changed_validation_request": "b4020a5b4c0434f5461da83b88d559643c29c51a8d885a4cb43c27656d77863b",
+  "cost_increase_usd": 0.165848,
+  "cost_increase_percent": 17.379194463103165,
+  "new_fits_or_predictions": false
+}

@@ -1,0 +1,5 @@
+partition,scope,requests,over_512_total_tokens,affected_fraction,original_content_tokens_total,retained_content_tokens_total_both_policies,discarded_content_tokens_total_both_policies,mean_per_request_content_coverage,affected_requests_tail_tokens_retained
+train,all_complete_requests,737,221,0.29986431478968795,327014,288883,38131,0.9364478066520286,56355
+train,resolved_actual_classifier_rows,674,190,0.2818991097922849,291208,260549,30659,0.9429818287313595,48450
+validation,all_complete_requests,158,56,0.35443037974683544,71627,62793,8834,0.9285811958772845,14280
+validation,resolved_actual_classifier_rows,141,44,0.3120567375886525,61223,54513,6710,0.9388498779166832,11220

@@ -1,0 +1,11 @@
+dataset,method,selected_C,best_epoch,max_length,validation_macro_f1,training_seconds,configuration
+simpleqa,majority,1,,,0.19577735124760076,0.1237097000000631,configurations/simpleqa_majority.json
+simpleqa,length,0.1,,,0.22433302190387208,0.25023639999994884,configurations/simpleqa_length.json
+simpleqa,logistic,10.0,,,0.3563782210703596,2.8148725000000923,configurations/simpleqa_logistic.json
+simpleqa,svm,1.0,,,0.3643511143511144,0.6633699999999862,configurations/simpleqa_svm.json
+simpleqa,distilbert,,3,128,0.33186813186813185,87.48571519999996,configurations/simpleqa_distilbert.json
+livecodebench,majority,1,,,0.29658792650918636,0.1725291999998717,configurations/livecodebench_majority.json
+livecodebench,length,0.1,,,0.2951251646903821,0.6501048000000083,configurations/livecodebench_length.json
+livecodebench,logistic,10.0,,,0.33109354413702236,4.621813199999906,configurations/livecodebench_logistic.json
+livecodebench,svm,10.0,,,0.4130577025313868,1.9014881000000514,configurations/livecodebench_svm.json
+livecodebench,distilbert,,1,512,0.29658792650918636,64.99392660000012,configurations/livecodebench_distilbert.json

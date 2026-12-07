@@ -1,0 +1,4 @@
+method,class,precision,recall,f1-score,support,predicted_count_resolved
+EXP-005_seed-123_A,Easy,0.8,0.9203539823008849,0.8559670781893004,113.0,130
+EXP-005_seed-123_A,Medium,0.0,0.0,0.0,19.0,1
+EXP-005_seed-123_A,Hard,0.1,0.1111111111111111,0.10526315789473684,9.0,10

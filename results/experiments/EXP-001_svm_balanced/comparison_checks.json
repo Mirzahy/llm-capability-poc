@@ -1,0 +1,16 @@
+{
+  "validation_only": true,
+  "weighted_minus_baseline_macro_f1": 0.0,
+  "paired_question_bootstrap_macro_f1_delta_95_ci": [
+    0.0,
+    0.0
+  ],
+  "prediction_changes_all_validation": 1,
+  "prediction_changes_resolved_validation": 0,
+  "baseline_saved_validation_f1_reproduced": true,
+  "one_fit_only": true,
+  "tfidf_vocabulary_and_idf_unchanged": true,
+  "test_predictions_created": false,
+  "test_metrics_computed": false,
+  "test_routing_evaluated": false
+}

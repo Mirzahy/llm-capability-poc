@@ -1,0 +1,8 @@
+{
+  "seed": 123,
+  "initial_head_A_sha256": "75d5b4de399edfcf6e347b64cc0bf5b64b665ba705958d591ffcc6c0c17060f7",
+  "initial_head_B_sha256": "75d5b4de399edfcf6e347b64cc0bf5b64b665ba705958d591ffcc6c0c17060f7",
+  "matched": true,
+  "same_training_data_order_seed": true,
+  "fresh_initialization_both": true
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "simpleqa",
+    "complete": 655,
+    "resolved": 366,
+    "checks": "IDs, original groups/splits, complete binary outcomes, recorded costs and labels match sealed snapshot"
+  },
+  {
+    "dataset": "livecodebench",
+    "complete": 160,
+    "resolved": 139,
+    "checks": "IDs, original groups/splits, complete binary outcomes, recorded costs and labels match sealed snapshot"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "simpleqa__majority",
+  "dataset": "simpleqa",
+  "method": "majority",
+  "complete_n": 655,
+  "cold_load_seconds": 5.728777800000898,
+  "cold_load_scope": "checkpoint/tokenizer deserialize + device transfer; library imports excluded",
+  "full_pass_elapsed_ms": [
+    10.2123,
+    9.828,
+    9.7973,
+    9.7088,
+    9.7247
+  ],
+  "batch_amortized_median_ms": 0.014957709923664122,
+  "single_request_median_ms": 0.08324999999999999,
+  "single_request_p95_ms": 0.091365,
+  "single_requests_n": 100,
+  "rss_baseline_mib": 167.765625,
+  "rss_peak_mib": 168.0078125,
+  "rss_peak_delta_mib": 0.2421875,
+  "gpu_peak_allocated_mib": null,
+  "gpu_peak_reserved_mib": null,
+  "latency_scope": "saved request feature/token transform + forward/predict + argmax/CPU return",
+  "all_repeated_classes_equal": true,
+  "all_single_classes_equal": true,
+  "historical_training_seconds": 0.1237097000000631,
+  "training_time_caveat": "historical duration only; differing training/diagnostic instrumentation; never remeasured",
+  "gpu_memory_caveat": "not applicable; CPU-only model/control"
+}

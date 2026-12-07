@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch_cuda": "12.8",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.24.0",
+    "tokenizers": "0.23.3"
+  }
+}

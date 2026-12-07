@@ -1,0 +1,19 @@
+{
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+cu128",
+  "torch_cuda_build": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_mib": 4095.5,
+  "nvidia_smi": "name, driver_version, memory.total [MiB], memory.free [MiB]\nNVIDIA GeForce RTX 3050 Laptop GPU, 610.88, 4096 MiB, 3859 MiB\n",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.9.1+cu128",
+    "transformers": "5.24.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "cuda_determinism": "Same seed42 and deterministic algorithms warn_only; some GPU kernels may remain nondeterministic"
+}

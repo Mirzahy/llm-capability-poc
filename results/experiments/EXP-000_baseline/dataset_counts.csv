@@ -1,0 +1,9 @@
+dataset,partition,total,Easy,Medium,Hard,Unresolved,resolved_usable_for_classification,unresolved_excluded_from_classification
+simpleqa,all,4326,1058,461,925,1882,2444,1882
+simpleqa,train,3025,733,322,655,1315,1710,1315
+simpleqa,validation,646,153,73,142,278,368,278
+simpleqa,test,655,172,66,128,289,366,289
+livecodebench,all,1055,710,154,90,101,954,101
+livecodebench,train,737,493,111,70,63,674,63
+livecodebench,validation,158,113,19,9,17,141,17
+livecodebench,test,160,104,24,11,21,139,21

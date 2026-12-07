@@ -1,0 +1,7 @@
+{
+  "prediction_source": "results\\experiments\\EXP-002_distilbert_head_tail\\predictions_EXP-000_prefix_validation.json",
+  "prediction_source_sha256": "e5724d0f796fcb67812bb3617834ee2229b3e1312aa00689ef12079e7bc35b86",
+  "latency_source_sha256": "c17a6f87de2a6b2f2689188b31a16277065151856699225f2266fc840ca6d4fa",
+  "baseline_refitted": false,
+  "baseline_inference_repeated": false
+}

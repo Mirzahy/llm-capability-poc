@@ -1,0 +1,12 @@
+{
+  "candidate": "livecodebench__fixed_denominator_four_seed_mean",
+  "reference": "livecodebench__EXP000_distilbert",
+  "metric": "macro_f1",
+  "difference": 0.053714095067486756,
+  "comparison_status": "P1 primary",
+  "ci_low": 0.004898770097031224,
+  "ci_high": 0.10048711394456851,
+  "valid_replicates": 10000,
+  "undefined_replicates": 0,
+  "sparse_warning": false
+}

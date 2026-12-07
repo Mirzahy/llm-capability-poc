@@ -1,0 +1,9 @@
+{
+  "scope": "SYNTHETIC ARRAYS ONLY; no real requests, trained classifiers or test metrics",
+  "classification_sklearn_equivalence_cases": 4,
+  "routing_hand_checks": "passed",
+  "undefined_ratio_handling": "passed",
+  "cluster_pairing_and_determinism": "passed",
+  "fixed_four_seed_summary": "passed",
+  "frontier_checks": "passed"
+}

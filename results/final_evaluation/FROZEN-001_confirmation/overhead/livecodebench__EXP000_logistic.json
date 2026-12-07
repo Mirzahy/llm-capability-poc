@@ -1,0 +1,30 @@
+{
+  "id": "livecodebench__EXP000_logistic",
+  "dataset": "livecodebench",
+  "method": "logistic",
+  "complete_n": 160,
+  "cold_load_seconds": 2.9205223999997543,
+  "cold_load_scope": "checkpoint/tokenizer deserialize + device transfer; library imports excluded",
+  "full_pass_elapsed_ms": [
+    54.1299,
+    52.5594,
+    52.7862,
+    52.3982,
+    55.2644
+  ],
+  "batch_amortized_median_ms": 0.32991375,
+  "single_request_median_ms": 1.1016,
+  "single_request_p95_ms": 1.499215,
+  "single_requests_n": 100,
+  "rss_baseline_mib": 155.97265625,
+  "rss_peak_mib": 156.53125,
+  "rss_peak_delta_mib": 0.55859375,
+  "gpu_peak_allocated_mib": null,
+  "gpu_peak_reserved_mib": null,
+  "latency_scope": "saved request feature/token transform + forward/predict + argmax/CPU return",
+  "all_repeated_classes_equal": true,
+  "all_single_classes_equal": true,
+  "historical_training_seconds": 4.621813199999906,
+  "training_time_caveat": "historical duration only; differing training/diagnostic instrumentation; never remeasured",
+  "gpu_memory_caveat": "not applicable; CPU-only model/control"
+}

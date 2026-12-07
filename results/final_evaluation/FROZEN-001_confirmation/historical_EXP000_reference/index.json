@@ -1,0 +1,88 @@
+{
+  "references": [
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/results/classification_results.csv",
+      "sha256": "c7eae06e7196cbe04d43eaeca7fa97835d53e99c9a9a44e95c8316a460fe3a86",
+      "status": "HISTORICAL EXP-000; not fresh evaluation inputs"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/results/routing_results.csv",
+      "sha256": "4f2202f7ee7b2a83701a820a3fc468aa4ac1a07cd72a4ba43ed10df95ce7738a",
+      "status": "HISTORICAL EXP-000; not fresh evaluation inputs"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/results/per_class_results.csv",
+      "sha256": "8a3200efb8ebfe3825d0a578bb913f86a4caa9dd4a91a5ec32a32b4a0b707283",
+      "status": "HISTORICAL EXP-000; not fresh evaluation inputs"
+    },
+    {
+      "path": "results/experiments/EXP-000_baseline/evidence/results/predictor_overhead.csv",
+      "sha256": "a01213ff29529755aa77416b2be1a08def6003c19a6689d2650a9504242c1880",
+      "status": "HISTORICAL EXP-000; not fresh evaluation inputs"
+    }
+  ],
+  "classification_reconciliation": [
+    {
+      "id": "simpleqa__EXP000_logistic",
+      "historical_EXP000_macro_f1": 0.3249190423103467,
+      "new_FROZEN001_macro_f1": 0.3249190423103467,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.4016393442622951,
+      "new_FROZEN001_accuracy": 0.4016393442622951,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    },
+    {
+      "id": "simpleqa__EXP000_svm",
+      "historical_EXP000_macro_f1": 0.3211722969804304,
+      "new_FROZEN001_macro_f1": 0.3211722969804304,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.39617486338797814,
+      "new_FROZEN001_accuracy": 0.39617486338797814,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    },
+    {
+      "id": "simpleqa__EXP000_distilbert",
+      "historical_EXP000_macro_f1": 0.3255251005511694,
+      "new_FROZEN001_macro_f1": 0.3255251005511694,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.453551912568306,
+      "new_FROZEN001_accuracy": 0.453551912568306,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    },
+    {
+      "id": "livecodebench__EXP000_logistic",
+      "historical_EXP000_macro_f1": 0.2861111111111111,
+      "new_FROZEN001_macro_f1": 0.2861111111111111,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.7410071942446043,
+      "new_FROZEN001_accuracy": 0.7410071942446043,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    },
+    {
+      "id": "livecodebench__EXP000_svm",
+      "historical_EXP000_macro_f1": 0.3486230329041488,
+      "new_FROZEN001_macro_f1": 0.3486230329041488,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.7410071942446043,
+      "new_FROZEN001_accuracy": 0.7410071942446043,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    },
+    {
+      "id": "livecodebench__EXP000_distilbert",
+      "historical_EXP000_macro_f1": 0.28532235939643347,
+      "new_FROZEN001_macro_f1": 0.28532235939643347,
+      "difference_macro_f1": 0.0,
+      "historical_EXP000_accuracy": 0.7482014388489209,
+      "new_FROZEN001_accuracy": 0.7482014388489209,
+      "difference_accuracy": 0.0,
+      "within_1e_12": true
+    }
+  ],
+  "scope": "Original historical numbers read only after all frozen primary/S1 predictions, metrics and intervals were committed. No historical predictions loaded/reused.",
+  "uncertainty_difference": "Historical question bootstrap and current paired original-group bootstrap are different; no pristine holdout claim."
+}

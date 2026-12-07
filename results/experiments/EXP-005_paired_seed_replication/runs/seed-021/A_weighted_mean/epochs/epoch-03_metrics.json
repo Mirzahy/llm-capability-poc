@@ -1,0 +1,38 @@
+{
+  "epoch": 3,
+  "mean_train_loss": 0.9705298246716606,
+  "validation_accuracy": 0.8014184397163121,
+  "validation_macro_precision": 0.26713947990543735,
+  "validation_macro_recall": 0.3333333333333333,
+  "validation_macro_f1": 0.29658792650918636,
+  "validation_weighted_f1": 0.713073099905065,
+  "validation_balanced_accuracy": 0.3333333333333333,
+  "selected_as_new_best": false,
+  "epoch_seconds": 19.60083189999932,
+  "gpu_peak_allocated_mib_cumulative": 1633.669921875,
+  "gpu_peak_reserved_mib_cumulative": 1758.0,
+  "medium_precision": 0.0,
+  "medium_recall": 0.0,
+  "hard_precision": 0.0,
+  "hard_recall": 0.0,
+  "probability_diagnostics": {
+    "method": "seed_21_A_epoch_3",
+    "resolved_n": 141,
+    "mean_p_Easy": 0.5514644486034251,
+    "mean_p_Medium": 0.2749042202608189,
+    "mean_p_Hard": 0.17363133113575585,
+    "OVR_AUC_Easy": 0.7187104930467763,
+    "OVR_AUC_Medium": 0.6604831751509922,
+    "OVR_AUC_Hard": 0.7752525252525252,
+    "mean_Easy_minus_Medium_logit": 0.7004424304507775,
+    "mean_Easy_minus_Hard_logit": 1.1735241318729224,
+    "min_Easy_minus_Medium_logit": 0.08194421511143446,
+    "min_Easy_minus_Hard_logit": 0.28916309401392937,
+    "NLL": 0.7334892320453961
+  },
+  "validation_prediction_counts": {
+    "Easy": 141,
+    "Medium": 0,
+    "Hard": 0
+  }
+}

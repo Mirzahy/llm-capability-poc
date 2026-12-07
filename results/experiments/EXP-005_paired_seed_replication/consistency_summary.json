@@ -1,0 +1,14 @@
+{
+  "all_four_seeds": {
+    "macro_f1": 4,
+    "medium_recall": 4,
+    "hard_recall": 4,
+    "correct_answer_rate": 4
+  },
+  "new_three_seeds": {
+    "macro_f1": 3,
+    "medium_recall": 3,
+    "hard_recall": 3,
+    "correct_answer_rate": 3
+  }
+}

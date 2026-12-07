@@ -1,0 +1,65 @@
+[
+  {
+    "checkpoint": "EXP-000",
+    "class": "Easy",
+    "lower_95": 0.5752133375474083,
+    "upper_95": 0.7869943109987357,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-000",
+    "class": "Medium",
+    "lower_95": 0.498274374460742,
+    "upper_95": 0.746786022433132,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-000",
+    "class": "Hard",
+    "lower_95": 0.6666666666666666,
+    "upper_95": 0.8931186868686867,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-002",
+    "class": "Easy",
+    "lower_95": 0.5945006321112516,
+    "upper_95": 0.8110145385587862,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-002",
+    "class": "Medium",
+    "lower_95": 0.5043032786885245,
+    "upper_95": 0.7705025884383088,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-002",
+    "class": "Hard",
+    "lower_95": 0.6952861952861953,
+    "upper_95": 0.9318392255892254,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-003",
+    "class": "Easy",
+    "lower_95": 0.6349557522123894,
+    "upper_95": 0.8271333754740834,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-003",
+    "class": "Medium",
+    "lower_95": 0.556072044866264,
+    "upper_95": 0.8045729076790337,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  },
+  {
+    "checkpoint": "EXP-003",
+    "class": "Hard",
+    "lower_95": 0.6944444444444444,
+    "upper_95": 0.9091119528619527,
+    "protocol": "2000 stratified validation bootstrap resamples, seed42; fixed saved checkpoint; no refit"
+  }
+]

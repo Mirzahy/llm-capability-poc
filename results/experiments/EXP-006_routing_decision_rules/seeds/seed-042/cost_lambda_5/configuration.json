@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP-006",
+  "seed": 42,
+  "policy": "cost_lambda_5",
+  "protocol_sha256": "1ed8ea6628d6b568ab7d2d1695bc5ebcee84f76be3d5e4ba62f86e3c4667b013",
+  "parameters_sha256": "b27c2ea0f3b6877a531e3bc6260d0a3533472f842e0a55af398d762e5f8c480a",
+  "frozen_checkpoint": "results/experiments/EXP-004_distilbert_fixed_denominator/models/epoch-02",
+  "new_training_runs": 0
+}

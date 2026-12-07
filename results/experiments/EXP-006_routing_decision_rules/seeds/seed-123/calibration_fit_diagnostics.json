@@ -1,0 +1,13 @@
+{
+  "scope": "in-sample calibration diagnostics, optimistic and not proof of calibration",
+  "per_llm_brier": [
+    0.1935107416828177,
+    0.12065637494782679,
+    0.11072471912565315
+  ],
+  "bin_counts": [
+    57,
+    12,
+    8
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "qid": "07d0df9947b376f96b91e845d73c27ea0c1d2c89967ac02f84a20adf5f01a951",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "13ba7bfe720cdbbb3f75b4daff826b32d53858a9b241ba00b7c5f93957da5aff",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "13bf7c56846b1a8303457c0a1ee2d4ddae1e1f3ef7a40a879d50e7268b046d49",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "13cc01be800b3ecb7772cc7d21207ad42e2108a67fa82927465cf5d4006cf7be",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "201117b47627fefffb5c93e62f210a2d8fed44bf186f54bb80202140100bad24",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "2f594ecaaec1fd1c1ca9861b861c90f13ca8164aafb8aa505c1e683609545979",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "355716693bcc963abdd91de208a4c9ba3d1ce6d2e6ff18ae661d4856944c556b",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "3df179ebbd78d0d16df32db569965fa000595f36807b7918b855a8bcf5a16b8f",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "3f255b5833b6bd1eff6c400aa55602a8a9a2ea68f0c47a6afc2fd73a728a64d5",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "459eb8244f99b26f28540162080b3d854a21fc983b016215959c62ac2d978341",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "49e2227e4b9bd58033541249653b294dc52b8e886b9d0af5cee68c787599a638",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "4a675e9e668c9af67aec3e9a29201f3aa30260d0d974cec071505dccc5b0d69e",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "50f522b939b4ff942d352c100fe54f88171910e1bc8ba86ce3dd7bf462cbcd9f",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "52b1a78c1a7648bc373f4d4a0a17ffe9f4a50c0d5cac50223baa90cd2b112eed",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "52f8d9e803a1abb8646195bb70e499daee62a72c00b37e8e84ffa4f94cb1fa67",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "56c44fe8b44a10d2b6c8bfb2a805763a1dfb2d9b541cdb656bc79988699c784a",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "59e6c2bacf5cb5c4d605f97741c56908c3922ad7fe6be7d452d6aae0da280bc7",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "5f6318d3f1cc842ba6fc79a346f7bdc69ad607da88e3d315a35fadad190ea866",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "667645b91d15c10ac57f474b263731d98f7d936463cbf45da279a8174e8a4f08",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "6992d8a2747acb4ef0e7c255ee59ae85bb083236bd1e0815101f1e36a71411dd",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "6ded3042671b7fe4af169fe39282040a172e1933ea08146add2ece46586fdc6a",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "76b8db91441b2581d21e97a0be37252522f7232d619bf726eb7954a741887495",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "7738f899754f9590b8591bd1b7e9bb64ba30b1e716711b9409a28b8f7884bd74",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "77e3716774dfb1604830e8cc6d61f49c5c3c7bbcdd663e36d4a4a614117081cd",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "79dd8bcb3c54544dcf5241787e2ce917693ca5493c91046b11055f15fc0f1d80",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "81b4400d608bd6172daf743d52b7ff4232e908b41fca210359fcc325924f1833",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "8232a87bde6fba5f66ca8a76fb27b7f4b92daf4e17e41ec6aeb96155df2b6bac",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "83a77a055d2a40ced4db59b2f45bb7c7ebb3bfc5cf0918549382cfedc32e92ac",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "85078c1fe30801148b98ba3fca0095ac13ee1058075949edb5cd1e5d10f60164",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "8eeb16f82903713cebc3d66ce54253bedef8097fd69747aee4a1d805899d4f7b",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "a4555920334fe25bbb3215ef3a03dd56bc3aa8872680948c4812137fc2ad790d",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "ad789af37541ca14042c5eabe309f62a9049f74df87a8b2783cd2cd121aaeb5c",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "aede8e374cfef57518792cf4f936f8b58dd4f981c0dad1ae44c046f21b0da70a",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "b356e0d8d849462f25001cc315167b8b4922f938018827bb4d25ceee995ad17f",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "b4020a5b4c0434f5461da83b88d559643c29c51a8d885a4cb43c27656d77863b",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "b40dd6c880e510504bbee130f87245229a8e80c199c777aa5195c56a2f0df642",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "b95f75bdc87eda96fcf339ff1277e70a53f8c2559f604e8d076c578fdaf5e00d",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "bb9a1f7663c7c8186a34143064516acee96edc5c71892152cc53b36fce241091",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "bbd9fd09a4bdfbbb944b72bb9a7f3b1cb863139817dfe9c02c2c2114ccdef554",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "ca321b05ec7b03c790035b88b4aadbc58c3247d0452733b133b4e7f04b50580f",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "ce56860e4c8e18b3e66a210bc94163cabd916937c9fd6a909264eb723d3f9a2d",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "d697ef78b19f5f98a009faeea32e1ef8fa09816775f2ef8a9ea4eb13bcd550dc",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "d933352439f6331615805eca2808825528b4a6ceaa143b6bc084bf913f7d0bd9",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "d96a77bb5f086b3f79609ec321565e14bd2992f0af47e161012404a2a59d567d",
+    "reference_label": 1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "e05d113bf552701a4f09098cc64b3a028b41c0783a0b7251ac91c89f26634fa9",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "e25693cbfacfd98616e5b93ac360ac664dc49e0f13c5a291848248f37e79595e",
+    "reference_label": 2,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "e60e39b4905802add8fa8c6f376f6083d8d4025a9b1248f97a1f87af858b53c3",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  },
+  {
+    "qid": "e6a289b588c52382fcaa23f8d9c249a2c43f25c17824407e063f7f303da7dfcf",
+    "reference_label": -1,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "e846553a8d2d5ba824df6c86cca2666a3f8d95716253d1fcfb225d5e7e18c98d",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 1
+  },
+  {
+    "qid": "eba0ae1576c2ee76fdd2fcc8e2c2289a1c43eabe101d515c7307b1b0e60ec660",
+    "reference_label": 0,
+    "baseline_prediction": 0,
+    "weighted_prediction": 2
+  }
+]

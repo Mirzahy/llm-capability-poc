@@ -1,0 +1,41 @@
+{"utc": "2026-12-07T03:50:58.679813+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__EXP000_logistic"}
+{"utc": "2026-12-07T03:51:02.863681+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__EXP000_logistic"}
+{"utc": "2026-12-07T03:51:02.863820+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__EXP000_svm"}
+{"utc": "2026-12-07T03:51:06.688126+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__EXP000_svm"}
+{"utc": "2026-12-07T03:51:06.688262+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__EXP000_distilbert"}
+{"utc": "2026-12-07T03:51:32.562249+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__EXP000_distilbert"}
+{"utc": "2026-12-07T03:51:32.562406+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__EXP000_logistic"}
+{"utc": "2026-12-07T03:51:36.843536+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__EXP000_logistic"}
+{"utc": "2026-12-07T03:51:36.843672+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__EXP000_svm"}
+{"utc": "2026-12-07T03:51:40.976152+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__EXP000_svm"}
+{"utc": "2026-12-07T03:51:40.976271+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__EXP000_distilbert"}
+{"utc": "2026-12-07T03:52:06.586149+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__EXP000_distilbert"}
+{"utc": "2026-12-07T03:52:06.586271+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__fixed_denominator_seed_7"}
+{"utc": "2026-12-07T03:52:31.588119+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__fixed_denominator_seed_7"}
+{"utc": "2026-12-07T03:52:31.588236+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__fixed_denominator_seed_21"}
+{"utc": "2026-12-07T03:52:56.444961+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__fixed_denominator_seed_21"}
+{"utc": "2026-12-07T03:52:56.445077+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__fixed_denominator_seed_42"}
+{"utc": "2026-12-07T03:53:21.360121+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__fixed_denominator_seed_42"}
+{"utc": "2026-12-07T03:53:21.360243+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__fixed_denominator_seed_123"}
+{"utc": "2026-12-07T03:53:46.077866+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__fixed_denominator_seed_123"}
+{"utc": "2026-12-07T03:53:46.078027+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__majority"}
+{"utc": "2026-12-07T03:53:52.829442+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__majority"}
+{"utc": "2026-12-07T03:53:52.829595+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__always_small"}
+{"utc": "2026-12-07T03:53:53.393825+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__always_small"}
+{"utc": "2026-12-07T03:53:53.393952+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__always_medium"}
+{"utc": "2026-12-07T03:53:53.901558+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__always_medium"}
+{"utc": "2026-12-07T03:53:53.901678+00:00", "stage": "Starting frozen prediction worker", "id": "simpleqa__always_strong"}
+{"utc": "2026-12-07T03:53:54.402224+00:00", "stage": "Committed frozen prediction vector", "id": "simpleqa__always_strong"}
+{"utc": "2026-12-07T03:53:54.402336+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__majority"}
+{"utc": "2026-12-07T03:53:58.514411+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__majority"}
+{"utc": "2026-12-07T03:53:58.514521+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__always_small"}
+{"utc": "2026-12-07T03:53:59.011287+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__always_small"}
+{"utc": "2026-12-07T03:53:59.011454+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__always_medium"}
+{"utc": "2026-12-07T03:53:59.497025+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__always_medium"}
+{"utc": "2026-12-07T03:53:59.497132+00:00", "stage": "Starting frozen prediction worker", "id": "livecodebench__always_strong"}
+{"utc": "2026-12-07T03:53:59.978235+00:00", "stage": "Committed frozen prediction vector", "id": "livecodebench__always_strong"}
+{"utc": "2026-12-07T03:54:00.566733+00:00", "stage": "All eighteen prediction vectors locked; beginning sealed scoring"}
+{"utc": "2026-12-07T03:55:03.264393+00:00", "stage": "Primary metrics and uncertainty committed", "id": "simpleqa"}
+{"utc": "2026-12-07T03:56:31.852822+00:00", "stage": "Primary metrics and uncertainty committed", "id": "livecodebench"}
+{"utc": "2026-12-07T03:57:34.700403+00:00", "stage": "Primary and S1 outputs/uncertainty committed; reading historical reference index"}
+{"utc": "2026-12-07T03:58:16.941177+00:00", "stage": "FROZEN-001 completed; no subsequent experiment authorized"}

@@ -1,0 +1,23 @@
+{
+  "epoch": 2,
+  "mean_train_loss": 1.0216681516382116,
+  "validation_accuracy": 0.8014184397163121,
+  "validation_macro_precision": 0.26713947990543735,
+  "validation_macro_recall": 0.3333333333333333,
+  "validation_macro_f1": 0.29658792650918636,
+  "validation_weighted_f1": 0.713073099905065,
+  "validation_balanced_accuracy": 0.3333333333333333,
+  "selected_as_new_best": false,
+  "epoch_seconds": 19.45970650000072,
+  "gpu_peak_allocated_mib_cumulative": 1635.794921875,
+  "gpu_peak_reserved_mib_cumulative": 1766.0,
+  "medium_precision": 0.0,
+  "medium_recall": 0.0,
+  "hard_precision": 0.0,
+  "hard_recall": 0.0,
+  "validation_prediction_counts": {
+    "Easy": 141,
+    "Medium": 0,
+    "Hard": 0
+  }
+}

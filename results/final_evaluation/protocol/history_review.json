@@ -1,0 +1,47 @@
+[
+  [
+    "EXP-000",
+    "Original fitted TF-IDF classifiers, DistilBERT, majority/length controls; original test metrics already exposed.",
+    "Original LR/SVM/DistilBERT promoted exactly as trained; saved majority descriptive control; length retained historically only."
+  ],
+  [
+    "EXP-001",
+    "Balanced Linear SVM on LiveCodeBench; validation-only controlled class-weight experiment.",
+    "Preserved methodological evidence; excluded from final candidate matrix."
+  ],
+  [
+    "EXP-002",
+    "Head-and-tail truncation DistilBERT; validation-only.",
+    "Preserved; excluded. No head-and-tail preprocessing transfer."
+  ],
+  [
+    "EXP-003",
+    "Weighted-mean cross-entropy DistilBERT; validation-only; seed42 Easy collapse.",
+    "Preserved; approach A and its replication not final candidates."
+  ],
+  [
+    "DistilBERT diagnosis",
+    "Frozen validation probability/logit diagnosis; no training.",
+    "Preserved evidence; no new decision rule."
+  ],
+  [
+    "EXP-004",
+    "Fixed example-count denominator weighted CE; seed42 checkpoint selected on validation.",
+    "Selected epoch2 reused as one of four fixed-denominator candidates."
+  ],
+  [
+    "EXP-005",
+    "Three additional paired seeds plus reused seed42; validation-only.",
+    "All four B checkpoints retained. A replicas preserved, not promoted."
+  ],
+  [
+    "EXP-006",
+    "Exploratory validation calibration/assessment routing rules with prior checkpoint-selection dependence.",
+    "Rules not promoted. Original argmax only; no threshold refitting."
+  ],
+  [
+    "STEP 8",
+    "All5381 labels verified; nonmonotonic patterns, nine empty/zero-cost GPT-5 records and five negative-token metadata defects.",
+    "Primary fixed tier; as-recorded costs and prospective S1; eligibility/test-history disclosures."
+  ]
+]

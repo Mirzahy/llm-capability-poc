@@ -1,0 +1,7 @@
+{
+  "stored_probability_source": "results/experiments/EXP-005_paired_seed_replication/runs/seed-007/B_fixed_denominator/selected_all158_logits_probabilities_validation.csv",
+  "stored_probability_sha256": "545a794228a55acf8969ab58d879fb389537b13538ef4b9d9d78c3f030e8db72",
+  "frozen_checkpoint": "results/experiments/EXP-005_paired_seed_replication/runs/seed-007/B_fixed_denominator/models/epoch-03",
+  "weights_sha256": "588b98e8320cf56b4e05ff81440c65ac76ecd71f9a1df76a87714806d71deac5",
+  "original_selection": "checkpoint selected using all141 resolved validation requests before this study; assessment is not independent of this earlier selection"
+}

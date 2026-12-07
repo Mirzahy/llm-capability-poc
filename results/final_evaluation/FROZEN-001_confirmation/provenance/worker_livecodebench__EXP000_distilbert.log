@@ -1,0 +1,3 @@
+W1207 04:51:48.640000 16076 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:   8%|7         | 8/104 [00:00<00:01, 74.65it/s]Loading weights: 100%|##########| 104/104 [00:00<00:00, 541.33it/s]
+Committed frozen prediction vector: livecodebench__EXP000_distilbert (160 requests); no scores inspected.

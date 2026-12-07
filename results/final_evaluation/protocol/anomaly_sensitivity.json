@@ -1,0 +1,68 @@
+{
+  "definition": "Frozen audit-identified SimpleQA GPT-5 empty-output + zero-recorded-cost observations; all stored failures",
+  "source": {
+    "dataset": "simpleqa",
+    "model": "gpt-5",
+    "path": "results/experiments/EXP-000_baseline/evidence/data/raw/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json",
+    "sha256": "dd7ce81675db4167bbfba89c65107ae3dbe2251fc1060ec4ef9b7ed70b01086f",
+    "records": 4326,
+    "fingerprint": "a4073cf4befb2d617498fdde3c12d3606765961f5e4d51604633a27046331bb8",
+    "upstream_split": "test",
+    "demo": false
+  },
+  "all_dataset_affected_ids": [
+    {
+      "qid": "038df367c3c4101207bab8271f1bb337a9a6a505a2db4bf7151e6d2700f2810e",
+      "partition": "validation",
+      "negative_completion_tokens": false
+    },
+    {
+      "qid": "35348ef4038a3b34e01e35663041394475269277cc44073996ebf5c6cb80e25e",
+      "partition": "test",
+      "negative_completion_tokens": false
+    },
+    {
+      "qid": "52e592479126b6adc8b35e2106bbc9e9bbf3228945e862e1ca7b3133e8ad3294",
+      "partition": "train",
+      "negative_completion_tokens": true
+    },
+    {
+      "qid": "5bb634e79aa4268bf72af222222e43b402bc6d00d0a5b23263e3da52bb87370e",
+      "partition": "train",
+      "negative_completion_tokens": false
+    },
+    {
+      "qid": "6ccb7b5e1d0b3d4e3ed744d733bece3dc2ecd6325e70954469fb6c7688902db8",
+      "partition": "train",
+      "negative_completion_tokens": false
+    },
+    {
+      "qid": "746f5318f4d1a843d35c246656ddf46be3e0bc51a6a97186ea470f89cfeca5f4",
+      "partition": "train",
+      "negative_completion_tokens": true
+    },
+    {
+      "qid": "869ed7b248b9a86dbcc193307db5167e2f16d7f0c453f90a596cb83be18c1907",
+      "partition": "test",
+      "negative_completion_tokens": true
+    },
+    {
+      "qid": "ee139d89f2592fd1e503b39a1d59437232d4eb639e1a60b706ceaabb2dba2877",
+      "partition": "test",
+      "negative_completion_tokens": true
+    },
+    {
+      "qid": "fc751cf52b373f5050b62b332ca1a3675d886016b6fa177e51cbaedf1456f9c3",
+      "partition": "train",
+      "negative_completion_tokens": true
+    }
+  ],
+  "test_exclusion_ids": [
+    "35348ef4038a3b34e01e35663041394475269277cc44073996ebf5c6cb80e25e",
+    "869ed7b248b9a86dbcc193307db5167e2f16d7f0c453f90a596cb83be18c1907",
+    "ee139d89f2592fd1e503b39a1d59437232d4eb639e1a60b706ceaabb2dba2877"
+  ],
+  "sensitivity": "SimpleQA only; remove whole affected test requests from every model/control, reuse primary predictions, never retrain or alter saved source records",
+  "expected_complete_after_exclusion": 652,
+  "expected_resolved_after_exclusion": 365
+}

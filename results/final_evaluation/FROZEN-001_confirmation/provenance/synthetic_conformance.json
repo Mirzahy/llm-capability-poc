@@ -1,0 +1,16 @@
+{
+  "sealed_fixture_checks": {
+    "scope": "SYNTHETIC ARRAYS ONLY; no real requests, trained classifiers or test metrics",
+    "classification_sklearn_equivalence_cases": 4,
+    "routing_hand_checks": "passed",
+    "undefined_ratio_handling": "passed",
+    "cluster_pairing_and_determinism": "passed",
+    "fixed_four_seed_summary": "passed",
+    "frontier_checks": "passed"
+  },
+  "mechanical_wrapper_checks": "passed",
+  "source": "synthetic arrays only; no dataset/prediction/model loaded",
+  "constant_classification_reporting": "all constants included as descriptive sanity controls; fixed before inference",
+  "all_seed_mean_arithmetic": "matches explicit fixture mean",
+  "candidate_and_control_count": 18
+}

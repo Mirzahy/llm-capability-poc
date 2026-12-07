@@ -1,0 +1,8 @@
+id,nondominated,dominators,constant_dominators
+simpleqa__EXP000_logistic,False,simpleqa__EXP000_distilbert,
+simpleqa__EXP000_svm,False,simpleqa__EXP000_distilbert,
+simpleqa__EXP000_distilbert,True,,
+simpleqa__majority,True,,
+simpleqa__always_small,True,,
+simpleqa__always_medium,True,,
+simpleqa__always_strong,True,,

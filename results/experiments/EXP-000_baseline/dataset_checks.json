@@ -1,0 +1,82 @@
+{
+  "summary": [
+    {
+      "dataset": "simpleqa",
+      "questions_selected_pool_union": 4326,
+      "aligned_usable_for_routing": 4326,
+      "resolved_usable_for_classification": 2444,
+      "excluded_missing_or_unaligned": 0,
+      "unresolved_excluded_from_classification": 1882,
+      "duplicate_qids": 0,
+      "duplicate_normalized_texts": 0,
+      "casefold_duplicate_excess": 0,
+      "qid_text_mismatches": 0,
+      "split_identifier_mismatches": 0,
+      "label_logic_mismatches": 0,
+      "raw_score_cost_index_mismatches": 0,
+      "cross_partition_groups": 0,
+      "cross_partition_exact_texts": 0,
+      "cross_partition_casefold_texts": 0,
+      "saved_near_duplicate_pairs": 87,
+      "saved_near_duplicate_crossings": 0,
+      "independently_recomputed_near_pairs": 87,
+      "independently_recomputed_near_crossings": 0,
+      "near_pair_set_matches_saved": true,
+      "nonmonotonic_success_questions": 605,
+      "actual_cost_order_reversals": 76,
+      "tier_label_not_cheapest_actual_success": 3,
+      "tier_label_not_cheapest_actual_success_by_partition": {
+        "train": 3
+      }
+    },
+    {
+      "dataset": "livecodebench",
+      "questions_selected_pool_union": 1055,
+      "aligned_usable_for_routing": 1055,
+      "resolved_usable_for_classification": 954,
+      "excluded_missing_or_unaligned": 0,
+      "unresolved_excluded_from_classification": 101,
+      "duplicate_qids": 0,
+      "duplicate_normalized_texts": 0,
+      "casefold_duplicate_excess": 0,
+      "qid_text_mismatches": 0,
+      "split_identifier_mismatches": 0,
+      "label_logic_mismatches": 0,
+      "raw_score_cost_index_mismatches": 0,
+      "cross_partition_groups": 0,
+      "cross_partition_exact_texts": 0,
+      "cross_partition_casefold_texts": 0,
+      "saved_near_duplicate_pairs": 1,
+      "saved_near_duplicate_crossings": 0,
+      "independently_recomputed_near_pairs": 1,
+      "independently_recomputed_near_crossings": 0,
+      "near_pair_set_matches_saved": true,
+      "nonmonotonic_success_questions": 59,
+      "actual_cost_order_reversals": 384,
+      "tier_label_not_cheapest_actual_success": 51,
+      "tier_label_not_cheapest_actual_success_by_partition": {
+        "validation": 11,
+        "train": 30,
+        "test": 10
+      }
+    }
+  ],
+  "details": [
+    {
+      "dataset": "simpleqa",
+      "qid_mismatches": [],
+      "split_mismatches": [],
+      "label_mismatches": [],
+      "raw_mismatches": [],
+      "near_crossings": []
+    },
+    {
+      "dataset": "livecodebench",
+      "qid_mismatches": [],
+      "split_mismatches": [],
+      "label_mismatches": [],
+      "raw_mismatches": [],
+      "near_crossings": []
+    }
+  ]
+}

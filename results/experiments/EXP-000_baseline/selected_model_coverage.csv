@@ -1,0 +1,7 @@
+dataset,model,source,raw_records,unique_requests,missing_score,invalid_nonbinary_score,missing_or_invalid_cost,duplicate_requests
+simpleqa,deepseek-v3.1-terminus,data/raw/simpleqa/test/deepseek-v3.1-terminus/simpleqa-test-deepseek-v3.1-terminus-20251024_110816.json,4326,4326,0,0,0,0
+simpleqa,deepseek-r1-0528,data/raw/simpleqa/test/deepseek-r1-0528/simpleqa-test-deepseek-r1-0528-20251025_045315.json,4326,4326,0,0,0,0
+simpleqa,gpt-5,data/raw/simpleqa/test/gpt-5/simpleqa-test-gpt-5-20251025_131712.json,4326,4326,0,0,0,0
+livecodebench,deepseek-v3.1-terminus,data/raw/livecodebench/test/deepseek-v3.1-terminus/livecodebench-test-deepseek-v3.1-terminus-20251024_102915.json,1055,1055,0,0,0,0
+livecodebench,deepseek-r1-0528,data/raw/livecodebench/test/deepseek-r1-0528/livecodebench-test-deepseek-r1-0528-20251018_090719.json,1055,1055,0,0,0,0
+livecodebench,gpt-5,data/raw/livecodebench/test/gpt-5/livecodebench-test-gpt-5-20251013_115531.json,1055,1055,0,0,0,0

@@ -1,0 +1,7 @@
+dataset,model,partition,label,observed_score,zero_cost,negative_tokens,empty_output,failure_marker,count
+simpleqa,gpt-5,validation,Unresolved,0.0,True,False,True,False,1
+simpleqa,gpt-5,test,Easy,0.0,True,False,True,False,1
+simpleqa,gpt-5,train,Unresolved,0.0,True,True,True,False,3
+simpleqa,gpt-5,train,Easy,0.0,True,False,True,False,1
+simpleqa,gpt-5,train,Unresolved,0.0,True,False,True,False,1
+simpleqa,gpt-5,test,Unresolved,0.0,True,True,True,False,2

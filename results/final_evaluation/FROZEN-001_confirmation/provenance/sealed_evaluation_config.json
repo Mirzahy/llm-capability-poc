@@ -1,0 +1,114 @@
+{
+  "protocol_id": "FINAL-PROTOCOL-v1",
+  "stage": "SEALED_PREPARATION_ONLY",
+  "execution_authorized": false,
+  "pool": [
+    "deepseek-v3.1-terminus",
+    "deepseek-r1-0528",
+    "gpt-5"
+  ],
+  "class_indices": {
+    "Easy": 0,
+    "Medium": 1,
+    "Hard": 2,
+    "Unresolved": -1
+  },
+  "classification_target": "minimum observed successful fixed tier; conditional on observed solvability",
+  "candidate_order": [
+    "simpleqa__EXP000_logistic",
+    "simpleqa__EXP000_svm",
+    "simpleqa__EXP000_distilbert",
+    "livecodebench__EXP000_logistic",
+    "livecodebench__EXP000_svm",
+    "livecodebench__EXP000_distilbert",
+    "livecodebench__fixed_denominator_seed_7",
+    "livecodebench__fixed_denominator_seed_21",
+    "livecodebench__fixed_denominator_seed_42",
+    "livecodebench__fixed_denominator_seed_123"
+  ],
+  "retained_fixed_denominator_seeds": [
+    7,
+    21,
+    42,
+    123
+  ],
+  "controls_per_dataset": {
+    "always_small": 0,
+    "always_medium": 1,
+    "always_strong": 2
+  },
+  "other_classification_control": "saved EXP-000 majority pipeline only; descriptive; no length model added",
+  "routing_policy": "original_argmax; no EXP-006 rules, thresholds or success calibration",
+  "primary_classification_endpoint": "resolved-request macro_f1 with fixed labels [0,1,2], zero_division=0",
+  "primary_contrast": {
+    "id": "P1",
+    "dataset": "livecodebench",
+    "metric": "macro_f1",
+    "difference": "arithmetic mean of four fixed-denominator seed Macro F1 values minus original EXP-000 DistilBERT Macro F1",
+    "direction": "positive favors fixed-denominator; report both signs"
+  },
+  "routing_main_comparison": "all candidates versus Always Strong on exactly the same complete requests; quality and cost jointly, no single superiority scalar",
+  "secondary_comparisons": "each original SVM/DistilBERT versus Logistic Regression per dataset; each weighted seed and mean versus original DistilBERT; all versus saved majority and constant controls; descriptive only",
+  "seed_summary": "all four per seed plus arithmetic mean, sample SD(ddof=1), min, max, range; never select/ensemble/pool four test datasets",
+  "uncertainty": {
+    "method": "paired original-request-group cluster percentile bootstrap",
+    "replicates": 10000,
+    "level": 0.95,
+    "generator": "numpy.random.Generator(PCG64)",
+    "seed_rule": "uint64 big-endian first8 SHA256(FINAL-PROTOCOL-v1|scope)",
+    "scopes": [
+      "simpleqa:primary",
+      "livecodebench:primary",
+      "simpleqa:exclude_anomalies"
+    ],
+    "pairing": "same resampled group/question indices for all methods/seeds/controls and endpoint differences within a population",
+    "seed_resampling": false,
+    "class_stratification": false,
+    "quantiles": "linear, [.025,.975]",
+    "empty_resolved_replicate": "undefined classification metric; record count; no selective retries",
+    "missing_class_replicate": "retain all three labels, zero_division=0; record missing Medium/Hard replicate counts",
+    "undefined_ratio": "JSON null with explicit reason, never zero or infinity",
+    "total_cost_CI": "original population N times bootstrap average cost; group sampling may change resampled row count",
+    "multiple_comparisons": "one prespecified P1 interval; all other intervals descriptive pointwise, no familywise claim, no p-values",
+    "interpretation": "conditional request/group variability for fixed datasets/models and four fixed seeds; not scoring noise, seed-population or independent-validation uncertainty"
+  },
+  "primary_cost_policy": "as-recorded finite nonnegative benchmark response bills, including zeros; no repricing/imputation/monetization of compute overhead",
+  "sensitivity": {
+    "id": "S1",
+    "dataset": "simpleqa",
+    "definition_file": "anomaly_sensitivity.json",
+    "metrics": "same classification/routing endpoints, differences, CIs and controls on paired filtered requests; no extra inference",
+    "status": "prospectively specified for later separately authorized execution, not executed in STEP 9",
+    "other_sensitivity_analyses": []
+  },
+  "runtime": {
+    "offline": true,
+    "cpu_threads_torch": 4,
+    "blas_threads": 1,
+    "workers": 0,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "driver_version": "610.88",
+    "torch_device": "cuda:0",
+    "dtype": "float32",
+    "autocast": false,
+    "batch_size": 4,
+    "tokenizer": "each frozen local tokenizer; padding=True,truncation=True,max_length=matrix.max_length; no pad_to_multiple_of for final prediction",
+    "determinism": "seed Python/NumPy/Torch=42; cudnn.benchmark=False; deterministic_algorithms=True,warn_only=True; CUBLAS_WORKSPACE_CONFIG=:4096:8; log warnings",
+    "no_auto_fallback": "GPU unavailable, OOM, incompatible versions or integrity failure => stop; no CPU/batch/precision/checkpoint substitution"
+  },
+  "timing": {
+    "isolation": "fresh subprocess per model/control; one loaded model only; CPU BLAS1, Torch4; GPU synchronize before/after every timed call",
+    "cold_load": "measure separately and exclude from prediction latency",
+    "prediction_passes": "warmup once first min(4,N); five sorted-all-test passes and first min(100,N) individual sorted questions once; all predictions must equal first full-pass vector",
+    "batch_latency": "median across five (elapsed_ms/N); report all five totals",
+    "single_latency": "median and linear95th percentile; tokenize/feature transform, transfer, forward, argmax and CPU return included",
+    "memory": "RSS sampled each50ms with end sample, process peak and peak-minus-post-load RSS; CUDA reset after warmup, max allocated/reserved; GPU fields null for classical methods/controls",
+    "scope": "all complete primary test requests; sensitivity reuses overhead, no misleading remeasurement",
+    "controls": "time constant-vector allocation/return in CPU-only subprocess; no classifier memory/latency; report as decision overhead",
+    "overhead_money": "none"
+  },
+  "later_output_directory": "results/final_evaluation/FROZEN-001_confirmation",
+  "write_mode": "exclusive create; source artifacts read-only; no global result/registry/model rewrites",
+  "prepared_runner": "No inference runner is executed or supplied here. The sealed execution plan and pure-array metric implementation fully specify the later mechanical runner.",
+  "adaptation": "no seed/model/policy/threshold/hyperparameter/label changes after results; preserve failures and all candidates; no automatic repeat"
+}

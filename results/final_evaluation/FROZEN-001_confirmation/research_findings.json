@@ -1,0 +1,128 @@
+{
+  "highest_measured_fitted_macro_f1": {
+    "simpleqa": {
+      "highest_measured_macro_f1": 0.3255251005511694,
+      "highest_methods": [
+        "Original DistilBERT"
+      ]
+    },
+    "livecodebench": {
+      "highest_measured_macro_f1": 0.39223337049424006,
+      "highest_methods": [
+        "Weighted DistilBERT seed 123"
+      ]
+    }
+  },
+  "all_four_seed_f1_differences": [
+    0.08114874993181875,
+    -0.02060829409051751,
+    0.04740491333083924,
+    0.1069110110978066
+  ],
+  "all_four_seed_correctness_differences_pp": [
+    8.124999999999993,
+    2.500000000000002,
+    5.625000000000002,
+    4.999999999999993
+  ],
+  "primary_P1": {
+    "candidate": "livecodebench__fixed_denominator_four_seed_mean",
+    "reference": "livecodebench__EXP000_distilbert",
+    "metric": "macro_f1",
+    "difference": 0.053714095067486756,
+    "comparison_status": "P1 primary",
+    "ci_low": 0.004898770097031224,
+    "ci_high": 0.10048711394456851,
+    "valid_replicates": 10000,
+    "undefined_replicates": 0,
+    "sparse_warning": false
+  },
+  "S1_effects": [
+    {
+      "id": "simpleqa__EXP000_logistic",
+      "primary_macro_f1": 0.3249190423103467,
+      "S1_macro_f1": 0.32581866091747513,
+      "delta_macro_f1": 0.0008996186071284495,
+      "primary_correct_percent": 35.26717557251908,
+      "S1_correct_percent": 35.42944785276074,
+      "delta_correctness_pp": 0.1622722802416543,
+      "primary_cost_usd": 4.01437539,
+      "S1_cost_usd": 4.0133648399999995,
+      "delta_cost_usd": -0.0010105500000001655
+    },
+    {
+      "id": "simpleqa__EXP000_svm",
+      "primary_macro_f1": 0.3211722969804304,
+      "S1_macro_f1": 0.32207466230546217,
+      "delta_macro_f1": 0.0009023653250317398,
+      "primary_correct_percent": 35.11450381679389,
+      "S1_correct_percent": 35.2760736196319,
+      "delta_correctness_pp": 0.16156980283801303,
+      "primary_cost_usd": 3.91883637,
+      "S1_cost_usd": 3.9178258199999996,
+      "delta_cost_usd": -0.0010105500000006096
+    },
+    {
+      "id": "simpleqa__EXP000_distilbert",
+      "primary_macro_f1": 0.3255251005511694,
+      "S1_macro_f1": 0.32651633674651576,
+      "delta_macro_f1": 0.0009912361953463567,
+      "primary_correct_percent": 35.26717557251908,
+      "S1_correct_percent": 35.42944785276074,
+      "delta_correctness_pp": 0.1622722802416543,
+      "primary_cost_usd": 3.47258789,
+      "S1_cost_usd": 3.4724881100000005,
+      "delta_cost_usd": -9.977999999932763e-05
+    },
+    {
+      "id": "simpleqa__majority",
+      "primary_macro_f1": 0.2131350681536555,
+      "S1_macro_f1": 0.2126865671641791,
+      "delta_macro_f1": -0.0004485009894763803,
+      "primary_correct_percent": 26.259541984732827,
+      "S1_correct_percent": 26.226993865030675,
+      "delta_correctness_pp": -0.032548119702152656,
+      "primary_cost_usd": 0.12127084,
+      "S1_cost_usd": 0.12040667,
+      "delta_cost_usd": -0.0008641700000000113
+    },
+    {
+      "id": "simpleqa__always_small",
+      "primary_macro_f1": 0.2131350681536555,
+      "S1_macro_f1": 0.2126865671641791,
+      "delta_macro_f1": -0.0004485009894763803,
+      "primary_correct_percent": 26.259541984732827,
+      "S1_correct_percent": 26.226993865030675,
+      "delta_correctness_pp": -0.032548119702152656,
+      "primary_cost_usd": 0.12127084,
+      "S1_cost_usd": 0.12040667,
+      "delta_cost_usd": -0.0008641700000000113
+    },
+    {
+      "id": "simpleqa__always_medium",
+      "primary_macro_f1": 0.10185185185185186,
+      "S1_macro_f1": 0.10208816705336426,
+      "delta_macro_f1": 0.00023631520151240482,
+      "primary_correct_percent": 27.633587786259543,
+      "S1_correct_percent": 27.607361963190186,
+      "delta_correctness_pp": -0.026225823069359055,
+      "primary_cost_usd": 0.8912863999999999,
+      "S1_cost_usd": 0.8866729,
+      "delta_cost_usd": -0.004613499999999937
+    },
+    {
+      "id": "simpleqa__always_strong",
+      "primary_macro_f1": 0.17273954116059378,
+      "S1_macro_f1": 0.17308992562542258,
+      "delta_macro_f1": 0.0003503844648287957,
+      "primary_correct_percent": 47.63358778625954,
+      "S1_correct_percent": 47.85276073619632,
+      "delta_correctness_pp": 0.21917294993678005,
+      "primary_cost_usd": 8.275211249999998,
+      "S1_cost_usd": 8.27521125,
+      "delta_cost_usd": 1.7763568394002505e-15
+    }
+  ],
+  "four_seed_mean_is_not_ensemble": true,
+  "prior_test_exposure": true
+}

@@ -1,0 +1,120 @@
+{
+  "experiment_id": "EXP-003",
+  "date": "2026-12-07",
+  "parent": "EXP-000 DistilBERT (independent of EXP-001/EXP-002)",
+  "hypothesis": "Balanced cross-entropy may reduce Easy-only collapse and improve minority discrimination and routing.",
+  "only_change": {
+    "baseline_loss": "unweighted cross entropy",
+    "new_loss": "torch.nn.CrossEntropyLoss(weight=balanced_weights, reduction=mean)"
+  },
+  "class_weight_order": [
+    "Easy",
+    "Medium",
+    "Hard"
+  ],
+  "training_class_counts": {
+    "Easy": 493,
+    "Medium": 111,
+    "Hard": 70
+  },
+  "balanced_weights_float64": [
+    0.4557133198106829,
+    2.024024024024024,
+    3.2095238095238097
+  ],
+  "balanced_weights_float32_used": [
+    0.45571333169937134,
+    2.02402400970459,
+    3.209523916244507
+  ],
+  "weight_formula": "N/(3*count_i), training labels only",
+  "truncation": "original prefix-only; first510 content + CLS/SEP",
+  "loss_normalization": "PyTorch weighted mean per physical microbatch: sum(weight[target]*NLL)/sum(weight[target]); original accumulation-window scaling unchanged",
+  "initial_model": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased"
+  },
+  "original_executed_metadata": {
+    "dataset": "livecodebench",
+    "method": "distilbert",
+    "training_seconds": 64.99392660000012,
+    "training_peak_rss_mib": 2116.515625,
+    "training_rss_delta_mib": 128.02734375,
+    "serialized_bytes": 268548323,
+    "gpu_peak_allocated_mib": 1635.7919921875,
+    "gpu_peak_reserved_mib": 1766.0,
+    "device": "cuda",
+    "physical_batch": 4,
+    "gradient_accumulation": 4,
+    "effective_batch": 16,
+    "fp16": true,
+    "gradient_checkpointing": false,
+    "max_length": 512,
+    "best_epoch": 1,
+    "validation_macro_f1": 0.29658792650918636,
+    "initial_model": {
+      "model": "distilbert/distilbert-base-uncased",
+      "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+      "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased"
+    },
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "optimizer": "AdamW, weight_decay=.01; linear decay, no warmup; grad clip=1",
+    "artifacts": {
+      "config.json": "d14418b8e776c6707600df3052cde5c2a95991a151d4cdf6f26b4410dc2bec06",
+      "model.safetensors": "f05b032ec90cc28a5389a278ee0550596cc666c91cad67caaef62cd094d6b6b0",
+      "tokenizer.json": "435667fab0c06c165b1283ecb422497c37124f2d6a35b2ac73dc876332fc9518",
+      "tokenizer_config.json": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17"
+    }
+  },
+  "seed": 42,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "optimizer": "torch.optim.AdamW (unchanged defaults except lr=2e-5,weight_decay=.01)",
+  "weight_decay": 0.01,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "fp16": true,
+  "max_sequence_length": 512,
+  "scheduler": "LambdaLR max(0,1-step/total_updates); no warmup",
+  "gradient_clip_norm": 1.0,
+  "loss": "weighted cross entropy; no resampling",
+  "dynamic_padding": "training/epoch-validation to multiple8; final inference dynamic batch padding as original load_predictor",
+  "checkpoint_selection": "strictly greater resolved-validation Macro F1, earliest epoch on tie; no test usage",
+  "num_workers": 0,
+  "cpu_threads": 4,
+  "data_loader_shuffle": "train True with torch.Generator seed42; validation False",
+  "llm_pool": [
+    "deepseek-v3.1-terminus",
+    "deepseek-r1-0528",
+    "gpt-5"
+  ],
+  "label_rule": "existing first-successful fixed tier; unresolved excluded for fitting/classification, included for validation routing",
+  "allowed_partitions": [
+    "train",
+    "validation"
+  ],
+  "prohibited": "test prediction, test metrics, test routing; any new hyperparameter or retry change",
+  "resolved_training_n": 674,
+  "validation_all_n": 158,
+  "validation_resolved_n": 141,
+  "data_sha256": "8e697387b6360e99b5d22278a392e88f36ff375870f5e4e7a0c9d4b56b3059e3",
+  "split_ids_sha256": "3dec1322e8f74b598a0a816c903ee011ef809bc7ae0935cc59edb3d52780600a",
+  "training_text_label_hash": "f092e2d6fd3e6a0f769f78a2ff6e517a4ff5594ef1b7dcd2712dab63766b6658",
+  "validation_text_label_hash": "12ab9d5777361fed8822fe8e735e3a1f102a6aa304d78251b0acad5bc5080ac4",
+  "source_hashes": {
+    "scripts/run_exp003.py": "4ec5d995774c86374a503b05ec594abc047114456226b042acff282c406a7b00",
+    "scripts/run_exp002.py": "0a47036fa0e953c83a093aa5e19a51b5a5726570a86b8ceaca96199243f1cefd",
+    "scripts/run_exp001.py": "aac6bd39fec694fdb1d71a4e67b38af6af35f05d576173b44d6d4ea6c493a69f",
+    "scripts/weighted_loss.py": "9bb6bbdc8d73c1ea2e2fc17b10887a9ba0834bfb0d24a9449ed5ec0b21c22b86",
+    "scripts/exp003_reporting.py": "fbe9e44499daf27483c13e783f9d18033767ef0527986c928a31b5ef8ee798d7",
+    "tests/test_exp003_loss.py": "83d21b841fefa2c68b78fd3d7e9b2b627e9ff14d110e357df10d948d657c3b5c",
+    "src/capability_poc/neural.py": "54efb1f8b03249faa3e30e41551967a3eb2f0a849d26f8a47cc08f6828a66d26"
+  },
+  "baseline_tokenizer_and_initial_tokenizer_same_permitted_encodings": true,
+  "git_head": "c2fe5b4f2f436d0b834f27ae6c3a7cd44eb31e88",
+  "git_worktree": " M .gitignore\n?? results/experiments/\n?? results/report_notes.md\n?? scripts/audit_baseline.py\n?? scripts/exp003_reporting.py\n?? scripts/run_exp001.py\n?? scripts/run_exp002.py\n?? scripts/run_exp003.py\n?? scripts/summarize_baseline.py\n?? scripts/weighted_loss.py\n?? src/capability_poc/truncation.py\n?? tests/test_baseline_audit.py\n?? tests/test_exp001.py\n?? tests/test_exp003_loss.py\n?? tests/test_head_tail.py\n",
+  "created_before_training_utc": "2026-12-07T01:46:40.602055+00:00",
+  "oom_policy": "stop and preserve partial evidence; no batch/accumulation/checkpointing/CPU fallback or automatic rerun"
+}

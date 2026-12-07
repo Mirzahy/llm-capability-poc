@@ -1,0 +1,20 @@
+{
+  "counts": [
+    493,
+    111,
+    70
+  ],
+  "weights": [
+    0.4557133198106829,
+    2.024024024024024,
+    3.2095238095238097
+  ],
+  "physical_batch_size": 4,
+  "expected_normalized_target_weight_mass": [
+    0.47817444003520787,
+    0.29276119209700335,
+    0.22906436786778883
+  ],
+  "all_Easy_batch_probability": 0.28531384085069267,
+  "interpretation": "Analytical coefficient mass, not measured gradient influence; constant-logit cross-entropy optimum under random microbatches has these probabilities. Accumulating four separately normalized losses does not normalize jointly over 16 requests."
+}

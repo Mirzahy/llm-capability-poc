@@ -1,0 +1,7 @@
+{
+  "previous_experiment_artifact_entries_cross_checked": 737,
+  "previous_audit_references_verified": 3374,
+  "method": "Hash bytes only for classifier predictions/test result files; inspect no performance",
+  "previous_audit_manifest": "results/experiments/label_quality_review_artifacts/manifest.json",
+  "previous_audit_manifest_sha256": "0b3f45638cfcea09e1f32ee45aa4f4b9d8019817d15a5f2976f304d0d2c73ae1"
+}

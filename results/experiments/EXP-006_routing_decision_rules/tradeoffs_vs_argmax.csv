@@ -1,0 +1,17 @@
+seed,policy,comparison_vs_argmax,correct_answers_delta,correctness_delta_pp,cost_delta_usd
+7,margin_005,quality-cost tradeoff,-2,-2.4691358024691357,-0.4626137
+7,cost_lambda_0,quality-cost tradeoff,5,6.172839506172839,0.79949702
+7,cost_lambda_1,quality-cost tradeoff,3,3.7037037037037033,0.7862909699999998
+7,cost_lambda_5,quality-cost tradeoff,-5,-6.172839506172839,-1.79389301
+21,margin_005,quality-cost tradeoff,-5,-6.172839506172839,-1.18015022
+21,cost_lambda_0,quality-cost tradeoff,3,3.7037037037037033,2.28985056
+21,cost_lambda_1,quality-cost tradeoff,5,6.172839506172839,1.45569876
+21,cost_lambda_5,quality-cost tradeoff,-5,-6.172839506172839,-0.03387323000000023
+42,margin_005,quality-cost tradeoff,-7,-8.641975308641975,-1.2031563299999999
+42,cost_lambda_0,quality-cost tradeoff,3,3.7037037037037033,1.2149981399999998
+42,cost_lambda_1,quality-cost tradeoff,3,3.7037037037037033,1.2149981399999998
+42,cost_lambda_5,quality-cost tradeoff,-6,-7.4074074074074066,-1.72997615
+123,margin_005,quality-cost tradeoff,-4,-4.938271604938271,-0.53127538
+123,cost_lambda_0,quality-cost tradeoff,4,4.938271604938271,1.5940045199999997
+123,cost_lambda_1,quality-cost tradeoff,4,4.938271604938271,1.5940045199999997
+123,cost_lambda_5,quality-cost tradeoff,-2,-2.4691358024691357,-0.42261766

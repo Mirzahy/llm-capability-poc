@@ -1,0 +1,17 @@
+{
+  "policy": "prefix",
+  "partition": "validation",
+  "requests": 81,
+  "single_request_n": 81,
+  "single_request_median_ms": 18.02520000092045,
+  "single_request_p95_ms": 21.32760000131384,
+  "batch_amortized_ms": 17.42057901234754,
+  "process_peak_rss_mib": 1125.34765625,
+  "gpu_peak_allocated_mib": 356.54736328125,
+  "gpu_peak_reserved_mib": 420.0,
+  "protocol": "new validation measurement; batch4; warmup4; 5 full passes and first100 singles; tokenization, transfer and CUDA synchronization included; prediction FP32 as baseline",
+  "seed": 42,
+  "analysis_subset": "assessment",
+  "timing_only_replay_argmax_mismatches": 0,
+  "policy_evaluation_source": "stored probabilities remain authoritative; timing replay never changes decisions"
+}

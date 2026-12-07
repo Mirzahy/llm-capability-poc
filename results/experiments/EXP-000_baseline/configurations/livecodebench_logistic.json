@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "dataset": "livecodebench",
+  "method": "logistic",
+  "source": "preserved source code + saved per-method metadata; no configuration changed",
+  "split_identifiers": "evidence/data/processed/livecodebench_splits.json",
+  "metadata": "evidence/models/livecodebench/logistic_metadata.json",
+  "selection_metric": "validation macro F1",
+  "test_partition_used_for_selection": false,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 40000,
+    "sublinear_tf": true,
+    "fitted_on": "training requests only",
+    "remaining_defaults": "scikit-learn version pinned in requirements.txt"
+  },
+  "classifier": {
+    "type": "LogisticRegression",
+    "C": 10.0,
+    "random_state": 42,
+    "max_iter": 2000,
+    "class_weight": null
+  },
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "trials": [
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.29658792650918636,
+      "fit_seconds": 0.9232891999999993
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.29658792650918636,
+      "fit_seconds": 1.094293400000197
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.33109354413702236,
+      "fit_seconds": 2.317280100000062
+    }
+  ],
+  "refit": "Selected training-only fit, no validation refit"
+}

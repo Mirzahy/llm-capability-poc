@@ -1,0 +1,17 @@
+{
+  "fit_count": 1,
+  "started_utc": "2026-12-07T01:06:36.276973+00:00",
+  "ended_utc": "2026-12-07T01:06:36.680180+00:00",
+  "training_seconds": 0.40175170000020444,
+  "training_peak_process_rss_mib": 171.55859375,
+  "training_process_rss_delta_mib": 7.37109375,
+  "warnings": [],
+  "convergence_warning": false,
+  "classifier_n_iter": 41,
+  "tfidf_matches_baseline_vocabulary_and_idf": true,
+  "feature_count": 40000,
+  "model_bytes": 2580704,
+  "baseline_selected_fit_seconds_historical": 0.5466114999999263,
+  "baseline_grid_training_seconds_historical": 1.9014881000000514,
+  "training_time_comparability": "Baseline times are historical (selected single fit vs full3-C grid); candidate total is a new single pipeline fit. Baseline not retrained."
+}

@@ -1,0 +1,7 @@
+{
+  "stored_probability_source": "results/experiments/EXP-004_distilbert_fixed_denominator/selected_all158_logits_probabilities_validation.csv",
+  "stored_probability_sha256": "1d5d941aaf10ee18741dd93da33b7bb9160fe3cbda1cd60c4c0cb40c2977add2",
+  "frozen_checkpoint": "results/experiments/EXP-004_distilbert_fixed_denominator/models/epoch-02",
+  "weights_sha256": "dbfb1ebe5b757b1ddcdfab1ef3a7086a7c54edae1761e288ac56e596726e9147",
+  "original_selection": "checkpoint selected using all141 resolved validation requests before this study; assessment is not independent of this earlier selection"
+}

@@ -1,0 +1,10 @@
+{
+  "seed": 21,
+  "classification_head_sha256": "362a17d80b96b98d1165d41cb6d4432cc38cf8ea3229e002d1116d0fcab06c7a",
+  "encoder_parameters_sha256": "a85187333e43dc594bd641d0c5ee1ed07201deb8f57814a496ba30aa020a5452",
+  "initial_model": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased"
+  }
+}

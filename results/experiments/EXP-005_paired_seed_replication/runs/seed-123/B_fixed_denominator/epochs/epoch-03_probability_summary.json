@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "method": "seed_123_B_epoch_3",
+    "resolved_n": 141,
+    "mean_p_Easy": 0.412775179640029,
+    "mean_p_Medium": 0.3201044168407118,
+    "mean_p_Hard": 0.2671204035192592,
+    "OVR_AUC_Easy": 0.6845764854614413,
+    "OVR_AUC_Medium": 0.6186367558239863,
+    "OVR_AUC_Hard": 0.8148148148148148,
+    "mean_Easy_minus_Medium_logit": 0.22395543636859838,
+    "mean_Easy_minus_Hard_logit": 0.43285281810222576,
+    "min_Easy_minus_Medium_logit": -0.5686826407909393,
+    "min_Easy_minus_Hard_logit": -0.9128015637397766,
+    "NLL": 0.9293263515497143
+  },
+  "by_actual_class": [
+    {
+      "method": "seed_123_B_epoch_3",
+      "actual_class": "Easy",
+      "n": 113,
+      "mean_p_Easy": 0.42683563321427,
+      "mean_p_Medium": 0.31442944326522737,
+      "mean_p_Hard": 0.25873492352050265,
+      "std_p_Easy": 0.10944286033732338,
+      "std_p_Medium": 0.04323400738915194,
+      "std_p_Hard": 0.07440298269085222,
+      "mean_logit_Easy": 0.28183889534299683,
+      "mean_logit_Medium": 0.003877174241089188,
+      "mean_logit_Hard": -0.21850994798412496
+    },
+    {
+      "method": "seed_123_B_epoch_3",
+      "actual_class": "Medium",
+      "n": 19,
+      "mean_p_Easy": 0.384552201253642,
+      "mean_p_Medium": 0.33546685468263876,
+      "mean_p_Hard": 0.2799809440637194,
+      "std_p_Easy": 0.09736291755543683,
+      "std_p_Medium": 0.03802072658427392,
+      "std_p_Hard": 0.07034261506026522,
+      "mean_logit_Easy": 0.1630657983845786,
+      "mean_logit_Medium": 0.054390582501104005,
+      "mean_logit_Hard": -0.14832671976795322
+    },
+    {
+      "method": "seed_123_B_epoch_3",
+      "actual_class": "Hard",
+      "n": 9,
+      "mean_p_Easy": 0.29582021691248783,
+      "mean_p_Medium": 0.3589250496221711,
+      "mean_p_Hard": 0.3452547334653411,
+      "std_p_Easy": 0.05628790659282459,
+      "std_p_Medium": 0.014854689706710689,
+      "std_p_Hard": 0.05920669619415375,
+      "mean_logit_Easy": -0.08172140350668794,
+      "mean_logit_Medium": 0.12903271408544648,
+      "mean_logit_Hard": 0.07645968409876029
+    }
+  ]
+}

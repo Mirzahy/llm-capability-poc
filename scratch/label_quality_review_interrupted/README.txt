@@ -1,0 +1,1 @@
+Interrupted, incomplete audit draft. Not authoritative results. Superseded after discovering source zero-cost and negative-token anomalies. No historical artifacts or notes were changed by that interrupted run.

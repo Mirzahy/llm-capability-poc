@@ -1,0 +1,13 @@
+{
+  "locked_utc": "2026-12-07T03:50:58.542904+00:00",
+  "code_sha256": {
+    "code/common.py": "ed357f721f50208c2a7bdc2328b529becb5e94230f211436da1cbe062c0cc60f",
+    "code/evaluation.py": "7d8a78844a27277746a3d013305eabaedd6db75f1cd51fdc028d10f9ae373d3b",
+    "code/reporting.py": "841b6c7b2fee4241e35f08c6560768377b09d1e5f494ed2f988d0a5090601bf2",
+    "code/runner.py": "2866b3edcaf0dc8e30b2e5d83452acbdb56d553e724d63aeb890b532367de81e",
+    "code/worker.py": "1a1f5339d0f177658b130bce9297e1abc181d3bd6605d9f9dedb216ce43345c6"
+  },
+  "synthetic_conformance_sha256": "2006bf52501d695a7e2e61f441051e6622ece95068f83b19e81cfca51c706ef1",
+  "protocol_manifest_sha256": "b2d8d31d78383c8be40312d3be124ea39ea298b5ab304c6d5536f399937212a0",
+  "new_methodological_choices": false
+}

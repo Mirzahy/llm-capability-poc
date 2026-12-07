@@ -1,0 +1,25 @@
+{
+  "report_sha256": "d1da1aa02bbc017396cbfba6669fbc109ffa8a1efc2b7a9075a7719179d70842",
+  "training_runs": 0,
+  "test_evaluation": false,
+  "inference_script_sha256": "bb14c9fad2e0833b4fffb67e307fe1783cbd973ada00795c9a145359c69f0488",
+  "report_script_sha256": "3b9abb14db7ebf70a73cb41c10f23677c799da691c1e796d52491663df1d01c3",
+  "notes_after_sha256": "b6426f24f2b763a78b4aaa5d4b43736133f31a95d74549792ae7b67597957d9c",
+  "previous_experiments_and_registry_unchanged": true,
+  "artifacts_sha256": {
+    "auc_bootstrap_intervals.json": "34ae0d14aca5033e2db65a4a9fe89480436b816a8924a900fbb4ff83cb8230bf",
+    "classification_head_diagnostics.json": "82cceb2be8d5cad766f61b02ab7f6ccdd5358409cce91a19d47109f72c3222b3",
+    "inference_manifest.json": "fc3982c013fdd8e43320b0dc0c61e0511fe785680038405f06fdd02fc095a7bb",
+    "microbatch_weight_normalization.json": "3d45dced5439893e6b7167ba735e7f550bf1445863296ca4cb39e9ba75db0a1b",
+    "probabilities_by_actual_class.csv": "7176178ddd6823bb90a6231c5e0bdfdd0afe457adcb221717b70a56bd94e8c17",
+    "probability_distributions.png": "fb407b663ffa67b8d23c30cb14207ffdd7c34cf503e6622aaceb4a2a338f1899",
+    "probability_summary.csv": "c32365240cf32516be58840d8db22e14a3048c6aff048987b7b1d39c0b76bc8f",
+    "protected_before.json": "a2e7a92f5f2fa33455497d208d7c5b78c32467bb48b4f5604df01d1e73c72b20",
+    "protocol.json": "bf9272d3d0d24b234a5aea62a71b4e5c63712f0aa793ef0aa8729d60da1a9b97",
+    "rank_discrimination.csv": "6df5b8d010c36403f11c1bd4163ea80e80f8720416e9e30e17f34701f35c8e3c",
+    "report_notes_append.md": "2d3ee1899b07f126126a54057ac692a246d57acf904c77c9e9d3640c9580434a",
+    "report_notes_before.md": "61245afb3eac4a63343247612fb2a249301c62e0ee1d1d47361c162f4baf545f",
+    "summary.json": "dba4093b3f08e7bf676673b538c603b2690e670bdb45c0b62c1cedf797fd0263",
+    "validation_logits_probabilities.csv": "b853493b78dfd155cab4e002b8d7be978f22e8acc695c681a45484fcf3b5de74"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "method": "seed_21_A_epoch_2",
+    "resolved_n": 141,
+    "mean_p_Easy": 0.4910867152000971,
+    "mean_p_Medium": 0.2913528208290194,
+    "mean_p_Hard": 0.21756046397088344,
+    "OVR_AUC_Easy": 0.725031605562579,
+    "OVR_AUC_Medium": 0.6535806729939604,
+    "OVR_AUC_Hard": 0.7786195286195287,
+    "mean_Easy_minus_Medium_logit": 0.5233275297210149,
+    "mean_Easy_minus_Hard_logit": 0.8163154500648908,
+    "min_Easy_minus_Medium_logit": 0.18121770024299622,
+    "min_Easy_minus_Hard_logit": 0.3523711897432804,
+    "NLL": 0.8125676994836835
+  },
+  "by_actual_class": [
+    {
+      "method": "seed_21_A_epoch_2",
+      "actual_class": "Easy",
+      "n": 113,
+      "mean_p_Easy": 0.49915875705618284,
+      "mean_p_Medium": 0.28704059931196463,
+      "mean_p_Hard": 0.21380064363185244,
+      "std_p_Easy": 0.05788270994490127,
+      "std_p_Medium": 0.03542699140989942,
+      "std_p_Hard": 0.028347178941070417,
+      "mean_logit_Easy": 0.3646656580401205,
+      "mean_logit_Medium": -0.19028364593344452,
+      "mean_logit_Hard": -0.4855128162730057
+    },
+    {
+      "method": "seed_21_A_epoch_2",
+      "actual_class": "Medium",
+      "n": 19,
+      "mean_p_Easy": 0.46441707231422696,
+      "mean_p_Medium": 0.3070917391507341,
+      "mean_p_Hard": 0.22849118853503886,
+      "std_p_Easy": 0.04270765950685007,
+      "std_p_Medium": 0.02813272491989536,
+      "std_p_Hard": 0.024166369578838366,
+      "mean_logit_Easy": 0.26032698585798864,
+      "mean_logit_Medium": -0.1538753068368686,
+      "mean_logit_Hard": -0.4508105249781358
+    },
+    {
+      "method": "seed_21_A_epoch_2",
+      "actual_class": "Hard",
+      "n": 9,
+      "mean_p_Easy": 0.446040324654968,
+      "mean_p_Medium": 0.3122685523084209,
+      "mean_p_Hard": 0.2416911230366111,
+      "std_p_Easy": 0.026065133160640866,
+      "std_p_Medium": 0.01870788449081163,
+      "std_p_Hard": 0.015731070202320008,
+      "mean_logit_Easy": 0.20527459846602547,
+      "mean_logit_Medium": -0.15139948825041452,
+      "mean_logit_Hard": -0.40791408552063835
+    }
+  ]
+}

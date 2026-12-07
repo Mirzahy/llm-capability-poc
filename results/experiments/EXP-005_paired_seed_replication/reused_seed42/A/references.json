@@ -1,0 +1,40 @@
+{
+  "historical_experiment": "EXP-003_distilbert_weighted_loss",
+  "baseline_refitted": false,
+  "checkpoint_path": "results/experiments/EXP-003_distilbert_weighted_loss/models/epoch-01",
+  "files": {
+    "experiment_config.json": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/experiment_config.json",
+      "sha256": "c9ae2e59996c05532d9396886007a00676fbee0b0c62186ec4ec33520b40ce53"
+    },
+    "training_metadata.json": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/training_metadata.json",
+      "sha256": "0f6c1ca18961772a3a032ecf7d9a1e2981ea5cfe5da3a8ee2a9ac759654159d9"
+    },
+    "classification_validation.csv": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/classification_validation.csv",
+      "sha256": "9b3db3d3f2240572b6d32d96a5088310ef0415b58ddd3f69a9452053d9df6724"
+    },
+    "per_class_validation.csv": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/per_class_validation.csv",
+      "sha256": "4715bf0494ec59a382f8aa7cd9192b94d7fcde161e86aa09d0791d939659a696"
+    },
+    "routing_validation.csv": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/routing_validation.csv",
+      "sha256": "ea5dbe0c0a39184477ebf50eaed2e70d0d5fde04fdfabecec037e7e5e94c4bba"
+    },
+    "latency_validation.csv": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/latency_validation.csv",
+      "sha256": "d62ff6118e96b000d16c06ea163b705de7f4633d29898387df722cf229c1c8c1"
+    },
+    "predictions_EXP-003_weighted_loss_validation.json": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/predictions_EXP-003_weighted_loss_validation.json",
+      "sha256": "e5724d0f796fcb67812bb3617834ee2229b3e1312aa00689ef12079e7bc35b86"
+    },
+    "confusion_EXP-003_weighted_loss_validation.csv": {
+      "source": "results/experiments/EXP-003_distilbert_weighted_loss/confusion_EXP-003_weighted_loss_validation.csv",
+      "sha256": "334420a0fa9004bbd730fd073634b75ffbe54eb7ec712d57c055897ccf72550e"
+    }
+  },
+  "comparability": "same data/labels, pool, model revision, optimizer, selection and seed; timing is historical and instrumentation/machine state differ"
+}

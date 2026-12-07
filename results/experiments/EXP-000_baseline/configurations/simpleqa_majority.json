@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "dataset": "simpleqa",
+  "method": "majority",
+  "source": "preserved source code + saved per-method metadata; no configuration changed",
+  "split_identifiers": "evidence/data/processed/simpleqa_splits.json",
+  "metadata": "evidence/models/simpleqa/majority_metadata.json",
+  "selection_metric": "validation macro F1",
+  "test_partition_used_for_selection": false,
+  "classifier": "DummyClassifier(strategy=most_frequent)",
+  "training_labels": "resolved training rows",
+  "feature_transform": "length features (ignored by most-frequent prediction)"
+}

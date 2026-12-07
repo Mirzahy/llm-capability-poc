@@ -1,0 +1,78 @@
+{
+  "experiment_id": "EXP-005",
+  "run_id": "EXP-005_seed-123_B",
+  "date": "2026-12-07",
+  "seed": 123,
+  "approach": "B",
+  "parent": "EXP-004",
+  "initial_model": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "source": "https://huggingface.co/api/models/distilbert/distilbert-base-uncased"
+  },
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "optimizer": "torch.optim.AdamW (unchanged defaults except lr=2e-5,weight_decay=.01)",
+  "weight_decay": 0.01,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "fp16": true,
+  "max_sequence_length": 512,
+  "scheduler": "LambdaLR max(0,1-step/total_updates); no warmup",
+  "gradient_clip_norm": 1.0,
+  "checkpoint_selection": "strictly greater resolved-validation Macro F1, earliest epoch on tie; no test usage",
+  "dynamic_padding": "training/epoch-validation to multiple8; final inference dynamic batch padding as original load_predictor",
+  "num_workers": 0,
+  "cpu_threads": 4,
+  "llm_pool": [
+    "deepseek-v3.1-terminus",
+    "deepseek-r1-0528",
+    "gpt-5"
+  ],
+  "label_rule": "existing first-successful fixed tier; unresolved excluded for fitting/classification, included for validation routing",
+  "training_text_label_hash": "f092e2d6fd3e6a0f769f78a2ff6e517a4ff5594ef1b7dcd2712dab63766b6658",
+  "validation_text_label_hash": "12ab9d5777361fed8822fe8e735e3a1f102a6aa304d78251b0acad5bc5080ac4",
+  "data_sha256": "8e697387b6360e99b5d22278a392e88f36ff375870f5e4e7a0c9d4b56b3059e3",
+  "split_ids_sha256": "3dec1322e8f74b598a0a816c903ee011ef809bc7ae0935cc59edb3d52780600a",
+  "balanced_weights_float64": [
+    0.4557133198106829,
+    2.024024024024024,
+    3.2095238095238097
+  ],
+  "balanced_weights_float32_used": [
+    0.45571333169937134,
+    2.02402400970459,
+    3.209523916244507
+  ],
+  "truncation": "original prefix-only; first510 content + CLS/SEP",
+  "training_class_counts": {
+    "Easy": 493,
+    "Medium": 111,
+    "Hard": 70
+  },
+  "class_weight_order": [
+    "Easy",
+    "Medium",
+    "Hard"
+  ],
+  "gradient_checkpointing": false,
+  "effective_batch_size": 16,
+  "num_labels": 3,
+  "weight_formula": "N/(3*count_i), resolved training labels only",
+  "data_loader_shuffle": "train True with independent torch.Generator seed123; validation False",
+  "loss": "EXP-004: weighted CE reduction=none then mean; sum weighted NLL / actual microbatch count",
+  "source_hashes": {
+    "scripts/run_exp005.py": "13be506391ad99a9acd03c56332ac2e37afd56eac1fade652f7a74cee40007de",
+    "scripts/exp005_reporting.py": "4162e16b5ae6c617643dece2cf9715768980c0b39585bd9594fb5c676eeafe26",
+    "scripts/run_exp003.py": "4ec5d995774c86374a503b05ec594abc047114456226b042acff282c406a7b00",
+    "scripts/run_exp004.py": "ae8c7fa9667e377e34c731b046db2e338c99a1919dbbb0de8c1eb2c9b707045b",
+    "scripts/run_exp001.py": "aac6bd39fec694fdb1d71a4e67b38af6af35f05d576173b44d6d4ea6c493a69f",
+    "scripts/weighted_loss.py": "9bb6bbdc8d73c1ea2e2fc17b10887a9ba0834bfb0d24a9449ed5ec0b21c22b86",
+    "scripts/fixed_denominator_loss.py": "6a4c7c06e152b666943ba6d7472c0226c83666f3b897b283b0b3b69fb6681c8a",
+    "scripts/exp004_analysis.py": "beb678b68a3213a092cb212fc49da66bc141e4f1faa940bf81d1b4a819d83125",
+    "tests/test_exp005_pairing.py": "452e700bedfdcc431d8a70c493e418ce550cfd48c869bb6200dbc9acf6e6f2d9"
+  },
+  "output_directory": "results/experiments/EXP-005_paired_seed_replication/runs/seed-123/B_fixed_denominator",
+  "fresh_pretrained_initialization": true,
+  "test_evaluation": false
+}

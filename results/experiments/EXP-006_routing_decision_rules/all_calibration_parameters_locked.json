@@ -1,0 +1,23 @@
+{
+  "locked_before_assessment_metrics_utc": "2026-12-07T02:52:49.103701+00:00",
+  "policy_parameters_and_decisions": {
+    "7": {
+      "calibration_parameters.json": "6a1daeda2dc7bdca49ad271e57bff92dc60746f73f9cf6acac44dba953ad787b",
+      "locked_assessment_decisions.json": "f33cd012c2f6cfb1a1889d100d41b98bb701b68e0541c1b678e7a96f87cfd505"
+    },
+    "21": {
+      "calibration_parameters.json": "e22cb0d900fb98bce676ee51771de6236e4b1cbebe605fc039ba6eecc3938f5c",
+      "locked_assessment_decisions.json": "e505a6e0bcba8fa4554c605248fc914a70145015f3c0247e40519ee84190dd86"
+    },
+    "42": {
+      "calibration_parameters.json": "b27c2ea0f3b6877a531e3bc6260d0a3533472f842e0a55af398d762e5f8c480a",
+      "locked_assessment_decisions.json": "c94a712409ce94ab1b56c5a5e5e326ab1150cba00f04f03eb950700412de12ed"
+    },
+    "123": {
+      "calibration_parameters.json": "bb5b5ebed9d021ad25adeed6df52127c72df597e9f7ce4d6c365e957d6ca9e3a",
+      "locked_assessment_decisions.json": "b4485c9a39423d2e8b0c804eb52ce560ef41b7bebc641e6fa64438100afe4a4a"
+    }
+  },
+  "protocol_sha256": "1ed8ea6628d6b568ab7d2d1695bc5ebcee84f76be3d5e4ba62f86e3c4667b013",
+  "no_assessment_outcomes_passed_to_fit": true
+}

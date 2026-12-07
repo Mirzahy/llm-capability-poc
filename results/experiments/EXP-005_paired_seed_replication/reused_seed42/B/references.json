@@ -1,0 +1,40 @@
+{
+  "historical_experiment": "EXP-004_distilbert_fixed_denominator",
+  "baseline_refitted": false,
+  "checkpoint_path": "results/experiments/EXP-004_distilbert_fixed_denominator/models/epoch-02",
+  "files": {
+    "experiment_config.json": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/experiment_config.json",
+      "sha256": "316bd707cb118bdde25f2fd17b59c2d51f793f8fac9fa7c133a9420f8c84ea37"
+    },
+    "training_metadata.json": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/training_metadata.json",
+      "sha256": "0bf4e5e9ff5bc27e0a05426820f33fa7a56066f8dcf5979e81b7f4c4a9368db3"
+    },
+    "classification_validation.csv": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/classification_validation.csv",
+      "sha256": "fc42acc0eb61c1cfc54f111e02f525fc5eb936aa8988d8de4ab97a7408fd840a"
+    },
+    "per_class_validation.csv": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/per_class_validation.csv",
+      "sha256": "9536e405ee01e74bb0df629e54a02213cbae161d3f3047ac35e036d57a508341"
+    },
+    "routing_validation.csv": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/routing_validation.csv",
+      "sha256": "37e445de407904aee7af375638bc152eb5ba39cca3a8d28ec130c0680574f89b"
+    },
+    "latency_validation.csv": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/latency_validation.csv",
+      "sha256": "6aa113c870731004b54693eab6a238a6f617d6f2e15486e6ca21523bc6d3eb52"
+    },
+    "predictions_EXP-004_fixed_denominator_validation.json": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/predictions_EXP-004_fixed_denominator_validation.json",
+      "sha256": "43ddfb6cb58a414485c3fa745c11d796fc85ce09206917f9b80fb3b68dcf990c"
+    },
+    "confusion_EXP-004_fixed_denominator_validation.csv": {
+      "source": "results/experiments/EXP-004_distilbert_fixed_denominator/confusion_EXP-004_fixed_denominator_validation.csv",
+      "sha256": "82073b16153282df9c9c3aa048dfad0a3fa1b8d9f84666afcef3a9f03248d041"
+    }
+  },
+  "comparability": "same data/labels, pool, model revision, optimizer, selection and seed; timing is historical and instrumentation/machine state differ"
+}

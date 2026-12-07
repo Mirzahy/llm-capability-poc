@@ -1,0 +1,30 @@
+{
+  "id": "simpleqa__EXP000_distilbert",
+  "dataset": "simpleqa",
+  "method": "distilbert",
+  "complete_n": 655,
+  "cold_load_seconds": 4.53861230000075,
+  "cold_load_scope": "checkpoint/tokenizer deserialize + device transfer; library imports excluded",
+  "full_pass_elapsed_ms": [
+    2039.5332,
+    1994.1336,
+    2038.5699,
+    1955.6955,
+    2014.4963
+  ],
+  "batch_amortized_median_ms": 3.0755668702290078,
+  "single_request_median_ms": 9.33955,
+  "single_request_p95_ms": 15.672275,
+  "single_requests_n": 100,
+  "rss_baseline_mib": 1019.83984375,
+  "rss_peak_mib": 1109.44921875,
+  "rss_peak_delta_mib": 89.609375,
+  "gpu_peak_allocated_mib": 299.5859375,
+  "gpu_peak_reserved_mib": 332.0,
+  "latency_scope": "saved request feature/token transform + forward/predict + argmax/CPU return",
+  "all_repeated_classes_equal": true,
+  "all_single_classes_equal": true,
+  "historical_training_seconds": 87.48571519999996,
+  "training_time_caveat": "historical duration only; differing training/diagnostic instrumentation; never remeasured",
+  "gpu_memory_caveat": "CUDA allocated/reserved on loaded inference model after warmup, not total board usage"
+}

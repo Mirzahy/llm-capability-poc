@@ -1,0 +1,21 @@
+{
+  "training_runs": 1,
+  "epochs_completed": 3,
+  "started_utc": "2026-12-07T01:46:45.111805+00:00",
+  "ended_utc": "2026-12-07T01:47:44.339012+00:00",
+  "training_seconds": 59.227224999999635,
+  "best_epoch": 1,
+  "best_validation_macro_f1": 0.29658792650918636,
+  "selected_checkpoint": "models/epoch-01",
+  "physical_batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 16,
+  "fp16": true,
+  "gradient_checkpointing": false,
+  "oom_retries": 0,
+  "gpu_peak_allocated_mib": 1635.794921875,
+  "gpu_peak_reserved_mib": 1766.0,
+  "training_peak_process_rss_mib": 1977.71484375,
+  "training_rss_delta_mib": 1075.2578125,
+  "duration_caveat": "Includes three epochs, validation, diagnostic metrics and checkpoint writes; excludes downloads/imports/model initialization. Added diagnostics cause some instrumentation overhead versus historical duration."
+}

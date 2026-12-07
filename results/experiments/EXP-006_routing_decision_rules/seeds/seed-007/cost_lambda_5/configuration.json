@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP-006",
+  "seed": 7,
+  "policy": "cost_lambda_5",
+  "protocol_sha256": "1ed8ea6628d6b568ab7d2d1695bc5ebcee84f76be3d5e4ba62f86e3c4667b013",
+  "parameters_sha256": "6a1daeda2dc7bdca49ad271e57bff92dc60746f73f9cf6acac44dba953ad787b",
+  "frozen_checkpoint": "results/experiments/EXP-005_paired_seed_replication/runs/seed-007/B_fixed_denominator/models/epoch-03",
+  "new_training_runs": 0
+}

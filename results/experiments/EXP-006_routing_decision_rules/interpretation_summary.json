@@ -1,0 +1,32 @@
+{
+  "pareto_per_seed": [
+    {
+      "seed": 7,
+      "nondominated_policies": "always_small, always_medium, margin_005, cost_lambda_0, cost_lambda_1, cost_lambda_5"
+    },
+    {
+      "seed": 21,
+      "nondominated_policies": "always_small, always_medium, argmax, margin_005, cost_lambda_1"
+    },
+    {
+      "seed": 42,
+      "nondominated_policies": "always_small, always_medium, always_strong, cost_lambda_5"
+    },
+    {
+      "seed": 123,
+      "nondominated_policies": "always_small, always_medium, always_strong, argmax, margin_005, cost_lambda_5"
+    }
+  ],
+  "descriptive_mean_frontier": [
+    "argmax",
+    "cost_lambda_1",
+    "cost_lambda_5",
+    "always_small",
+    "always_medium"
+  ],
+  "nonbaseline_policy_seed_cases_with_observed_pareto_improvement_vs_argmax": 0,
+  "assessment_cases_compared": 16,
+  "policy_choice_made_from_assessment": false,
+  "reliable_independent_improvement_established": false,
+  "reason": "only5 Hard/10 Medium assessment examples; calibration4 Hard; assessment already used in original checkpoint selection and prior analyses; four seeds share the same questions"
+}

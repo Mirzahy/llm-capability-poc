@@ -1,0 +1,119 @@
+[
+  {
+    "checkpoint": "EXP-000",
+    "classifier_bias": [
+      0.00035774733987636864,
+      -0.00024289725115522742,
+      -0.00033175377757288516
+    ],
+    "classifier_weight_row_L2": [
+      0.5493733353817563,
+      0.5713924569672548,
+      0.5460061579986841
+    ],
+    "mean_feature_logits": [
+      1.2394069553709834,
+      -0.4963242844950566,
+      -0.873428334510771
+    ],
+    "per_logit_std": [
+      0.12003080659338843,
+      0.05280174390430611,
+      0.07685065393377573
+    ],
+    "centered_logit_difference_std_vs_Easy": [
+      0.0,
+      0.1703614834175944,
+      0.19336946732141547
+    ],
+    "bias_only_winner": "Easy",
+    "logits_reconstruction_max_abs_error": 2.0386916466108573e-07,
+    "classifier_input_rms_centered_L2": 1.1370217926852966,
+    "classifier_input_mean_L2": 7.749454179339892,
+    "classifier_input_centered_energy_fraction": 0.021073916184347084,
+    "encoder_CLS_centered_energy_fraction": 0.030520385269635925,
+    "head_representation_class_centroid_distances": {
+      "Easy-Medium": 0.33800975225486757,
+      "Easy-Hard": 0.6241104889627895,
+      "Medium-Hard": 0.4755106857377027
+    }
+  },
+  {
+    "checkpoint": "EXP-002",
+    "classifier_bias": [
+      0.00035594921791926026,
+      -0.00024013601068872958,
+      -0.00033129367511719465
+    ],
+    "classifier_weight_row_L2": [
+      0.5493419588754578,
+      0.5713294777591941,
+      0.5459534738948423
+    ],
+    "mean_feature_logits": [
+      1.2401651993793024,
+      -0.505216552930676,
+      -0.8610600248978133
+    ],
+    "per_logit_std": [
+      0.09898524217314902,
+      0.038751482591386145,
+      0.06106513575718745
+    ],
+    "centered_logit_difference_std_vs_Easy": [
+      0.0,
+      0.13500299337167393,
+      0.15718980218345058
+    ],
+    "bias_only_winner": "Easy",
+    "logits_reconstruction_max_abs_error": 1.9698667985679208e-07,
+    "classifier_input_rms_centered_L2": 1.0205754315627595,
+    "classifier_input_mean_L2": 7.718742177520027,
+    "classifier_input_centered_energy_fraction": 0.017181865313832166,
+    "encoder_CLS_centered_energy_fraction": 0.02535046270851598,
+    "head_representation_class_centroid_distances": {
+      "Easy-Medium": 0.33300533085200856,
+      "Easy-Hard": 0.6188124202198741,
+      "Medium-Hard": 0.4640814538051498
+    }
+  },
+  {
+    "checkpoint": "EXP-003",
+    "classifier_bias": [
+      0.0001623115094844252,
+      -3.3439351682318375e-05,
+      -0.00014228672080207616
+    ],
+    "classifier_weight_row_L2": [
+      0.548895699565085,
+      0.5713572854733467,
+      0.5456199296462136
+    ],
+    "mean_feature_logits": [
+      0.3334384083826134,
+      -0.09290991326175399,
+      -0.22649070616487577
+    ],
+    "per_logit_std": [
+      0.047093960130679756,
+      0.02657253908382387,
+      0.037510456585992114
+    ],
+    "centered_logit_difference_std_vs_Easy": [
+      0.0,
+      0.06639929792940708,
+      0.07548597900714257
+    ],
+    "bias_only_winner": "Easy",
+    "logits_reconstruction_max_abs_error": 5.531157942773035e-08,
+    "classifier_input_rms_centered_L2": 1.0364365815707706,
+    "classifier_input_mean_L2": 5.212701776277037,
+    "classifier_input_centered_energy_fraction": 0.03802957131448415,
+    "encoder_CLS_centered_energy_fraction": 0.04062686226605141,
+    "head_representation_class_centroid_distances": {
+      "Easy-Medium": 0.30307591321225646,
+      "Easy-Hard": 0.48472788872367306,
+      "Medium-Hard": 0.47980504037787725
+    }
+  }
+]

@@ -1,0 +1,3 @@
+method,partition,requests,single_request_sample_n,single_request_median_ms,single_request_p95_ms,batch_amortized_ms,batch_passes,process_peak_rss_mib,process_rss_delta_mib,measurement
+EXP-000_unweighted,validation,158,100,1.1639500003184367,1.868670000385464,0.3326101265849525,5,164.0859375,0.06640625,"new validation measurement, includes TF-IDF transform; one CPU thread; no test requests"
+EXP-001_balanced,validation,158,100,1.5612000001965498,3.4100499998658047,0.4575734177234165,5,169.64453125,0.31640625,"new validation measurement, includes TF-IDF transform; one CPU thread; no test requests"

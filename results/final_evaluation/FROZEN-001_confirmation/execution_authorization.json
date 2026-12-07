@@ -1,0 +1,9 @@
+{
+  "authorization": "User STEP10 expressly authorizes exactly one execution of the sealed protocol",
+  "authorization_attachment": "provenance/user_authorization.txt",
+  "attachment_sha256": "eca5be60c10be0f374cc3640676adba3437ba8f6922b809099944cd0d3501fce",
+  "protocol_manifest_sha256": "b2d8d31d78383c8be40312d3be124ea39ea298b5ab304c6d5536f399937212a0",
+  "authorized_utc_recorded": "2026-12-07T03:50:58.581419+00:00",
+  "sealed_execution_authorized_false_preserved": "STEP9 preparation metadata is not rewritten; separate STEP10 authorization governs this run",
+  "notes_append_exception": "STEP10 explicitly authorizes append-only results/report_notes.md update, overriding only the plan prohibition on automatic notes updates"
+}

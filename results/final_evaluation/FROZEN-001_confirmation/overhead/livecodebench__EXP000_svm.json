@@ -1,0 +1,30 @@
+{
+  "id": "livecodebench__EXP000_svm",
+  "dataset": "livecodebench",
+  "method": "svm",
+  "complete_n": 160,
+  "cold_load_seconds": 2.818010200000572,
+  "cold_load_scope": "checkpoint/tokenizer deserialize + device transfer; library imports excluded",
+  "full_pass_elapsed_ms": [
+    53.9438,
+    54.8013,
+    53.3898,
+    53.1557,
+    55.8806
+  ],
+  "batch_amortized_median_ms": 0.33714875,
+  "single_request_median_ms": 1.12545,
+  "single_request_p95_ms": 1.4236849999999999,
+  "single_requests_n": 100,
+  "rss_baseline_mib": 155.6875,
+  "rss_peak_mib": 156.35546875,
+  "rss_peak_delta_mib": 0.66796875,
+  "gpu_peak_allocated_mib": null,
+  "gpu_peak_reserved_mib": null,
+  "latency_scope": "saved request feature/token transform + forward/predict + argmax/CPU return",
+  "all_repeated_classes_equal": true,
+  "all_single_classes_equal": true,
+  "historical_training_seconds": 1.9014881000000514,
+  "training_time_caveat": "historical duration only; differing training/diagnostic instrumentation; never remeasured",
+  "gpu_memory_caveat": "not applicable; CPU-only model/control"
+}

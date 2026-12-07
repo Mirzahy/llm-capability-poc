@@ -1,0 +1,12 @@
+{
+  "excluded_ids": [
+    "35348ef4038a3b34e01e35663041394475269277cc44073996ebf5c6cb80e25e",
+    "869ed7b248b9a86dbcc193307db5167e2f16d7f0c453f90a596cb83be18c1907",
+    "ee139d89f2592fd1e503b39a1d59437232d4eb639e1a60b706ceaabb2dba2877"
+  ],
+  "remaining_complete": 652,
+  "remaining_resolved": 365,
+  "all_methods_filtered_identically": true,
+  "new_inference_runs": 0,
+  "overhead": "reference primary timings; no filtered remeasurement"
+}

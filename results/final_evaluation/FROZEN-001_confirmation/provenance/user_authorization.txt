@@ -1,0 +1,197 @@
+# STEP 10 — Execute FROZEN-001 Final Confirmation
+
+Continue my master's thesis Proof of Concept:
+
+**"Prediction of LLM Capability Requirements from User Requests for Cost-Efficient Model Routing."**
+
+STEP 9 successfully prepared and sealed the final evaluation protocol:
+
+`results/final_evaluation/final_evaluation_protocol.md`
+
+The frozen manifest SHA-256 is:
+
+`b2d8d31d78383c8be40312d3be124ea39ea298b5ab304c6d5536f399937212a0`
+
+I now explicitly authorize **one execution of the already sealed FROZEN-001_confirmation evaluation**, following the protocol exactly.
+
+## 1. Verify the protocol before execution
+
+First, run:
+
+`.venv/Scripts/python.exe scripts/seal_final_protocol.py --verify-only`
+
+Verify the external manifest digest above and all referenced historical artifact hashes.
+
+Read and follow:
+
+- `final_evaluation_protocol.md`
+- `protocol/execution_plan.md`
+- `protocol/evaluation_config.json`
+- `protocol/candidate_matrix.json`
+- `protocol/metric_implementation.py`
+- All other sealed supporting protocol files
+
+Treat the sealed protocol as authoritative.
+
+If any required artifact is missing, hashes do not match, or instructions conflict, STOP and report the issue.
+
+Do not silently repair, modify, or reseal the protocol.
+
+## 2. Execute the frozen candidate matrix
+
+Use only the previously selected, frozen checkpoints.
+
+### SimpleQA
+
+- Original Logistic Regression
+- Original Linear SVM
+- Original DistilBERT
+
+### LiveCodeBench
+
+- Original Logistic Regression
+- Original Linear SVM
+- Original DistilBERT
+- Fixed-denominator DistilBERT seed 7
+- Fixed-denominator DistilBERT seed 21
+- Fixed-denominator DistilBERT seed 42
+- Fixed-denominator DistilBERT seed 123
+
+Include the sealed constant controls and saved majority reference as specified by the protocol.
+
+Do not retrain, refit, fine-tune, select new checkpoints, or tune parameters.
+
+## 3. Classification evaluation
+
+Evaluate exactly the original resolved test requests:
+
+- SimpleQA: 366
+- LiveCodeBench: 139
+
+The primary endpoint is Macro F1.
+
+Report accuracy, Macro Precision, Macro Recall, Macro F1, Weighted F1, per-class Precision/Recall/F1, class support, confusion matrices, and predicted label distributions.
+
+For LiveCodeBench fixed-denominator DistilBERT, report all four seeds individually and their mean, sample standard deviation, minimum, maximum, and range.
+
+Compute the single predefined primary comparison P1 exactly as specified in the sealed protocol.
+
+Do not introduce additional primary comparisons.
+
+## 4. Routing evaluation
+
+Use all original complete test requests:
+
+- SimpleQA: 655
+- LiveCodeBench: 160
+
+Route using the original frozen argmax policy and the predeclared controls.
+
+Use existing recorded LLMRouterBench model responses and costs.
+
+Report correctness, total recorded inference cost, average cost, cost per correct answer, savings versus Always Strong, correctness loss versus Always Strong, and tier errors.
+
+Include latency, CPU memory, and GPU memory using the sealed measurement procedure.
+
+Keep classifier overhead separate from recorded LLM bills.
+
+Do not call paid LLM APIs.
+
+## 5. Uncertainty and comparisons
+
+Apply the exact sealed paired cluster-bootstrap procedure and settings.
+
+Report the predefined confidence intervals and all retained seed results.
+
+Keep historical EXP-000 results separate from newly computed frozen-confirmation results.
+
+Explicitly disclose that the original test partition was previously exposed and that this is not a pristine independent confirmation.
+
+Do not select a favorable seed or modify decisions based on observed results.
+
+## 6. Predefined anomaly sensitivity
+
+Execute only the predefined SimpleQA S1 analysis.
+
+Exclude the three already-identified affected test requests from every candidate and control consistently.
+
+Do not change labels, impute costs, reprice observations, or alter the main analysis.
+
+Report S1 separately from the primary as-recorded results.
+
+## 7. Reproducibility and integrity
+
+Create outputs only under:
+
+`results/final_evaluation/FROZEN-001_confirmation/`
+
+Save:
+
+- Evaluation configuration and execution logs
+- Exact model and dataset references
+- Predictions and routing decisions
+- Classification and routing metrics
+- Confusion matrices
+- Bootstrap uncertainty results
+- Four-seed summary tables
+- Latency and memory measurements
+- S1 sensitivity results
+- Figures suitable for the final DOCX report
+- Reproducibility and integrity manifests
+
+Verify that EXP-000 through EXP-006, diagnosis reports, the label audit, original datasets, original checkpoints, experiment registry, and sealed STEP 9 protocol remain unchanged.
+
+Append final factual findings to `results/report_notes.md`, preserving historical entries.
+
+## 8. Interpretation
+
+Prepare a complete final evaluation report.
+
+Answer:
+
+1. Which methods achieved the highest test Macro F1 on each dataset?
+2. Did fixed-denominator DistilBERT improve over original DistilBERT on LiveCodeBench?
+3. Was the improvement consistent across the four retained seeds?
+4. How did classification improvements affect routing correctness?
+5. What were the associated inference costs?
+6. Were any learned routers dominated by constant routing baselines?
+7. How did SimpleQA and LiveCodeBench results differ?
+8. How much did S1 anomaly exclusion change the conclusions?
+9. What limitations prevent stronger generalization or deployment claims?
+10. What conclusions are justified by the complete experimental history?
+
+Do not claim a model is universally superior based solely on Macro F1.
+
+Do not invent an acceptable quality-loss budget.
+
+## 9. Final deliverable
+
+Create a comprehensive:
+
+`results/final_evaluation/FROZEN-001_confirmation/final_evaluation_report.md`
+
+Provide a concise final summary comparing all methods and the research conclusions.
+
+Clearly identify this as the frozen final confirmation.
+
+Do not create the final DOCX yet. We will use the complete GitHub repository and preserved experimental artifacts to prepare that separately.
+
+## 10. Strict stop conditions
+
+Perform exactly one authorized frozen evaluation.
+
+Do not:
+
+- Retrain or modify models
+- Modify datasets or labels
+- Change thresholds or routing policies
+- Select a new best seed
+- Adjust metrics after seeing results
+- Run additional sensitivity analyses
+- Overwrite historical artifacts
+- Reseal the protocol
+- Automatically launch another experiment
+
+If a required technical or methodological change becomes necessary, STOP and explain before proceeding.
+
+**After completing FROZEN-001, stop and report the final results.**
